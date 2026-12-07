@@ -1,0 +1,25 @@
+cover: depot-1.jpg
+
+galleries:
+  main:
+    - src: exterior-1.jpg
+      alt:
+        ru: Отреставрированный вагон «Кукушки» в тёмно-зелёной окраске
+        en: Restored Kukushka coach in dark green livery
+        ka: „კუკუშკას“ რესტავრირებული ვაგონი მუქ მწვანე ფერში
+      copyright: Studio995
+      copyright_link: https://www.instagram.com/studio995/
+    - src: interior-1.jpg
+      alt:
+        ru: Салон отреставрированного вагона с зелёными мягкими сиденьями лицом друг к другу
+        en: Interior of a restored coach with green padded seats facing each other
+        ka: რესტავრირებული ვაგონის სალონი მწვანე რბილი სკამებით, ერთმანეთის პირისპირ
+      copyright: Studio995
+      copyright_link: https://www.instagram.com/studio995/
+    - src: depot-1.jpg
+      alt:
+        ru: Отреставрированный красно-белый вагон и электровоз ЧС11-06, который ещё ждёт реставрации, в депо Боржоми
+        en: Restored red-and-white coach and the ChS11-06 electric locomotive, still awaiting restoration, at the Borjomi depot
+        ka: რესტავრირებული წითელ-თეთრი ვაგონი და ელმავალი ChS11-06, რომელიც ჯერ კიდევ რესტავრაციას ელოდება, ბორჯომის დეპოში
+      copyright: BVV
+      copyright_link:
