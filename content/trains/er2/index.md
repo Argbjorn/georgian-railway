@@ -8,7 +8,7 @@ weight: 3
 The ER2 is a Soviet electric train built by the Riga Carriage Works in the 1960s–1970s. Georgian Railway runs three variants:
 
 - **ER2**, not modernized;
-- **ER2M**, partly modernized, each unit in its own way;
+- **ER2T**;
 - **ES**, ER2s rebuilt in Tbilisi since 2007 with a new cab and a refurbished interior.
 
 The condition of the units varies a lot, and you can't know in advance which one will come. It may be a refurbished ES with soft seats or an old ER2 with plastic benches.
