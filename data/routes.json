@@ -2285,7 +2285,7 @@
          {
             "code": "dzegvi",
             "role": "middle",
-            "departure_time": "09:21",
+            "departure_time": "-",
             "arrival_time": null,
             "stop_time": null
          },
@@ -2372,105 +2372,105 @@
          {
             "code": "tbilisicargo",
             "role": "middle",
-            "departure_time": "18:39",
+            "departure_time": "18:38",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "avchala",
             "role": "middle",
-            "departure_time": "18:48",
+            "departure_time": "18:47",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "zahesi",
             "role": "middle",
-            "departure_time": "18:53",
+            "departure_time": "18:52",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "mtskheta",
             "role": "middle",
-            "departure_time": "19:01",
+            "departure_time": "19:00",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "dzegvi",
             "role": "middle",
-            "departure_time": "19:10",
+            "departure_time": "-",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "ksani",
             "role": "middle",
-            "departure_time": "19:18",
+            "departure_time": "19:17",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "kavtiskhevi",
             "role": "middle",
-            "departure_time": "19:31",
+            "departure_time": "19:30",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "kaspi",
             "role": "middle",
-            "departure_time": "19:39",
+            "departure_time": "19:38",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "grakali",
             "role": "middle",
-            "departure_time": "19:55",
+            "departure_time": "19:54",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "gori",
             "role": "middle",
-            "departure_time": "20:12",
+            "departure_time": "20:11",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "kareli",
             "role": "middle",
-            "departure_time": "20:34",
+            "departure_time": "20:33",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "agara",
             "role": "middle",
-            "departure_time": "20:42",
+            "departure_time": "20:41",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "gomi",
             "role": "middle",
-            "departure_time": "20:53",
+            "departure_time": "20:52",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "khashuri",
             "role": "middle",
-            "departure_time": "21:07",
+            "departure_time": "21:06",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "kvishkheti",
             "role": "middle",
-            "departure_time": "21:20",
+            "departure_time": "21:19",
             "arrival_time": null,
             "stop_time": null
          },
@@ -2519,19 +2519,19 @@
          {
             "code": "borjomi",
             "role": "middle",
-            "departure_time": "22:11",
+            "departure_time": "22:10",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "borjomiparki",
             "role": "end",
-            "departure_time": "22:26",
+            "departure_time": "22:25",
             "arrival_time": null,
             "stop_time": null
          }
       ],
-      "travel_time": "03:51",
+      "travel_time": "03:50",
       "price": {
          "price_type": "exact",
          "price": 2.0
@@ -2919,22 +2919,22 @@
          {
             "code": "shukhuti",
             "role": "middle",
-            "departure_time": "11:37",
-            "arrival_time": "11:36",
+            "departure_time": "11:38",
+            "arrival_time": "11:37",
             "stop_time": 1
          },
          {
             "code": "nigoiti",
             "role": "middle",
-            "departure_time": "11:41",
-            "arrival_time": "11:40",
+            "departure_time": "11:42",
+            "arrival_time": "11:41",
             "stop_time": 1
          },
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "12:05",
-            "arrival_time": "11:59",
+            "departure_time": "12:06",
+            "arrival_time": "12:00",
             "stop_time": 6
          },
          {
@@ -2947,85 +2947,85 @@
          {
             "code": "rioni",
             "role": "middle",
-            "departure_time": "12:40",
-            "arrival_time": "12:30",
+            "departure_time": "12:44",
+            "arrival_time": "12:34",
             "stop_time": 10
          },
          {
             "code": "sviri",
             "role": "middle",
-            "departure_time": "12:54",
-            "arrival_time": "12:53",
+            "departure_time": "12:58",
+            "arrival_time": "12:57",
             "stop_time": 1
          },
          {
             "code": "zestafoni",
             "role": "middle",
-            "departure_time": "13:07",
-            "arrival_time": "13:04",
+            "departure_time": "13:11",
+            "arrival_time": "13:08",
             "stop_time": 3
          },
          {
             "code": "dzirula",
             "role": "middle",
-            "departure_time": "13:19",
-            "arrival_time": "13:18",
+            "departure_time": "13:27",
+            "arrival_time": "13:26",
             "stop_time": 1
          },
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "13:30",
-            "arrival_time": "13:28",
+            "departure_time": "13:38",
+            "arrival_time": "13:36",
             "stop_time": 2
          },
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "13:44",
-            "arrival_time": "13:43",
+            "departure_time": "13:52",
+            "arrival_time": "13:51",
             "stop_time": 1
          },
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "13:55",
-            "arrival_time": "13:54",
+            "departure_time": "14:03",
+            "arrival_time": "14:02",
             "stop_time": 1
          },
          {
             "code": "khashuri",
             "role": "middle",
-            "departure_time": "14:15",
-            "arrival_time": "14:12",
+            "departure_time": "14:23",
+            "arrival_time": "14:20",
             "stop_time": 3
          },
          {
             "code": "kareli",
             "role": "middle",
-            "departure_time": "14:32",
-            "arrival_time": "14:31",
+            "departure_time": "14:45",
+            "arrival_time": "14:44",
             "stop_time": 1
          },
          {
             "code": "gori",
             "role": "middle",
-            "departure_time": "14:46",
-            "arrival_time": "14:44",
+            "departure_time": "14:59",
+            "arrival_time": "14:57",
             "stop_time": 2
          },
          {
             "code": "kaspi",
             "role": "middle",
-            "departure_time": "15:05",
-            "arrival_time": "15:04",
+            "departure_time": "15:18",
+            "arrival_time": "15:17",
             "stop_time": 1
          },
          {
             "code": "mtskheta",
             "role": "middle",
-            "departure_time": "15:25",
-            "arrival_time": "15:24",
+            "departure_time": "15:38",
+            "arrival_time": "15:37",
             "stop_time": 1
          },
          {
@@ -3039,11 +3039,11 @@
             "code": "tbilisicentralstation",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "15:46",
+            "arrival_time": "16:02",
             "stop_time": null
          }
       ],
-      "travel_time": "06:26",
+      "travel_time": "06:42",
       "price": {
          "price_type": "from",
          "price": 16.0
@@ -3122,152 +3122,152 @@
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "10:13",
-            "arrival_time": "10:12",
+            "departure_time": "10:17",
+            "arrival_time": "10:16",
             "stop_time": 1
          },
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "10:24",
-            "arrival_time": "10:23",
+            "departure_time": "10:28",
+            "arrival_time": "10:27",
             "stop_time": 1
          },
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "10:39",
-            "arrival_time": "10:37",
+            "departure_time": "10:43",
+            "arrival_time": "10:41",
             "stop_time": 2
          },
          {
             "code": "dzirula",
             "role": "middle",
-            "departure_time": "10:49",
-            "arrival_time": "10:48",
+            "departure_time": "10:53",
+            "arrival_time": "10:52",
             "stop_time": 1
          },
          {
             "code": "zestafoni",
             "role": "middle",
-            "departure_time": "11:03",
-            "arrival_time": "11:00",
+            "departure_time": "11:07",
+            "arrival_time": "11:04",
             "stop_time": 3
          },
          {
             "code": "sviri",
             "role": "middle",
-            "departure_time": "11:16",
-            "arrival_time": "11:15",
+            "departure_time": "11:25",
+            "arrival_time": "11:24",
             "stop_time": 1
          },
          {
             "code": "rioni",
             "role": "middle",
-            "departure_time": "11:36",
-            "arrival_time": "11:29",
-            "stop_time": 7
+            "departure_time": "11:43",
+            "arrival_time": "11:37",
+            "stop_time": 6
          },
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "11:50",
-            "arrival_time": "11:48",
+            "departure_time": "12:01",
+            "arrival_time": "11:59",
             "stop_time": 2
          },
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "12:03",
-            "arrival_time": "12:00",
+            "departure_time": "12:17",
+            "arrival_time": "12:14",
             "stop_time": 3
          },
          {
             "code": "nigoiti",
             "role": "middle",
-            "departure_time": "12:22",
-            "arrival_time": "12:21",
+            "departure_time": "12:38",
+            "arrival_time": "12:37",
             "stop_time": 1
          },
          {
             "code": "shukhuti",
             "role": "middle",
-            "departure_time": "12:26",
-            "arrival_time": "12:25",
+            "departure_time": "12:42",
+            "arrival_time": "12:41",
             "stop_time": 1
          },
          {
             "code": "lanchkhuti",
             "role": "middle",
-            "departure_time": "12:35",
-            "arrival_time": "12:31",
+            "departure_time": "12:51",
+            "arrival_time": "12:47",
             "stop_time": 4
          },
          {
             "code": "jumati",
             "role": "middle",
-            "departure_time": "12:44",
-            "arrival_time": "12:43",
+            "departure_time": "13:01",
+            "arrival_time": "13:00",
             "stop_time": 1
          },
          {
             "code": "supsa",
             "role": "middle",
-            "departure_time": "12:53",
-            "arrival_time": "12:52",
+            "departure_time": "13:10",
+            "arrival_time": "13:09",
             "stop_time": 1
          },
          {
             "code": "ureki",
             "role": "middle",
-            "departure_time": "13:04",
-            "arrival_time": "13:00",
+            "departure_time": "13:21",
+            "arrival_time": "13:17",
             "stop_time": 4
          },
          {
             "code": "natanebi",
             "role": "middle",
-            "departure_time": "13:33",
-            "arrival_time": "13:13",
+            "departure_time": "13:53",
+            "arrival_time": "13:33",
             "stop_time": 20
          },
          {
             "code": "meria",
             "role": "middle",
-            "departure_time": "14:02",
-            "arrival_time": "14:00",
+            "departure_time": "14:28",
+            "arrival_time": "14:26",
             "stop_time": 2
          },
          {
             "code": "platform11km",
             "role": "middle",
-            "departure_time": "14:09",
-            "arrival_time": "14:08",
-            "stop_time": 1
+            "departure_time": "-",
+            "arrival_time": "-",
+            "stop_time": null
          },
          {
             "code": "kakhuri",
             "role": "middle",
-            "departure_time": "14:17",
-            "arrival_time": "14:16",
+            "departure_time": "14:38",
+            "arrival_time": "14:37",
             "stop_time": 1
          },
          {
             "code": "platform16km",
             "role": "middle",
-            "departure_time": "14:25",
-            "arrival_time": "14:24",
-            "stop_time": 1
+            "departure_time": "-",
+            "arrival_time": "-",
+            "stop_time": null
          },
          {
             "code": "ozurgeti",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "14:33",
+            "arrival_time": "14:59",
             "stop_time": null
          }
       ],
-      "travel_time": "06:08",
+      "travel_time": "06:34",
       "price": {
          "price_type": "from",
          "price": 16.0
@@ -3339,71 +3339,71 @@
          {
             "code": "abasha",
             "role": "middle",
-            "departure_time": "19:44",
-            "arrival_time": "19:42",
+            "departure_time": "19:41",
+            "arrival_time": "19:39",
             "stop_time": 2
          },
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "20:03",
-            "arrival_time": "20:00",
+            "departure_time": "20:00",
+            "arrival_time": "19:57",
             "stop_time": 3
          },
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "20:16",
-            "arrival_time": "20:14",
+            "departure_time": "20:13",
+            "arrival_time": "20:11",
             "stop_time": 2
          },
          {
             "code": "rioni",
             "role": "middle",
-            "departure_time": "20:36",
-            "arrival_time": "20:29",
+            "departure_time": "20:33",
+            "arrival_time": "20:26",
             "stop_time": 7
          },
          {
             "code": "zestafoni",
             "role": "middle",
-            "departure_time": "21:00",
-            "arrival_time": "20:57",
+            "departure_time": "20:57",
+            "arrival_time": "20:54",
             "stop_time": 3
          },
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "21:20",
-            "arrival_time": "21:18",
+            "departure_time": "21:17",
+            "arrival_time": "21:15",
             "stop_time": 2
          },
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "21:34",
-            "arrival_time": "21:33",
+            "departure_time": "21:31",
+            "arrival_time": "21:30",
             "stop_time": 1
          },
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "21:45",
-            "arrival_time": "21:44",
+            "departure_time": "21:42",
+            "arrival_time": "21:41",
             "stop_time": 1
          },
          {
             "code": "khashuri",
             "role": "middle",
-            "departure_time": "22:05",
-            "arrival_time": "22:02",
+            "departure_time": "22:02",
+            "arrival_time": "21:59",
             "stop_time": 3
          },
          {
             "code": "gori",
             "role": "middle",
-            "departure_time": "22:33",
-            "arrival_time": "22:31",
+            "departure_time": "22:31",
+            "arrival_time": "22:29",
             "stop_time": 2
          },
          {
@@ -3417,11 +3417,11 @@
             "code": "tbilisicentralstation",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "23:27",
+            "arrival_time": "23:28",
             "stop_time": null
          }
       ],
-      "travel_time": "05:27",
+      "travel_time": "05:28",
       "price": {
          "price_type": "from",
          "price": 16.0
@@ -3521,8 +3521,8 @@
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "11:37",
-            "arrival_time": "11:34",
+            "departure_time": "11:38",
+            "arrival_time": "11:35",
             "stop_time": 3
          },
          {
@@ -3535,40 +3535,40 @@
          {
             "code": "senaki",
             "role": "middle",
-            "departure_time": "12:17",
-            "arrival_time": "12:12",
+            "departure_time": "12:14",
+            "arrival_time": "12:09",
             "stop_time": 5
          },
          {
             "code": "khobi",
             "role": "middle",
-            "departure_time": "12:37",
-            "arrival_time": "12:35",
-            "stop_time": 2
+            "departure_time": "12:36",
+            "arrival_time": "12:32",
+            "stop_time": 4
          },
          {
             "code": "kheta",
             "role": "middle",
-            "departure_time": "12:48",
-            "arrival_time": "12:47",
+            "departure_time": "12:44",
+            "arrival_time": "12:43",
             "stop_time": 1
          },
          {
             "code": "ingiri",
             "role": "middle",
-            "departure_time": "13:23",
-            "arrival_time": "13:21",
+            "departure_time": "13:20",
+            "arrival_time": "13:18",
             "stop_time": 2
          },
          {
             "code": "zugdidi",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "13:36",
+            "arrival_time": "13:33",
             "stop_time": null
          }
       ],
-      "travel_time": "05:21",
+      "travel_time": "05:18",
       "price": {
          "price_type": "from",
          "price": 16.0
@@ -3654,50 +3654,50 @@
          {
             "code": "rioni",
             "role": "middle",
-            "departure_time": "10:00",
-            "arrival_time": "09:56",
+            "departure_time": "10:01",
+            "arrival_time": "09:57",
             "stop_time": 4
          },
          {
             "code": "zestafoni",
             "role": "middle",
-            "departure_time": "10:24",
-            "arrival_time": "10:21",
+            "departure_time": "10:25",
+            "arrival_time": "10:22",
             "stop_time": 3
          },
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "10:44",
-            "arrival_time": "10:42",
+            "departure_time": "10:45",
+            "arrival_time": "10:43",
             "stop_time": 2
          },
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "10:58",
-            "arrival_time": "10:57",
+            "departure_time": "10:59",
+            "arrival_time": "10:58",
             "stop_time": 1
          },
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "11:09",
-            "arrival_time": "11:08",
+            "departure_time": "11:10",
+            "arrival_time": "11:09",
             "stop_time": 1
          },
          {
             "code": "khashuri",
             "role": "middle",
-            "departure_time": "11:29",
-            "arrival_time": "11:26",
+            "departure_time": "11:30",
+            "arrival_time": "11:27",
             "stop_time": 3
          },
          {
             "code": "gori",
             "role": "middle",
-            "departure_time": "11:57",
-            "arrival_time": "11:55",
+            "departure_time": "11:59",
+            "arrival_time": "11:57",
             "stop_time": 2
          },
          {
@@ -3711,11 +3711,11 @@
             "code": "tbilisicentralstation",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "12:51",
+            "arrival_time": "12:56",
             "stop_time": null
          }
       ],
-      "travel_time": "04:41",
+      "travel_time": "04:46",
       "price": {
          "price_type": "from",
          "price": 16.0
@@ -3815,47 +3815,47 @@
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "20:49",
-            "arrival_time": "20:46",
+            "departure_time": "20:50",
+            "arrival_time": "20:47",
             "stop_time": 3
          },
          {
             "code": "abasha",
             "role": "middle",
-            "departure_time": "21:09",
-            "arrival_time": "21:06",
+            "departure_time": "21:10",
+            "arrival_time": "21:07",
             "stop_time": 3
          },
          {
             "code": "senaki",
             "role": "middle",
-            "departure_time": "21:26",
-            "arrival_time": "21:21",
+            "departure_time": "21:27",
+            "arrival_time": "21:22",
             "stop_time": 5
          },
          {
             "code": "kvaloni",
             "role": "middle",
-            "departure_time": "21:37",
-            "arrival_time": "21:35",
+            "departure_time": "21:38",
+            "arrival_time": "21:36",
             "stop_time": 2
          },
          {
             "code": "chaladidi",
             "role": "middle",
-            "departure_time": "21:49",
-            "arrival_time": "21:47",
+            "departure_time": "21:50",
+            "arrival_time": "21:48",
             "stop_time": 2
          },
          {
             "code": "poti",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "22:04",
+            "arrival_time": "22:05",
             "stop_time": null
          }
       ],
-      "travel_time": "04:34",
+      "travel_time": "04:35",
       "price": {
          "price_type": "from",
          "price": 16.0
