@@ -27,3 +27,12 @@
     ru: "Из-за повреждения контактной сети от Кутаиси-1 до Риони электрички на этом направлении временно отменены: 681/682 и 683/684 между Кутаиси и Батуми, 633/634 между Кутаиси и Сачхере."
     en: "Due to damage to the overhead line between Kutaisi-1 and Rioni, electric trains on this line are temporarily cancelled: 681/682 and 683/684 between Kutaisi and Batumi, 633/634 between Kutaisi and Sachkhere."
     ka: "ქუთაისი-1-სა და რიონს შორის საკონტაქტო ქსელის დაზიანების გამო ამ მიმართულებით ელმატარებლები დროებით გაუქმებულია: 681/682 და 683/684 ქუთაისსა და ბათუმს შორის, 633/634 ქუთაისსა და საჩხერეს შორის."
+
+- id: 2026-12-6417-6418-6445-6446-6447
+  routes: [6417, 6418, 6445, 6446, 6447]
+  kind: cancelled
+  text:
+    ru: "Поезд временно не ходит в связи с погодными условиями."
+    en: "This train is temporarily not running due to weather conditions."
+    ka: "ამინდის პირობების გამო მატარებელი დროებით არ დადის."
+  home_banner: false
