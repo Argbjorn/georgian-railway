@@ -1,0 +1,11 @@
+{{- /* The entry of data/disruptions.yaml that lists train number `.` (a route ref), or an empty dict.
+     Use with `with`. Entries are validated in partials/disruptions-json.html. */ -}}
+{{- $ref := string . -}}
+{{- $found := dict -}}
+{{- range site.Data.disruptions -}}
+    {{- $entry := . -}}
+    {{- range .routes -}}
+        {{- if eq (string .) $ref }}{{ $found = $entry }}{{ end -}}
+    {{- end -}}
+{{- end -}}
+{{- return $found -}}

@@ -1,0 +1,8 @@
+{{- /* Notice box of a disruption entry (data/disruptions.yaml) in the page language.
+     The same markup is built in the home page panel (SidebarContent.js), styles in custom.css. */ -}}
+{{- $kind := .kind -}}
+{{- $lang := site.Language.Lang -}}
+<div class="disruption-notice is-{{ $kind }} not-prose" role="note">
+    <p class="disruption-notice-title">{{ T (cond (eq $kind "cancelled") "disruptionCancelled" "disruptionLimited") }}</p>
+    {{ with index .text $lang | default .text.en }}<div class="disruption-notice-text">{{ . | markdownify }}</div>{{ end }}
+</div>

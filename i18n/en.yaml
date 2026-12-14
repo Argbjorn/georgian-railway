@@ -28,3 +28,9 @@ frequencyEverySecondDay: every second day
 frequencyOnEvenDays: on even days
 frequencyOnOddDays: on odd days
 frequencyOnWorkdays: on workdays
+disruptionCancelled: The train is temporarily not running
+disruptionLimited: The train runs with restrictions
+disruptionCancelledShort: temporarily not running
+disruptionLimitedShort: restrictions
+disruptionBannerCancelled: Trains temporarily not running
+disruptionBannerLimited: Restrictions on trains

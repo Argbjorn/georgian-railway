@@ -28,3 +28,9 @@ frequencyEverySecondDay: через день
 frequencyOnEvenDays: по чётным числам
 frequencyOnOddDays: по нечётным числам
 frequencyOnWorkdays: по рабочим дням
+disruptionCancelled: Поезд временно не ходит
+disruptionLimited: Поезд ходит с ограничениями
+disruptionCancelledShort: временно не ходит
+disruptionLimitedShort: ограничения
+disruptionBannerCancelled: Временно не ходят поезда
+disruptionBannerLimited: Ограничения на поездах

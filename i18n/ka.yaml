@@ -27,3 +27,9 @@ frequencyEverySecondDay: თითოეული მეორე დღის�
 frequencyOnEvenDays: ზუთ დღეებში
 frequencyOnOddDays: კენტ დღეებში
 frequencyOnWorkdays: სამუშაო დღეებში
+disruptionCancelled: მატარებელი დროებით არ დადის
+disruptionLimited: მატარებელი შეზღუდვებით დადის
+disruptionCancelledShort: დროებით არ დადის
+disruptionLimitedShort: შეზღუდვები
+disruptionBannerCancelled: დროებით არ დადის მატარებლები
+disruptionBannerLimited: შეზღუდვები მატარებლებზე

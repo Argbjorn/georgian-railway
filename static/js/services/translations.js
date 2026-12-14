@@ -57,6 +57,7 @@ export const translations = {
         frequency_on_odd_days: "on odd days",
         frequency_on_workdays: "on workdays",
         stop_for: "stop for",
+        disruption_dismiss: "Hide",
     },
 
     ru: {
@@ -79,6 +80,7 @@ export const translations = {
         frequency_on_odd_days: "по нечётным числам",
         frequency_on_workdays: "по рабочим дням",
         stop_for: "остановка",
+        disruption_dismiss: "Скрыть",
     },
 
     ka: {
@@ -101,5 +103,6 @@ export const translations = {
         frequency_on_odd_days: "კენტ დღეებში",
         frequency_on_workdays: "სამუშაო დღეებში",
         stop_for: "გაჩერება",
+        disruption_dismiss: "დამალვა",
     }
 };

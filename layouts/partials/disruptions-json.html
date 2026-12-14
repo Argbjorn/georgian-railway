@@ -1,0 +1,41 @@
+{{- /* data/disruptions.yaml as JSON for the home page panel (static/js/services/disruptions.js), with
+     the labels and the text already in the page language. Also validates the entries: an error here
+     fails the build, so a typo cannot silently hide a notice. The caller marks the output safeJS:
+     a partial returns HTML, which the <script> context would escape into a JS string. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $refs := slice -}}
+{{- range site.Data.routes }}{{ $refs = $refs | append (string .ref) }}{{ end -}}
+{{- $ids := slice -}}
+{{- $result := slice -}}
+{{- range site.Data.disruptions -}}
+    {{- if not .id }}{{ errorf "data/disruptions.yaml: an entry has no id" }}{{ end -}}
+    {{- if in $ids .id }}{{ errorf "data/disruptions.yaml: duplicate id %q" .id }}{{ end -}}
+    {{- $ids = $ids | append .id -}}
+    {{- if not (in (slice "cancelled" "limited") .kind) }}{{ errorf "data/disruptions.yaml: %q has kind %q, expected cancelled or limited" .id .kind }}{{ end -}}
+    {{- if not .routes }}{{ errorf "data/disruptions.yaml: %q lists no routes" .id }}{{ end -}}
+    {{- $entry := . -}}
+    {{- range .routes -}}
+        {{- if not (in $refs (string .)) }}{{ errorf "data/disruptions.yaml: %q lists train %v, which is not in data/routes.json" $entry.id . }}{{ end -}}
+    {{- end -}}
+    {{- range slice "en" "ru" "ka" -}}
+        {{- if not (index ($entry.text | default (dict)) .) }}{{ errorf "data/disruptions.yaml: %q has no text in %s" $entry.id . }}{{ end -}}
+        {{- if and $entry.banner (not (index $entry.banner .)) }}{{ errorf "data/disruptions.yaml: %q has no banner in %s" $entry.id . }}{{ end -}}
+    {{- end -}}
+    {{- /* false and a missing field are falsy and skip this; anything else but true is a typo like "no" in quotes */ -}}
+    {{- with .home_banner }}{{ if ne . true }}{{ errorf "data/disruptions.yaml: %q has home_banner %v, expected true or false" $entry.id . }}{{ end }}{{ end -}}
+    {{- $cancelled := eq .kind "cancelled" -}}
+    {{- $routes := slice -}}
+    {{- range .routes }}{{ $routes = $routes | append (int .) }}{{ end -}}
+    {{- $result = $result | append (dict
+        "id" .id
+        "kind" .kind
+        "routes" $routes
+        "title" (T (cond $cancelled "disruptionCancelled" "disruptionLimited"))
+        "label" (T (cond $cancelled "disruptionCancelledShort" "disruptionLimitedShort"))
+        "bannerTitle" (T (cond $cancelled "disruptionBannerCancelled" "disruptionBannerLimited"))
+        "html" (index .text $lang | markdownify | string)
+        "bannerHtml" (index (.banner | default .text) $lang | markdownify | string)
+        "showBanner" (ne .home_banner false)
+    ) -}}
+{{- end -}}
+{{- $result | jsonify -}}

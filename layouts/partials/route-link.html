@@ -22,13 +22,16 @@
     {{ $meta = $meta | append (printf "%s %v %s" (cond (eq $.lang "ru") "остановка" (cond (eq $.lang "ka") "გაჩერება" "stop for")) . (cond (eq $.lang "ru") "мин" (cond (eq $.lang "ka") "წთ" "min"))) }}
 {{ end }}
 
+{{- /* A temporary disruption (data/disruptions.yaml) goes first in the meta line, in its own colour */}}
+{{ $disruption := partial "disruption.html" .ref }}
+
 <li>
-    <a href="{{ $url }}" class="station-train{{ if $meta }} has-meta{{ end }}">
+    <a href="{{ $url }}" class="station-train{{ if or $meta $disruption }} has-meta{{ end }}{{ with $disruption }} is-{{ .kind }}{{ end }}">
         <span class="station-train-time">{{ .time }}</span>
         <span class="train-number-badge is-small">{{ .ref }}</span>
         <span class="station-train-name">
             <span class="station-train-label">{{ if eq .lang "ru" }}{{ .name_ru }}{{ else if eq .lang "ka" }}{{ .name_ka }}{{ else }}{{ .name_en }}{{ end }}</span>
-            {{ with $meta }}<span class="station-train-meta">{{ delimit . ", " }}</span>{{ end }}
+            {{ if or $meta $disruption }}<span class="station-train-meta">{{ with $disruption }}<span class="disruption-label">{{ T (cond (eq .kind "cancelled") "disruptionCancelledShort" "disruptionLimitedShort") }}</span>{{ if $meta }}, {{ end }}{{ end }}{{ delimit $meta ", " }}</span>{{ end }}
         </span>
     </a>
 </li>

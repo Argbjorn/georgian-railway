@@ -4,6 +4,7 @@ import { fromCityForms } from "../../services/translations.js";
 import { stations } from "../station/stations-list.js";
 import { routes } from "../route/routes-list.js";
 import { groupRouteLines, lineName, lineDirections, formatRefs } from "../route/routeLines.js";
+import { disruptionForRoute, bannerDisruptions } from "../../services/disruptions.js";
 
 // Daily trains get no frequency in their meta line
 const FREQUENCY_KEYS = {
@@ -133,6 +134,53 @@ export class SidebarContent {
         return key ? LanguageService.translate(key) : '';
     }
 
+    // Train row parts for a temporary disruption, the same as route-link.html on the pages:
+    // a class on the row and a label at the start of the meta line
+    disruptionRowClass(ref) {
+        const disruption = disruptionForRoute(ref);
+        return disruption ? ` is-${disruption.kind}` : '';
+    }
+
+    joinMeta(ref, metaText) {
+        const disruption = disruptionForRoute(ref);
+        const label = disruption ? `<span class="disruption-label">${disruption.label}</span>` : '';
+        return [label, metaText].filter(Boolean).join(', ');
+    }
+
+    // Notice box, the same markup as partials/disruption-notice.html
+    renderDisruptionNotice(disruption) {
+        return `
+            <div class="disruption-notice is-${disruption.kind}" role="note">
+                <p class="disruption-notice-title">${disruption.title}</p>
+                <div class="disruption-notice-text">${disruption.html}</div>
+            </div>
+        `;
+    }
+
+    // Default panel: one banner per entry until it is closed; the train numbers open the trains
+    renderDisruptionBanners() {
+        return bannerDisruptions().map(disruption => {
+            const title = disruption.routes.length === 1 ? disruption.title : disruption.bannerTitle;
+            const trainsHTML = disruption.routes.map(ref => `
+                <button type="button" class="route-link disruption-notice-train" data-route-ref="${ref}">
+                    <span class="train-number-badge is-small">${ref}</span>
+                </button>
+            `).join('');
+            return `
+                <div class="disruption-notice is-${disruption.kind} is-banner" role="note" data-disruption-id="${disruption.id}">
+                    <div class="disruption-notice-header">
+                        <p class="disruption-notice-title">${title}</p>
+                        <button type="button" class="disruption-notice-dismiss" data-action="dismiss-disruption" aria-label="${LanguageService.translate('disruption_dismiss')}">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                        </button>
+                    </div>
+                    <div class="disruption-notice-trains">${trainsHTML}</div>
+                    <div class="disruption-notice-text">${disruption.bannerHtml}</div>
+                </div>
+            `;
+        }).join('');
+    }
+
     formatArrivalAndDuration(arrival, travelTime, frequency) {
         const parts = [];
         const frequencyText = this.formatFrequency(frequency);
@@ -154,14 +202,15 @@ export class SidebarContent {
             const rowsHTML = direction.trains.map(train => {
                 const last = train.stations.at(-1);
                 const arrival = last.arrival_time && last.arrival_time !== '-' ? last.arrival_time : last.departure_time;
+                const metaText = this.joinMeta(train.ref, this.formatArrivalAndDuration(arrival, train.travel_time, train.frequency));
                 return `
                     <li>
-                        <button type="button" class="route-link station-train has-meta" data-route-ref="${train.ref}">
+                        <button type="button" class="route-link station-train has-meta${this.disruptionRowClass(train.ref)}" data-route-ref="${train.ref}">
                             <span class="station-train-time">${train.stations[0].departure_time}</span>
                             <span class="train-number-badge is-small">${train.ref}</span>
                             <span class="station-train-name">
                                 ${train[`name:${this.currentLanguage}`]}
-                                <span class="station-train-meta">${this.formatArrivalAndDuration(arrival, train.travel_time, train.frequency)}</span>
+                                <span class="station-train-meta">${metaText}</span>
                             </span>
                         </button>
                     </li>
@@ -218,7 +267,8 @@ export class SidebarContent {
         if (this.type === 'default') {
             const intro = document.getElementById('sidebar-default-intro');
             const footer = document.getElementById('sidebar-default-footer');
-            this.content.innerHTML = (intro ? intro.innerHTML : '')
+            this.content.innerHTML = this.renderDisruptionBanners()
+                + (intro ? intro.innerHTML : '')
                 + this.renderRouteLines()
                 + this.renderFeaturedStations()
                 + (footer ? footer.innerHTML : '');
@@ -265,7 +315,9 @@ export class SidebarContent {
         }
 
         if (this.type === 'route') {
-            this.content.innerHTML = this.renderRouteStops();
+            const disruption = disruptionForRoute(this.entity.ref);
+            this.content.innerHTML = (disruption ? this.renderDisruptionNotice(disruption) : '')
+                + this.renderRouteStops();
             return this.content;
         }
     }
@@ -350,11 +402,11 @@ export class SidebarContent {
             if (route.stop_time) {
                 meta.push(`${LanguageService.translate('stop_for')} ${route.stop_time} ${LanguageService.translate('minutes_short')}`);
             }
-            const metaText = meta.filter(Boolean).join(', ');
+            const metaText = this.joinMeta(route.ref, meta.filter(Boolean).join(', '));
 
             return `
                 <li>
-                    <button type="button" class="route-link station-train${metaText ? ' has-meta' : ''}" data-route-ref="${route.ref}">
+                    <button type="button" class="route-link station-train${metaText ? ' has-meta' : ''}${this.disruptionRowClass(route.ref)}" data-route-ref="${route.ref}">
                         <span class="station-train-time">${timeInfo || ''}</span>
                         <span class="train-number-badge is-small">${route.ref}</span>
                         <span class="station-train-name">

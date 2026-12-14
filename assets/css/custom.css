@@ -13,6 +13,10 @@
     --gr-border: #E3E6EA;
     --gr-border-strong: #D5D9DE;
     --gr-hover: #F2F4F6;
+    --gr-danger: #B42318;
+    --gr-danger-soft: #FEF3F2;
+    --gr-warning: #B54708;
+    --gr-warning-soft: #FFFAEB;
 }
 
 a {
@@ -318,6 +322,90 @@ body .maplibregl-map {
         text-decoration: underline;
         text-underline-offset: 3px;
     }
+}
+
+/* Temporary disruptions (data/disruptions.yaml): red for cancelled trains, amber for restrictions.
+   Train rows: a label at the start of the meta line, a cancelled train's time is struck through. */
+.disruption-label {
+    font-weight: 600;
+}
+.station-train.is-cancelled .disruption-label,
+.disruption-tag.is-cancelled {
+    color: var(--gr-danger);
+}
+.station-train.is-limited .disruption-label,
+.disruption-tag.is-limited {
+    color: var(--gr-warning);
+}
+.station-train.is-cancelled .station-train-time {
+    color: var(--gr-muted);
+    text-decoration: line-through;
+}
+
+/* Route list: a tag after the name */
+.disruption-tag {
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Notice box: route page, the panel for a selected train and the banners of the default panel */
+.disruption-notice {
+    margin: 0 0 16px;
+    padding: 12px 14px;
+    border-left: 4px solid var(--gr-warning);
+    border-radius: 8px;
+    background: var(--gr-warning-soft);
+    color: var(--gr-text);
+    font-size: 15px;
+    line-height: 1.5;
+}
+.disruption-notice.is-cancelled {
+    border-left-color: var(--gr-danger);
+    background: var(--gr-danger-soft);
+}
+.disruption-notice-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.disruption-notice-title {
+    flex: 1;
+    margin: 0;
+    font-weight: 700;
+}
+.disruption-notice-text {
+    margin-top: 4px;
+}
+.disruption-notice-text a {
+    color: var(--link-color);
+    text-decoration: underline;
+}
+.disruption-notice-trains {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+.disruption-notice-train {
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+.disruption-notice-dismiss {
+    display: flex;
+    flex-shrink: 0;
+    margin: -4px -6px 0 0;
+    padding: 6px;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    color: var(--gr-muted);
+    cursor: pointer;
+}
+.disruption-notice-dismiss:hover {
+    background: rgba(0, 0, 0, 0.06);
 }
 
 /* Stops of a train: route page and the panel */

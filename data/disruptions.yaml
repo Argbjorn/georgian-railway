@@ -1,0 +1,29 @@
+# Temporary disruptions: trains that are cancelled or run with restrictions.
+# Edited by hand; the notice is shown until the entry is removed (no dates are checked).
+# Format and where it is shown: CLAUDE.md, section "Временные отмены и ограничения".
+#
+# - id: 2026-12-kobuleti-track   # unique; the home page banner remembers dismissal by it
+#   routes: [11, 12]             # train numbers (ref)
+#   kind: cancelled              # cancelled — not running; limited — runs with restrictions
+#   text:                        # at the trains themselves; markdown, all three languages
+#     ru: Из-за ремонта путей между Кобулети и Батуми поезд отменён.
+#     en: ...
+#     ka: ...
+#   home_banner: false           # optional: no banner on the home page (shown by default)
+#   banner:                      # optional: the home page banner, if it needs a different text
+#     ru: Из-за ремонта путей между Кобулети и Батуми отменены поезда 11 и 12.
+#     en: ...
+#     ka: ...
+
+- id: 2026-12-kutaisi-rioni-catenary
+  routes: [633, 634, 681, 682, 683, 684]
+  kind: cancelled
+  text:
+    ru: "Из-за повреждения контактной сети от Кутаиси-1 до Риони электрички на этом направлении временно отменены."
+    en: "Due to damage to the overhead line between Kutaisi-1 and Rioni, electric trains on this line are temporarily cancelled."
+    ka: "ქუთაისი-1-სა და რიონს შორის საკონტაქტო ქსელის დაზიანების გამო ამ მიმართულებით ელმატარებლები დროებით გაუქმებულია."
+  home_banner: true
+  banner:
+    ru: "Из-за повреждения контактной сети от Кутаиси-1 до Риони электрички на этом направлении временно отменены: 681/682 и 683/684 между Кутаиси и Батуми, 633/634 между Кутаиси и Сачхере."
+    en: "Due to damage to the overhead line between Kutaisi-1 and Rioni, electric trains on this line are temporarily cancelled: 681/682 and 683/684 between Kutaisi and Batumi, 633/634 between Kutaisi and Sachkhere."
+    ka: "ქუთაისი-1-სა და რიონს შორის საკონტაქტო ქსელის დაზიანების გამო ამ მიმართულებით ელმატარებლები დროებით გაუქმებულია: 681/682 და 683/684 ქუთაისსა და ბათუმს შორის, 633/634 ქუთაისსა და საჩხერეს შორის."

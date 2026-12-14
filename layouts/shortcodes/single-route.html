@@ -111,7 +111,12 @@
 {{ $t := index $translations $lang }}
 
 <!-- Status -->
-{{ if and .Page.Params.active .Page.Params.start_date (gt (int .Page.Params.start_date) now.UnixMilli) }}
+{{- /* A temporary disruption (data/disruptions.yaml) replaces the "route is active" line */}}
+{{ $disruption := partial "disruption.html" .Page.Params.ref }}
+{{ if $disruption }}
+    {{ partial "disruption-notice.html" $disruption }}
+    <p>{{ T "lastUpdated" }}: {{ now.Format "02.01.2006" }}</p>
+{{ else if and .Page.Params.active .Page.Params.start_date (gt (int .Page.Params.start_date) now.UnixMilli) }}
     {{ $startTime := time (div (int .Page.Params.start_date) 1000) }}
     <p>{{ $t.status_upcoming }}: {{ $startTime.Format "02.01.2006" }}</p>
 {{ else if .Page.Params.active }}

@@ -4,6 +4,7 @@ import { InteractiveRoute } from "../route/InteractiveRoute.js";
 import { BottomSheet } from "./BottomSheet.js";
 import { routes } from "../route/routes-list.js";
 import { findLine } from "../route/routeLines.js";
+import { dismissDisruption } from "../../services/disruptions.js";
 
 class Sidebar {
     constructor(map, container, stationsGroup) {
@@ -138,6 +139,14 @@ class Sidebar {
 
         // Route click handler
         sidebarBody.addEventListener('click', async (e) => {
+            const dismissButton = e.target.closest('[data-action="dismiss-disruption"]');
+            if (dismissButton) {
+                const banner = dismissButton.closest('[data-disruption-id]');
+                dismissDisruption(banner.dataset.disruptionId);
+                banner.remove();
+                return;
+            }
+
             const lineCard = e.target.closest('.route-line-card');
             if (lineCard) {
                 const line = findLine(routes, lineCard.dataset.lineKey);

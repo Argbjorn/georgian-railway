@@ -1,7 +1,10 @@
-{{/* Compact route row for list pages. Context: route page. aria-label keeps the full title as the link name. */}}
+{{/* Compact route row for list pages. Context: route page. aria-label keeps the full title as the link name.
+     A temporary disruption (data/disruptions.yaml) adds a tag after the name. */}}
+{{ $disruption := partial "disruption.html" .Params.ref }}
 <li>
-  <a class="link-list-item" href="{{ .Permalink }}" aria-label="{{ .Title }}">
+  <a class="link-list-item" href="{{ .Permalink }}" aria-label="{{ .Title }}{{ with $disruption }}: {{ T (cond (eq .kind "cancelled") "disruptionCancelledShort" "disruptionLimitedShort") }}{{ end }}">
     <span class="train-number-badge is-small">{{ .Params.ref }}</span>
     <span class="link-list-text">{{ replaceRE `^[^:]*:\s*` "" .Title }}</span>
+    {{ with $disruption }}<span class="disruption-tag is-{{ .kind }}">{{ T (cond (eq .kind "cancelled") "disruptionCancelledShort" "disruptionLimitedShort") }}</span>{{ end }}
   </a>
 </li>
