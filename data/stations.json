@@ -375,8 +375,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "19:42",
-               "departure_time": "19:44",
+               "arrival_time": "19:39",
+               "departure_time": "19:41",
                "stop_time": 2
             },
             {
@@ -411,8 +411,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:06",
-               "departure_time": "21:09",
+               "arrival_time": "21:07",
+               "departure_time": "21:10",
                "stop_time": 3
             }
          ]
@@ -482,7 +482,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "20:42",
+               "departure_time": "20:41",
                "stop_time": null
             }
          ]
@@ -827,7 +827,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:48",
+               "departure_time": "18:47",
                "stop_time": null
             }
          ]
@@ -1381,7 +1381,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "22:11",
+               "departure_time": "22:10",
                "stop_time": null
             }
          ]
@@ -1455,7 +1455,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "22:26",
+               "departure_time": "22:25",
                "stop_time": null
             }
          ],
@@ -1708,8 +1708,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:47",
-               "departure_time": "21:49",
+               "arrival_time": "21:48",
+               "departure_time": "21:50",
                "stop_time": 2
             }
          ]
@@ -1975,7 +1975,7 @@
          44.6245231
       ],
       "code": "dzegvi",
-      "tier": "regular",
+      "tier": "halt",
       "name_en": "Dzegvi",
       "name_ka": "ძეგვი",
       "name_ru": "Дзегви",
@@ -2017,7 +2017,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "09:21",
+               "departure_time": "-",
                "stop_time": null
             },
             {
@@ -2029,7 +2029,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "19:10",
+               "departure_time": "-",
                "stop_time": null
             }
          ]
@@ -2061,8 +2061,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "13:18",
-               "departure_time": "13:19",
+               "arrival_time": "13:26",
+               "departure_time": "13:27",
                "stop_time": 1
             },
             {
@@ -2073,8 +2073,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "10:48",
-               "departure_time": "10:49",
+               "arrival_time": "10:52",
+               "departure_time": "10:53",
                "stop_time": 1
             },
             {
@@ -2463,7 +2463,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "20:53",
+               "departure_time": "20:52",
                "stop_time": null
             }
          ]
@@ -2533,7 +2533,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "20:12",
+               "departure_time": "20:11",
                "stop_time": null
             },
             {
@@ -2544,8 +2544,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "14:44",
-               "departure_time": "14:46",
+               "arrival_time": "14:57",
+               "departure_time": "14:59",
                "stop_time": 2
             },
             {
@@ -2568,8 +2568,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "22:31",
-               "departure_time": "22:33",
+               "arrival_time": "22:29",
+               "departure_time": "22:31",
                "stop_time": 2
             },
             {
@@ -2592,8 +2592,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "11:55",
-               "departure_time": "11:57",
+               "arrival_time": "11:57",
+               "departure_time": "11:59",
                "stop_time": 2
             },
             {
@@ -2675,7 +2675,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "19:55",
+               "departure_time": "19:54",
                "stop_time": null
             }
          ]
@@ -2764,8 +2764,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "13:21",
-               "departure_time": "13:23",
+               "arrival_time": "13:18",
+               "departure_time": "13:20",
                "stop_time": 2
             }
          ]
@@ -2858,8 +2858,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "12:43",
-               "departure_time": "12:44",
+               "arrival_time": "13:00",
+               "departure_time": "13:01",
                "stop_time": 1
             }
          ]
@@ -2891,8 +2891,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "14:16",
-               "departure_time": "14:17",
+               "arrival_time": "14:37",
+               "departure_time": "14:38",
                "stop_time": 1
             }
          ]
@@ -2962,7 +2962,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "20:34",
+               "departure_time": "20:33",
                "stop_time": null
             },
             {
@@ -2973,8 +2973,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "14:31",
-               "departure_time": "14:32",
+               "arrival_time": "14:44",
+               "departure_time": "14:45",
                "stop_time": 1
             },
             {
@@ -3056,7 +3056,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "19:39",
+               "departure_time": "19:38",
                "stop_time": null
             },
             {
@@ -3067,8 +3067,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "15:04",
-               "departure_time": "15:05",
+               "arrival_time": "15:17",
+               "departure_time": "15:18",
                "stop_time": 1
             },
             {
@@ -3150,7 +3150,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "19:31",
+               "departure_time": "19:30",
                "stop_time": null
             }
          ]
@@ -3183,8 +3183,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "13:28",
-               "departure_time": "13:30",
+               "arrival_time": "13:36",
+               "departure_time": "13:38",
                "stop_time": 2
             },
             {
@@ -3195,8 +3195,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "10:37",
-               "departure_time": "10:39",
+               "arrival_time": "10:41",
+               "departure_time": "10:43",
                "stop_time": 2
             },
             {
@@ -3207,8 +3207,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:18",
-               "departure_time": "21:20",
+               "arrival_time": "21:15",
+               "departure_time": "21:17",
                "stop_time": 2
             },
             {
@@ -3231,8 +3231,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "10:42",
-               "departure_time": "10:44",
+               "arrival_time": "10:43",
+               "departure_time": "10:45",
                "stop_time": 2
             },
             {
@@ -3436,7 +3436,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "21:07",
+               "departure_time": "21:06",
                "stop_time": null
             },
             {
@@ -3447,8 +3447,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "14:12",
-               "departure_time": "14:15",
+               "arrival_time": "14:20",
+               "departure_time": "14:23",
                "stop_time": 3
             },
             {
@@ -3471,8 +3471,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "22:02",
-               "departure_time": "22:05",
+               "arrival_time": "21:59",
+               "departure_time": "22:02",
                "stop_time": 3
             },
             {
@@ -3495,8 +3495,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "11:26",
-               "departure_time": "11:29",
+               "arrival_time": "11:27",
+               "departure_time": "11:30",
                "stop_time": 3
             },
             {
@@ -3552,8 +3552,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "12:47",
-               "departure_time": "12:48",
+               "arrival_time": "12:43",
+               "departure_time": "12:44",
                "stop_time": 1
             }
          ]
@@ -3597,9 +3597,9 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "12:35",
-               "departure_time": "12:37",
-               "stop_time": 2
+               "arrival_time": "12:32",
+               "departure_time": "12:36",
+               "stop_time": 4
             }
          ]
       }
@@ -3854,7 +3854,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "19:18",
+               "departure_time": "19:17",
                "stop_time": null
             }
          ]
@@ -4001,8 +4001,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "11:48",
-               "departure_time": "11:50",
+               "arrival_time": "11:59",
+               "departure_time": "12:01",
                "stop_time": 2
             },
             {
@@ -4013,8 +4013,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "20:14",
-               "departure_time": "20:16",
+               "arrival_time": "20:11",
+               "departure_time": "20:13",
                "stop_time": 2
             },
             {
@@ -4193,8 +4193,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:35",
-               "departure_time": "21:37",
+               "arrival_time": "21:36",
+               "departure_time": "21:38",
                "stop_time": 2
             }
          ]
@@ -4333,7 +4333,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "21:20",
+               "departure_time": "21:19",
                "stop_time": null
             },
             {
@@ -4461,8 +4461,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "12:31",
-               "departure_time": "12:35",
+               "arrival_time": "12:47",
+               "departure_time": "12:51",
                "stop_time": 4
             }
          ]
@@ -4579,8 +4579,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "13:43",
-               "departure_time": "13:44",
+               "arrival_time": "13:51",
+               "departure_time": "13:52",
                "stop_time": 1
             },
             {
@@ -4591,8 +4591,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "10:23",
-               "departure_time": "10:24",
+               "arrival_time": "10:27",
+               "departure_time": "10:28",
                "stop_time": 1
             },
             {
@@ -4603,8 +4603,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:33",
-               "departure_time": "21:34",
+               "arrival_time": "21:30",
+               "departure_time": "21:31",
                "stop_time": 1
             },
             {
@@ -4627,8 +4627,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "10:57",
-               "departure_time": "10:58",
+               "arrival_time": "10:58",
+               "departure_time": "10:59",
                "stop_time": 1
             },
             {
@@ -4744,8 +4744,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "14:00",
-               "departure_time": "14:02",
+               "arrival_time": "14:26",
+               "departure_time": "14:28",
                "stop_time": 2
             }
          ]
@@ -4778,8 +4778,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "13:54",
-               "departure_time": "13:55",
+               "arrival_time": "14:02",
+               "departure_time": "14:03",
                "stop_time": 1
             },
             {
@@ -4790,8 +4790,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "10:12",
-               "departure_time": "10:13",
+               "arrival_time": "10:16",
+               "departure_time": "10:17",
                "stop_time": 1
             },
             {
@@ -4802,8 +4802,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:44",
-               "departure_time": "21:45",
+               "arrival_time": "21:41",
+               "departure_time": "21:42",
                "stop_time": 1
             },
             {
@@ -4826,8 +4826,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "11:08",
-               "departure_time": "11:09",
+               "arrival_time": "11:09",
+               "departure_time": "11:10",
                "stop_time": 1
             },
             {
@@ -4969,7 +4969,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "19:01",
+               "departure_time": "19:00",
                "stop_time": null
             },
             {
@@ -4980,8 +4980,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "15:24",
-               "departure_time": "15:25",
+               "arrival_time": "15:37",
+               "departure_time": "15:38",
                "stop_time": 1
             },
             {
@@ -5091,8 +5091,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "13:13",
-               "departure_time": "13:33",
+               "arrival_time": "13:33",
+               "departure_time": "13:53",
                "stop_time": 20
             }
          ]
@@ -5242,8 +5242,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "11:40",
-               "departure_time": "11:41",
+               "arrival_time": "11:41",
+               "departure_time": "11:42",
                "stop_time": 1
             },
             {
@@ -5254,8 +5254,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "12:21",
-               "departure_time": "12:22",
+               "arrival_time": "12:37",
+               "departure_time": "12:38",
                "stop_time": 1
             }
          ]
@@ -5368,7 +5368,7 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "14:33",
+               "arrival_time": "14:59",
                "departure_time": "-",
                "stop_time": null
             }
@@ -5414,9 +5414,9 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "14:08",
-               "departure_time": "14:09",
-               "stop_time": 1
+               "arrival_time": "-",
+               "departure_time": "-",
+               "stop_time": null
             }
          ]
       }
@@ -5430,7 +5430,7 @@
          41.9718319
       ],
       "code": "platform16km",
-      "tier": "regular",
+      "tier": "halt",
       "name_en": "Platform 16 km",
       "name_ka": "ბაქანი 16 კმ",
       "name_ru": "Платформа 16 км",
@@ -5447,9 +5447,9 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "14:24",
-               "departure_time": "14:25",
-               "stop_time": 1
+               "arrival_time": "-",
+               "departure_time": "-",
+               "stop_time": null
             }
          ]
       }
@@ -5497,7 +5497,7 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "22:04",
+               "arrival_time": "22:05",
                "departure_time": "-",
                "stop_time": null
             }
@@ -5609,8 +5609,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "12:30",
-               "departure_time": "12:40",
+               "arrival_time": "12:34",
+               "departure_time": "12:44",
                "stop_time": 10
             },
             {
@@ -5621,9 +5621,9 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "11:29",
-               "departure_time": "11:36",
-               "stop_time": 7
+               "arrival_time": "11:37",
+               "departure_time": "11:43",
+               "stop_time": 6
             },
             {
                "ref": 869,
@@ -5633,8 +5633,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "20:29",
-               "departure_time": "20:36",
+               "arrival_time": "20:26",
+               "departure_time": "20:33",
                "stop_time": 7
             },
             {
@@ -5657,8 +5657,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "09:56",
-               "departure_time": "10:00",
+               "arrival_time": "09:57",
+               "departure_time": "10:01",
                "stop_time": 4
             },
             {
@@ -6066,8 +6066,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "11:59",
-               "departure_time": "12:05",
+               "arrival_time": "12:00",
+               "departure_time": "12:06",
                "stop_time": 6
             },
             {
@@ -6078,8 +6078,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "12:00",
-               "departure_time": "12:03",
+               "arrival_time": "12:14",
+               "departure_time": "12:17",
                "stop_time": 3
             },
             {
@@ -6090,8 +6090,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "20:00",
-               "departure_time": "20:03",
+               "arrival_time": "19:57",
+               "departure_time": "20:00",
                "stop_time": 3
             },
             {
@@ -6102,8 +6102,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "11:34",
-               "departure_time": "11:37",
+               "arrival_time": "11:35",
+               "departure_time": "11:38",
                "stop_time": 3
             },
             {
@@ -6126,8 +6126,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "20:46",
-               "departure_time": "20:49",
+               "arrival_time": "20:47",
+               "departure_time": "20:50",
                "stop_time": 3
             }
          ]
@@ -6310,8 +6310,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "12:12",
-               "departure_time": "12:17",
+               "arrival_time": "12:09",
+               "departure_time": "12:14",
                "stop_time": 5
             },
             {
@@ -6334,8 +6334,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "21:21",
-               "departure_time": "21:26",
+               "arrival_time": "21:22",
+               "departure_time": "21:27",
                "stop_time": 5
             }
          ]
@@ -6367,8 +6367,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "11:36",
-               "departure_time": "11:37",
+               "arrival_time": "11:37",
+               "departure_time": "11:38",
                "stop_time": 1
             },
             {
@@ -6379,8 +6379,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "12:25",
-               "departure_time": "12:26",
+               "arrival_time": "12:41",
+               "departure_time": "12:42",
                "stop_time": 1
             }
          ]
@@ -6472,8 +6472,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "12:52",
-               "departure_time": "12:53",
+               "arrival_time": "13:09",
+               "departure_time": "13:10",
                "stop_time": 1
             }
          ]
@@ -6506,8 +6506,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "12:53",
-               "departure_time": "12:54",
+               "arrival_time": "12:57",
+               "departure_time": "12:58",
                "stop_time": 1
             },
             {
@@ -6518,8 +6518,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "11:15",
-               "departure_time": "11:16",
+               "arrival_time": "11:24",
+               "departure_time": "11:25",
                "stop_time": 1
             }
          ]
@@ -6532,8 +6532,8 @@
          10776367476
       ],
       "coords": [
-         41.721053,
-         44.7995883
+         41.7210488,
+         44.7995841
       ],
       "code": "tbilisicentralstation",
       "tier": "main",
@@ -6787,7 +6787,7 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "15:46",
+               "arrival_time": "16:02",
                "departure_time": "-",
                "stop_time": null
             },
@@ -6799,7 +6799,7 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "23:27",
+               "arrival_time": "23:28",
                "departure_time": "-",
                "stop_time": null
             },
@@ -6811,7 +6811,7 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "12:51",
+               "arrival_time": "12:56",
                "departure_time": "-",
                "stop_time": null
             },
@@ -6977,7 +6977,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:39",
+               "departure_time": "18:38",
                "stop_time": null
             }
          ]
@@ -7122,8 +7122,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "13:00",
-               "departure_time": "13:04",
+               "arrival_time": "13:17",
+               "departure_time": "13:21",
                "stop_time": 4
             }
          ]
@@ -7550,7 +7550,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:53",
+               "departure_time": "18:52",
                "stop_time": null
             }
          ]
@@ -7669,8 +7669,8 @@
                "frequency": "every second day",
                "start_date": 1748822400000,
                "end_date": null,
-               "arrival_time": "13:04",
-               "departure_time": "13:07",
+               "arrival_time": "13:08",
+               "departure_time": "13:11",
                "stop_time": 3
             },
             {
@@ -7681,8 +7681,8 @@
                "frequency": "every second day",
                "start_date": 1748736000000,
                "end_date": null,
-               "arrival_time": "11:00",
-               "departure_time": "11:03",
+               "arrival_time": "11:04",
+               "departure_time": "11:07",
                "stop_time": 3
             },
             {
@@ -7693,8 +7693,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "20:57",
-               "departure_time": "21:00",
+               "arrival_time": "20:54",
+               "departure_time": "20:57",
                "stop_time": 3
             },
             {
@@ -7717,8 +7717,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "10:21",
-               "departure_time": "10:24",
+               "arrival_time": "10:22",
+               "departure_time": "10:25",
                "stop_time": 3
             },
             {
@@ -7774,7 +7774,7 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "13:36",
+               "arrival_time": "13:33",
                "departure_time": "-",
                "stop_time": null
             }
