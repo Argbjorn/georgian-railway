@@ -1,0 +1,23 @@
+# Old addresses that redirect to a current page: the key is the train number or the station code,
+# the values are the old paths, without the language prefix (Hugo adds it for ru and ka).
+# An old train number that is back in routes.json is skipped, so its own page is not overwritten.
+routes:
+  "802":
+    - /directions/tbilisi-batumi/
+    - /routes/806/
+    - /routes/808/
+  "803":
+    - /directions/batumi-tbilisi/
+    - /routes/805/
+    - /routes/807/
+stations:
+  aghstafa:
+    - /stations/ağstafastansiyası/
+  baku:
+    - /stations/bakı/
+  bilajari:
+    - /stations/biləcəri/
+  boyukkasik:
+    - /stations/böyükkəsik/
+  yevlakh:
+    - /stations/yevlaxstansiyası/

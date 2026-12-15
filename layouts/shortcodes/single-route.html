@@ -376,27 +376,4 @@
     {{ if .Page.Params.extended_description_en }}<p>{{ .Page.Params.extended_description_en | safeHTML }}</p>{{ end }}
 {{ end }}
 
-<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "item:": "{{ urls.AbsLangURL "routes" }}",
-          "name": {{ i18n "routes" }},
-          "url": "{{ urls.AbsLangURL "routes" }}"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item:": "{{ .Page.Permalink }}",
-          "name": {{ .Page.Title }},
-          "url": "{{ .Page.Permalink }}"
-        }
-      ]
-    }
-  </script>
-
 {{ partial "esd_calendar.html" (dict "Page" .Page "className" "esd-calendar") }}

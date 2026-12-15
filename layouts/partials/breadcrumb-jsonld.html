@@ -1,0 +1,11 @@
+{{- /* BreadcrumbList markup for search engines: Home > section > page. Google needs at least two items,
+     so the home page itself has none. */ -}}
+{{- if and (not .IsHome) (in (slice "page" "section") .Kind) -}}
+  {{- $items := slice -}}
+  {{- range .Ancestors.Reverse -}}
+    {{- $name := cond .IsHome site.Title .LinkTitle -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" $name "item" .Permalink) -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .LinkTitle "item" .Permalink) -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>
+{{- end -}}

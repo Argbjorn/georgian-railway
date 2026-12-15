@@ -39,19 +39,4 @@
   </div>
 </div>
 
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "item": "{{ urls.AbsLangURL "stations" }}",
-        "name": {{ i18n "stations" | jsonify }},
-        "url": "{{ urls.AbsLangURL "stations" }}"
-      }
-    ]
-  }
-</script>
 {{ end }}

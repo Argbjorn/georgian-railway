@@ -3,6 +3,10 @@ title: Georgian Railway Map
 baseURL: https://georailway.com
 
 defaultContentLanguage: en
+
+# Tags and categories are not used: without this their empty pages get into the sitemap
+disableKinds: [taxonomy, term]
+
 # params.images: the default share-preview image (og:image) of the language, used by pages without
 # their own (routes and stations set theirs). Drawn by scripts/make_share_images.py.
 languages:

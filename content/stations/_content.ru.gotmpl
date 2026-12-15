@@ -4,7 +4,6 @@
         "value" (printf "{{< single-station \"%v\" >}}" "ru")
     }}
     {{ $params := dict 
-        "layout" "stations-single"
         "coords" .coords
         "code" .code
         "name_en" .name_en
@@ -46,6 +45,7 @@
         "path" .code
         "title" .name_ru
         "params" $params
+        "aliases" (index site.Data.redirects.stations .code | default slice)
     }}
     {{ $.AddPage $page }}
 {{ end }}

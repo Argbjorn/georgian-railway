@@ -1,4 +1,8 @@
+{{- /* Redirects from old addresses (data/redirects.yaml), except those of trains that exist again */}}
+{{ $livePaths := slice }}
+{{ range site.Data.routes }}{{ $livePaths = $livePaths | append (printf "/routes/%v/" .ref) }}{{ end }}
 {{ range site.Data.routes }}
+    {{ $aliases := index site.Data.redirects.routes (string .ref) | default slice | complement $livePaths }}
     {{ $content := dict
         "mediaType" "text/markdown"
         "value" (printf "{{< single-route \"%v\" \"%v\" >}}" .online_tickets "ka")
@@ -39,6 +43,7 @@
         "title" (printf "მატარებელი %v: %s" .ref $name)
         "params" $params
         "weight" .ref
+        "aliases" $aliases
     }}
     {{ $.AddPage $page }}
 {{ end }}

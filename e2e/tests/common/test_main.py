@@ -7,7 +7,7 @@ from playwright.sync_api import expect
 def test_main_page_opens_and_has_correct_title(page, site_base_url):
     page.goto(site_base_url["en"])
     page.wait_for_load_state("networkidle")
-    assert page.title() == "Georgian Railway Map"
+    assert page.title() == "Trains of Georgia: map and timetables – Georgian Railway Map"
 
 @pytest.mark.parametrize("language", LANGUAGES)
 def test_main_page_has_correct_language_and_url(page, site_base_url, language):
