@@ -222,11 +222,11 @@
     <!-- Online tickets -->
         <dt>{{ $t.online_tickets }}</dt>
         <dd>
-    {{ if or (eq $online_tickets "true") (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 371) (eq (int .Page.Params.ref) 372) (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) }}
+    {{ if or (eq $online_tickets "true") (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 371) (eq (int .Page.Params.ref) 372) (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) (eq (int .Page.Params.ref) 39) (eq (int .Page.Params.ref) 40) }}
         {{ $t.available }}
         {{ if or (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 371) (eq (int .Page.Params.ref) 372) }}
             <a href="https://www.railway.am/eng" target="_blank">{{ $t.armenian_site }}</a>
-        {{ else if or (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) }}
+        {{ else if or (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) (eq (int .Page.Params.ref) 39) (eq (int .Page.Params.ref) 40) }}
             <a href="https://ticket.ady.az/en" target="_blank">{{ $t.azerbaijani_site }}</a>
         {{ else }}
             <a href="https://gr.com.ge/en" target="_blank">{{ $t.official_site }}</a>
