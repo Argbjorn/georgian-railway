@@ -44,13 +44,7 @@ ROUTE_SCHEMA = {
     "complete": {
       "type": "boolean"
     },
-    "online": {
-      "type": "boolean"
-    },
-    "online_tickets_current_site": {
-      "type": "boolean"
-    },
-    "online_tickets_new_site": {
+    "online_tickets": {
       "type": "boolean"
     },
     "train_type": {
@@ -147,9 +141,7 @@ ROUTE_SCHEMA = {
     "name:ru",
     "frequency",
     "complete",
-    "online",
-    "online_tickets_current_site",
-    "online_tickets_new_site",
+    "online_tickets",
     "has_arrival_time"
   ]
 }

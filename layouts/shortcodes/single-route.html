@@ -1,6 +1,5 @@
-{{ $online_tickets_current_site := .Get 0 }}
-{{ $online_tickets_new_site := .Get 1 }}
-{{ $lang := .Get 2 }}
+{{ $online_tickets := .Get 0 }}
+{{ $lang := .Get 1 }}
 {{ $stations := .Page.Params.stations }}
 
 {{ $translations := dict
@@ -23,8 +22,7 @@
         "from" "от"
         "online_tickets" "Онлайн билеты"
         "available" "доступны на"
-        "current_site" "официальном сайте"
-        "new_site" "официальном сайте"
+        "official_site" "официальном сайте"
         "armenian_site" "официальном сайте Южно-Кавказской железной дороги (Армения)"
         "azerbaijani_site" "официальном сайте Азербайджанских железных дорог"
         "not_available" "не доступны"
@@ -57,8 +55,7 @@
         "from" "from"
         "online_tickets" "Online tickets"
         "available" "available on the"
-        "current_site" "official website"
-        "new_site" "official website"
+        "official_site" "official website"
         "armenian_site" "official website of the South Caucasus Railway (Armenia)"
         "azerbaijani_site" "official website of Azerbaijan Railways"
         "not_available" "not available"
@@ -91,8 +88,7 @@
         "from" "დან"
         "online_tickets" "ონლაინ ბილეთები"
         "available" "ხელმისაწვდომია"
-        "current_site" "ოფიციალურ საიტზე"
-        "new_site" "ოფიციალურ საიტზე"
+        "official_site" "ოფიციალურ საიტზე"
         "armenian_site" "სამხრეთ კავკასიის რკინიგზის (სომხეთი) ოფიციალურ ვებგვერდზე"
         "azerbaijani_site" "აზერბაიჯანის რკინიგზის ოფიციალურ ვებგვერდზე"
         "not_available" "არაა ხელმისაწვდომი"
@@ -226,19 +222,14 @@
     <!-- Online tickets -->
         <dt>{{ $t.online_tickets }}</dt>
         <dd>
-    {{ if or (eq $online_tickets_current_site "true") (eq $online_tickets_new_site "true") (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) }}
+    {{ if or (eq $online_tickets "true") (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 371) (eq (int .Page.Params.ref) 372) (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) }}
         {{ $t.available }}
         {{ if or (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 371) (eq (int .Page.Params.ref) 372) }}
             <a href="https://www.railway.am/eng" target="_blank">{{ $t.armenian_site }}</a>
         {{ else if or (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) }}
             <a href="https://ticket.ady.az/en" target="_blank">{{ $t.azerbaijani_site }}</a>
         {{ else }}
-            {{ if eq $online_tickets_current_site "true" }}
-                <a href="https://ticket.railway.ge/" target="_blank">{{ $t.current_site }}</a>
-            {{ end }}
-            {{ if eq $online_tickets_new_site "true" }}
-                <a href="https://gr.com.ge/en" target="_blank">{{ $t.new_site }}</a>
-            {{ end }}
+            <a href="https://gr.com.ge/en" target="_blank">{{ $t.official_site }}</a>
         {{ end }}
     {{ else }}{{ $t.not_available }}
     {{ end }}</dd>

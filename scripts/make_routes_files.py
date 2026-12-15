@@ -115,7 +115,34 @@ def build_station(station, idx, total):
     return data
 
 
+def has_arrival_time(sheet_rows):
+    """Whether the train's sheet has separate arrival and departure columns instead of a single `time`."""
+    return bool(sheet_rows) and 'arrival_time' in sheet_rows[0]
+
+
+def is_schedule_complete(sheet_rows):
+    """Whether every time is known, except the arrival at the first station and the departure from the last one."""
+    last = len(sheet_rows) - 1
+    for idx, station in enumerate(sheet_rows):
+        if 'time' in station:
+            times = [station['time']]
+        else:
+            times = []
+            if idx != 0:
+                times.append(station['arrival_time'])
+            if idx != last:
+                times.append(station['departure_time'])
+        if any(time in (None, '', '-') for time in times):
+            return False
+    return True
+
+
 def build_route(row, gr_workbook):
+    sheet_exists = gr_workbook.is_sheet_exists(row["ref"])
+    sheet_rows = gr_workbook.get_route_stations_with_time(row["ref"]) if sheet_exists else []
+    # Temporary: accept the old column name until the column is renamed in the spreadsheet.
+    online_tickets_column = "online_tickets" if "online_tickets" in row else "online_tickets_new_site"
+
     route = {
         "id": int(row["id"]),
         "ref": int(row["ref"]),
@@ -126,13 +153,11 @@ def build_route(row, gr_workbook):
         "frequency": empty_to_none(row["frequency"]),
         "start_date": to_unixtime(row["start_date"]),
         "end_date": to_unixtime(row["end_date"]),
-        "complete": string_value_to_bool(row, "complete"),
-        "online": string_value_to_bool(row, "online"),
-        "online_tickets_current_site": string_value_to_bool(row, "online_tickets_current_site"),
-        "online_tickets_new_site": string_value_to_bool(row, "online_tickets_new_site"),
+        "complete": is_schedule_complete(sheet_rows),
+        "online_tickets": string_value_to_bool(row, online_tickets_column),
         "train_type": empty_to_none(row["train_type"]),
         "operator": empty_to_none(row["operator"]),
-        "has_arrival_time": string_value_to_bool(row, "has_arrival_time"),
+        "has_arrival_time": has_arrival_time(sheet_rows),
         "description_en": empty_to_none(row["description_en"]),
         "description_ru": empty_to_none(row["description_ru"]),
         "description_ka": empty_to_none(row["description_ka"]),
@@ -141,9 +166,8 @@ def build_route(row, gr_workbook):
         "extended_description_ka": empty_to_none(row["extended_description_ka"]),
     }
 
-    if gr_workbook.is_sheet_exists(row["ref"]):
-        stations_json = gr_workbook.get_route_stations_with_time(route["ref"])
-        route["stations"] = [build_station(s, idx, len(stations_json)) for idx, s in enumerate(stations_json)]
+    if sheet_exists:
+        route["stations"] = [build_station(s, idx, len(sheet_rows)) for idx, s in enumerate(sheet_rows)]
     elif row['active'] == 'y':
         raise ValueError(f"Route {row['ref']} is active but has no sheet in the spreadsheet")
 

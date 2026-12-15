@@ -1,7 +1,7 @@
 {{ range site.Data.routes }}
     {{ $content := dict
         "mediaType" "text/markdown"
-        "value" (printf "{{< single-route \"%v\" \"%v\" \"%v\" >}}" .online_tickets_current_site .online_tickets_new_site "en")
+        "value" (printf "{{< single-route \"%v\" \"%v\" >}}" .online_tickets "en")
     }}
     {{ $params := dict 
         "id" .id
@@ -12,7 +12,6 @@
         "start_date" .start_date
         "end_date" .end_date
         "complete" .complete
-        "online" .online
         "travel_time" .travel_time
         "price" .price
         "train_type" .train_type
