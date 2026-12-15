@@ -1744,54 +1744,54 @@
          {
             "code": "ureki",
             "role": "middle",
-            "departure_time": "09:15",
+            "departure_time": "09:16",
             "arrival_time": "09:13",
-            "stop_time": 2
+            "stop_time": 3
          },
          {
             "code": "natanebi",
             "role": "middle",
-            "departure_time": "09:27",
-            "arrival_time": "09:26",
+            "departure_time": "09:28",
+            "arrival_time": "09:27",
             "stop_time": 1
          },
          {
             "code": "ochkhamuri",
             "role": "middle",
-            "departure_time": "09:39",
-            "arrival_time": "09:38",
+            "departure_time": "09:40",
+            "arrival_time": "09:39",
             "stop_time": 1
          },
          {
             "code": "kobuleti",
             "role": "middle",
-            "departure_time": "09:51",
-            "arrival_time": "09:49",
+            "departure_time": "09:52",
+            "arrival_time": "09:50",
             "stop_time": 2
          },
          {
             "code": "chakvi",
             "role": "middle",
-            "departure_time": "10:06",
-            "arrival_time": "10:05",
+            "departure_time": "10:07",
+            "arrival_time": "10:06",
             "stop_time": 1
          },
          {
             "code": "makhinjauri",
             "role": "middle",
-            "departure_time": "10:21",
-            "arrival_time": "10:20",
+            "departure_time": "10:22",
+            "arrival_time": "10:21",
             "stop_time": 1
          },
          {
             "code": "batumicentral",
             "role": "end",
             "departure_time": "-",
-            "arrival_time": "10:25",
+            "arrival_time": "10:26",
             "stop_time": null
          }
       ],
-      "travel_time": "04:00",
+      "travel_time": "04:01",
       "price": {
          "price_type": "exact",
          "price": 2.0
@@ -4620,47 +4620,47 @@
          {
             "code": "zestafoni",
             "role": "start",
-            "departure_time": "07:00",
+            "departure_time": "06:50",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "dzirula",
             "role": "middle",
-            "departure_time": "07:20",
+            "departure_time": "07:08",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "07:44",
+            "departure_time": "07:25",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "08:07",
+            "departure_time": "07:46",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "08:23",
+            "departure_time": "08:02",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "khashuri",
             "role": "end",
-            "departure_time": "08:56",
+            "departure_time": "08:37",
             "arrival_time": null,
             "stop_time": null
          }
       ],
-      "travel_time": "01:56",
+      "travel_time": "01:47",
       "price": {
          "price_type": "exact",
          "price": 0.5
@@ -4701,7 +4701,7 @@
          {
             "code": "khashuri",
             "role": "start",
-            "departure_time": "16:50",
+            "departure_time": "17:00",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4715,7 +4715,7 @@
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "17:23",
+            "departure_time": "17:34",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4736,7 +4736,7 @@
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "17:39",
+            "departure_time": "17:50",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4750,26 +4750,26 @@
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "18:01",
+            "departure_time": "18:10",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "dzirula",
             "role": "middle",
-            "departure_time": "18:27",
+            "departure_time": "18:29",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "zestafoni",
             "role": "end",
-            "departure_time": "18:49",
+            "departure_time": "18:48",
             "arrival_time": null,
             "stop_time": null
          }
       ],
-      "travel_time": "01:59",
+      "travel_time": "01:48",
       "price": {
          "price_type": "exact",
          "price": 0.5
@@ -4817,14 +4817,14 @@
          {
             "code": "dzirula",
             "role": "middle",
-            "departure_time": "17:20",
+            "departure_time": "17:18",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "17:44",
+            "departure_time": "17:35",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4838,7 +4838,7 @@
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "18:07",
+            "departure_time": "17:56",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4859,7 +4859,7 @@
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "18:23",
+            "departure_time": "18:12",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4873,12 +4873,12 @@
          {
             "code": "khashuri",
             "role": "end",
-            "departure_time": "18:56",
+            "departure_time": "18:47",
             "arrival_time": null,
             "stop_time": null
          }
       ],
-      "travel_time": "01:56",
+      "travel_time": "01:47",
       "price": {
          "price_type": "exact",
          "price": 0.5
@@ -4933,7 +4933,7 @@
          {
             "code": "moliti",
             "role": "middle",
-            "departure_time": "08:23",
+            "departure_time": "08:24",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4954,7 +4954,7 @@
          {
             "code": "marelisi",
             "role": "middle",
-            "departure_time": "08:39",
+            "departure_time": "08:40",
             "arrival_time": null,
             "stop_time": null
          },
@@ -4968,26 +4968,26 @@
          {
             "code": "kharagauli",
             "role": "middle",
-            "departure_time": "09:01",
+            "departure_time": "09:00",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "dzirula",
             "role": "middle",
-            "departure_time": "09:27",
+            "departure_time": "09:19",
             "arrival_time": null,
             "stop_time": null
          },
          {
             "code": "zestafoni",
             "role": "end",
-            "departure_time": "09:49",
+            "departure_time": "09:38",
             "arrival_time": null,
             "stop_time": null
          }
       ],
-      "travel_time": "01:59",
+      "travel_time": "01:48",
       "price": {
          "price_type": "exact",
          "price": 0.5

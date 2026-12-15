@@ -1086,7 +1086,7 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "10:25",
+               "arrival_time": "10:26",
                "departure_time": "-",
                "stop_time": null
             },
@@ -1639,8 +1639,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "10:05",
-               "departure_time": "10:06",
+               "arrival_time": "10:06",
+               "departure_time": "10:07",
                "stop_time": 1
             },
             {
@@ -2086,7 +2086,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "07:20",
+               "departure_time": "07:08",
                "stop_time": null
             },
             {
@@ -2098,7 +2098,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:27",
+               "departure_time": "18:29",
                "stop_time": null
             },
             {
@@ -2110,7 +2110,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "17:20",
+               "departure_time": "17:18",
                "stop_time": null
             },
             {
@@ -2122,7 +2122,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "09:27",
+               "departure_time": "09:19",
                "stop_time": null
             },
             {
@@ -3256,7 +3256,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "07:44",
+               "departure_time": "07:25",
                "stop_time": null
             },
             {
@@ -3268,7 +3268,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:01",
+               "departure_time": "18:10",
                "stop_time": null
             },
             {
@@ -3280,7 +3280,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "17:44",
+               "departure_time": "17:35",
                "stop_time": null
             },
             {
@@ -3292,7 +3292,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "09:01",
+               "departure_time": "09:00",
                "stop_time": null
             },
             {
@@ -3336,7 +3336,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "16:50",
+               "departure_time": "17:00",
                "stop_time": null
             },
             {
@@ -3362,7 +3362,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "08:56",
+               "departure_time": "08:37",
                "stop_time": null
             },
             {
@@ -3374,7 +3374,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:56",
+               "departure_time": "18:47",
                "stop_time": null
             },
             {
@@ -3642,8 +3642,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "09:49",
-               "departure_time": "09:51",
+               "arrival_time": "09:50",
+               "departure_time": "09:52",
                "stop_time": 2
             },
             {
@@ -4506,8 +4506,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "10:20",
-               "departure_time": "10:21",
+               "arrival_time": "10:21",
+               "departure_time": "10:22",
                "stop_time": 1
             },
             {
@@ -4652,7 +4652,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "08:07",
+               "departure_time": "07:46",
                "stop_time": null
             },
             {
@@ -4664,7 +4664,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "17:39",
+               "departure_time": "17:50",
                "stop_time": null
             },
             {
@@ -4676,7 +4676,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:07",
+               "departure_time": "17:56",
                "stop_time": null
             },
             {
@@ -4688,7 +4688,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "08:39",
+               "departure_time": "08:40",
                "stop_time": null
             },
             {
@@ -4851,7 +4851,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "08:23",
+               "departure_time": "08:02",
                "stop_time": null
             },
             {
@@ -4863,7 +4863,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "17:23",
+               "departure_time": "17:34",
                "stop_time": null
             },
             {
@@ -4875,7 +4875,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:23",
+               "departure_time": "18:12",
                "stop_time": null
             },
             {
@@ -4887,7 +4887,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "08:23",
+               "departure_time": "08:24",
                "stop_time": null
             },
             {
@@ -5043,8 +5043,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "09:26",
-               "departure_time": "09:27",
+               "arrival_time": "09:27",
+               "departure_time": "09:28",
                "stop_time": 1
             },
             {
@@ -5299,8 +5299,8 @@
                "frequency": "daily",
                "start_date": null,
                "end_date": null,
-               "arrival_time": "09:38",
-               "departure_time": "09:39",
+               "arrival_time": "09:39",
+               "departure_time": "09:40",
                "stop_time": 1
             },
             {
@@ -7027,8 +7027,8 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": "09:13",
-               "departure_time": "09:15",
-               "stop_time": 2
+               "departure_time": "09:16",
+               "stop_time": 3
             },
             {
                "ref": 683,
@@ -7582,7 +7582,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "07:00",
+               "departure_time": "06:50",
                "stop_time": null
             },
             {
@@ -7620,7 +7620,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "18:49",
+               "departure_time": "18:48",
                "stop_time": null
             },
             {
@@ -7632,7 +7632,7 @@
                "start_date": null,
                "end_date": null,
                "arrival_time": null,
-               "departure_time": "09:49",
+               "departure_time": "09:38",
                "stop_time": null
             }
          ],
