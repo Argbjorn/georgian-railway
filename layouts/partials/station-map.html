@@ -2,6 +2,7 @@
 {{ $lat := index $coords 0 }}
 {{ $lng := index $coords 1 }}
 
+{{ partial "maplibre.html" . }}
 <div class="route-map-container">
     <div id="station-map" data-station-lat="{{ $lat }}" data-station-lng="{{ $lng }}" class="route-map-container">
         {{ partial "map-expand-controls.html" . }}

@@ -209,7 +209,7 @@ nav > a, li > a {
 }
 
 /* All maps (home page, station and route pages, fullscreen) use the site font instead of MapLibre's
-   Helvetica/Arial. maplibre-gl.css is linked after this file (custom/head-end.html), so a plain
+   Helvetica/Arial. maplibre-gl.css is linked after this file (partials/maplibre.html), so a plain
    .maplibregl-map would lose to it. Labels on the map itself come from the map style, not from CSS. */
 body .maplibregl-map {
     font-family: inherit;

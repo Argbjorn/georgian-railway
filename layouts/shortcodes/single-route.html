@@ -376,4 +376,9 @@
     {{ if .Page.Params.extended_description_en }}<p>{{ .Page.Params.extended_description_en | safeHTML }}</p>{{ end }}
 {{ end }}
 
-{{ partial "esd_calendar.html" (dict "Page" .Page "className" "esd-calendar") }}
+{{- /* Same condition as the calendar placeholder in the facts above */}}
+{{ with .Page.Params }}
+{{ if and .active .start_date (eq .frequency "every second day") }}
+    {{ partial "esd_calendar.html" (dict "Page" $.Page "className" "esd-calendar") }}
+{{ end }}
+{{ end }}

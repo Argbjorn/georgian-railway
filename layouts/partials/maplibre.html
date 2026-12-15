@@ -1,0 +1,5 @@
+{{- /* MapLibre, included by the map partials right before the map: pages without a map do not load it, and
+     the text above the map is shown without waiting for it. "defer" keeps it ahead of the map's module
+     script, which must come after this partial. */ -}}
+<link href="https://unpkg.com/maplibre-gl@4.1.1/dist/maplibre-gl.css" rel="stylesheet" />
+<script defer src="https://unpkg.com/maplibre-gl@4.1.1/dist/maplibre-gl.js"></script>
