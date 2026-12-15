@@ -140,8 +140,6 @@ def is_schedule_complete(sheet_rows):
 def build_route(row, gr_workbook):
     sheet_exists = gr_workbook.is_sheet_exists(row["ref"])
     sheet_rows = gr_workbook.get_route_stations_with_time(row["ref"]) if sheet_exists else []
-    # Temporary: accept the old column name until the column is renamed in the spreadsheet.
-    online_tickets_column = "online_tickets" if "online_tickets" in row else "online_tickets_new_site"
 
     route = {
         "id": int(row["id"]),
@@ -154,7 +152,7 @@ def build_route(row, gr_workbook):
         "start_date": to_unixtime(row["start_date"]),
         "end_date": to_unixtime(row["end_date"]),
         "complete": is_schedule_complete(sheet_rows),
-        "online_tickets": string_value_to_bool(row, online_tickets_column),
+        "online_tickets": string_value_to_bool(row, "online_tickets"),
         "train_type": empty_to_none(row["train_type"]),
         "operator": empty_to_none(row["operator"]),
         "has_arrival_time": has_arrival_time(sheet_rows),
