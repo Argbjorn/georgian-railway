@@ -1,0 +1,50 @@
+# Where train tickets are sold online: the "Online tickets" line of route pages. Edited by hand.
+# Rules: CLAUDE.md, section "Онлайн-билеты". Checked by scripts/tests/test_data_tickets_file.py.
+#
+# sites: site code -> address and name in three languages. The name is put into a sentence, so it must fit it:
+#   ru "доступны на ...", en "available on the ...", ka "ხელმისაწვდომია ...".
+# trains: groups of trains sold on the same sites. A train belongs to one group at most;
+# a train that is not listed is shown as having no online tickets.
+#   - routes: [371, 372]   # train numbers (ref)
+#     sites: [scr, gr]     # in the order shown on the page
+#     note:                # optional: small text under the links, markdown, all three languages
+#       ru: ...
+#       en: ...
+#       ka: ...
+
+sites:
+  gr:
+    url: https://gr.com.ge/en
+    name:
+      ru: сайте Грузинской железной дороги
+      en: Georgian Railway website
+      ka: საქართველოს რკინიგზის ვებგვერდზე
+  scr:
+    url: https://www.railway.am/eng
+    name:
+      ru: сайте Южно-Кавказской железной дороги (Армения)
+      en: website of the South Caucasus Railway (Armenia)
+      ka: სამხრეთ კავკასიის რკინიგზის (სომხეთი) ვებგვერდზე
+  ady:
+    url: https://ticket.ady.az/en
+    name:
+      ru: сайте Азербайджанских железных дорог
+      en: website of Azerbaijan Railways
+      ka: აზერბაიჯანის რკინიგზის ვებგვერდზე
+
+trains:
+  - routes: [801, 802, 803, 804, 853, 854, 869, 870, 873, 874]
+    sites: [gr]
+
+  - routes: [37, 38, 39, 40]
+    sites: [ady]
+
+  - routes: [201, 202]
+    sites: [scr]
+
+  - routes: [371, 372]
+    sites: [scr, gr]
+    note:
+      ru: На сайте Грузинской железной дороги можно выбрать место, на сайте Южно-Кавказской — нельзя.
+      en: You can choose your seat on the Georgian Railway website, but not on the South Caucasus Railway one.
+      ka: საქართველოს რკინიგზის ვებგვერდზე შეგიძლიათ ადგილის არჩევა, სამხრეთ კავკასიის რკინიგზის ვებგვერდზე კი — არა.

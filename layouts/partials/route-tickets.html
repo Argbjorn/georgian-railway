@@ -1,0 +1,22 @@
+{{- /* The "Online tickets" line of a route page: sites that sell tickets for the train (data/tickets.yaml).
+     Takes the page. The file is validated by scripts/tests/test_data_tickets_file.py. */ -}}
+{{- $ref := string .Params.ref -}}
+{{- $entry := dict -}}
+{{- range $group := site.Data.tickets.trains -}}
+    {{- range $group.routes }}{{ if eq (string .) $ref }}{{ $entry = $group }}{{ end }}{{ end -}}
+{{- end }}
+        <dt>{{ T "onlineTickets" }}</dt>
+        <dd>
+            {{- with $entry.sites }}
+            {{ T "ticketsAvailable" }}
+            {{- range $index, $code := . }}
+                {{- $site := index site.Data.tickets.sites $code }}
+                {{ if $index }}{{ T "ticketsAnd" }} {{ end }}<a href="{{ $site.url }}" target="_blank">{{ partial "localized.html" $site.name }}</a>
+            {{- end }}
+            {{- with $entry.note }}
+            <span class="route-facts-note">{{ partial "localized.html" . | markdownify }}</span>
+            {{- end }}
+            {{- else }}
+            {{ T "ticketsNotAvailable" }}
+            {{- end }}
+        </dd>

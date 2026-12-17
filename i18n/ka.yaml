@@ -37,3 +37,7 @@ price: ფასი
 priceFrom: "{{ .Price }}-დან"
 priceDynamic: ფასები დინამიკურია და ძლიერ იცვლება, აქ მითითებულია მხოლოდ მიახლოებითი ფასები.
 classDetails: დაწვრილებით კლასების შესახებ
+onlineTickets: "ონლაინ ბილეთები"
+ticketsAvailable: "ხელმისაწვდომია"
+ticketsAnd: "და"
+ticketsNotAvailable: "არაა ხელმისაწვდომი"

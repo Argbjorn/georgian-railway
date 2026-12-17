@@ -38,3 +38,7 @@ price: Price
 priceFrom: "from {{ .Price }}"
 priceDynamic: Prices are dynamic and vary a lot, these figures are only a rough guide.
 classDetails: More about classes
+onlineTickets: "Online tickets"
+ticketsAvailable: "available on the"
+ticketsAnd: "and on the"
+ticketsNotAvailable: "not available"

@@ -132,7 +132,6 @@ def build_route(row, gr_workbook):
         "start_date": to_unixtime(row["start_date"]),
         "end_date": to_unixtime(row["end_date"]),
         "complete": is_schedule_complete(sheet_rows),
-        "online_tickets": string_value_to_bool(row, "online_tickets"),
         "train_type": empty_to_none(row["train_type"]),
         "operator": empty_to_none(row["operator"]),
         "has_arrival_time": has_arrival_time(sheet_rows),

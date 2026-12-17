@@ -44,9 +44,6 @@ ROUTE_SCHEMA = {
     "complete": {
       "type": "boolean"
     },
-    "online_tickets": {
-      "type": "boolean"
-    },
     "train_type": {
         "anyOf": [
                 {"type": "string", 
@@ -118,7 +115,6 @@ ROUTE_SCHEMA = {
     "name:ru",
     "frequency",
     "complete",
-    "online_tickets",
     "has_arrival_time"
   ]
 }
