@@ -1,5 +1,5 @@
-# Builds the GTFS feed from data/routes.json and data/stations.json (run after make_routes_files
-# and make_stations_files). Feed files are written to build/gtfs/ and zipped into
+# Builds the GTFS feed from data/routes.json, data/stations.json and data/station_descriptions.yaml
+# (run after make_routes_files and make_stations_files). Feed files are written to build/gtfs/ and zipped into
 # static/gtfs/georgian-railway.zip, which Hugo publishes with the site. Field mapping and decisions:
 # scripts/GTFS.md.
 import os
@@ -9,11 +9,11 @@ import zipfile
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from config import (ROUTES_JSON_PATH, STATIONS_JSON_PATH, ROUTES_GEODATA_DIR, GTFS_BUILD_DIR,
-                    GTFS_ZIP_PATH)
+                    GTFS_ZIP_PATH, STATION_DESCRIPTIONS_PATH)
 from gtfs import (agency, attributions, calendar, calendar_dates, feed_info, routes as gtfs_routes, shapes, stop_times,
                   stops, translations, trips)
 from gtfs.services import feed_window, split_by_service, unique_services
-from gtfs.source import load_json, select_routes
+from gtfs.source import load_json, load_stations, select_routes
 from gtfs.writer import write_table
 
 
@@ -33,7 +33,7 @@ def make_gtfs(output_dir=GTFS_BUILD_DIR, zip_path=GTFS_ZIP_PATH, today=None):
     routes, idle_refs = split_by_service(routes, window)
     if idle_refs:
         print(f'Trains without service days in {window.start}..{window.end}, skipped: {idle_refs}')
-    stations = load_json(STATIONS_JSON_PATH)
+    stations = load_stations(STATIONS_JSON_PATH, STATION_DESCRIPTIONS_PATH)
     lines = gtfs_routes.group_lines(routes)
     services = unique_services(routes, window)
     shape_rows, shape_ids, shape_warnings = shapes.build_shapes(routes, stations, ROUTES_GEODATA_DIR)

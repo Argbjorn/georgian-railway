@@ -51,16 +51,6 @@ def get_station_gr_code(station_name):
     return _gr_codes_by_name.get(station_name.lower(), '00000')
 
 
-def get_existing_station_descriptions():
-    """Первоисточником описаний станций является stations.json. Поэтому при обновлении stations-list.js и stations.json
-     сначала сохраняем существующие описания и добавляем их обратно в пересозданный файл"""
-    with open(STATIONS_JSON_PATH, 'r', encoding='utf-8') as file:
-        stations = json.load(file)
-    if isinstance(stations, list):
-        return {s['code']: s['description'] for s in stations if 'description' in s}
-    return {code: data['description'] for code, data in stations.items() if 'description' in data}
-
-
 TIME_RE = re.compile(r'^\d{1,2}:\d{2}$')
 
 
@@ -120,7 +110,6 @@ def get_routes_for_stations():
 def make_stations_json():
     all_route_osm_ids = gr_workbook.get_all_routes_osm_id(show_on_site_only=True)
     stops_data = overpass.get_route_stops_data(all_route_osm_ids)
-    station_descriptions = get_existing_station_descriptions()
     stations_with_routes = get_routes_for_stations()
     station_meta = load_station_meta()
     stations_dict = {}
@@ -148,8 +137,6 @@ def make_stations_json():
                             }
             if 'icon' in meta:
                 station_data['icon'] = meta['icon']
-            if code in station_descriptions:
-                station_data['description'] = station_descriptions[code]
             if code in stations_with_routes:
                 station_data['routes'] = stations_with_routes[code]
             stations_dict[code] = station_data

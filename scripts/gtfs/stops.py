@@ -4,7 +4,7 @@ from urllib.parse import quote
 
 from .config import LANG_URL_PREFIX, SITE_URL, STOP_TIMEZONES
 from .ids import stop_id
-from .text import html_to_text
+from .text import markdown_to_text
 
 FILE_NAME = 'stops.txt'
 FIELDS = [
@@ -34,7 +34,7 @@ def station_url(station_code, lang='en'):
 
 
 def station_description(station, lang='en'):
-    return html_to_text((station.get('description') or {}).get(lang))
+    return markdown_to_text((station.get('description') or {}).get(lang))
 
 
 def used_station_codes(routes):

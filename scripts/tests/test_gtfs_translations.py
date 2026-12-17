@@ -2,8 +2,8 @@ from gtfs import agency, routes, translations
 from gtfs.config import AGENCY_NAME_TRANSLATIONS
 from gtfs.ids import stop_id
 from gtfs.stops import used_station_codes
-from gtfs.source import load_json, select_routes
-from utils import ROUTES_FILE, STATIONS_FILE
+from gtfs.source import load_json, load_stations, select_routes
+from utils import ROUTES_FILE, STATION_DESCRIPTIONS_FILE, STATIONS_FILE
 
 
 def train(ref, start, end, names):
@@ -69,7 +69,7 @@ class TestBuildTranslations:
 class TestRealData:
     def test_every_record_exists_in_feed(self):
         trains = select_routes(load_json(ROUTES_FILE))
-        stations = load_json(STATIONS_FILE)
+        stations = load_stations(STATIONS_FILE, STATION_DESCRIPTIONS_FILE)
         lines = routes.group_lines(trains)
         rows = translations.build_translations(agency.build_agency(trains), trains, stations, lines)
         records = {

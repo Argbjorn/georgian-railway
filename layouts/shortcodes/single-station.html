@@ -26,7 +26,10 @@
 
 {{ $t := index $translations $lang }}
 
-<div class="station-page-description">{{ index .Page.Params.description $lang | markdownify }}</div>
+{{- /* The text is markdown and may contain HTML (data/station_descriptions.yaml) */}}
+{{ with index site.Data.station_descriptions .Page.Params.code }}
+<div class="station-page-description">{{ $.Page.RenderString (dict "display" "block") (partial "localized.html" .) }}</div>
+{{ end }}
 
 <div class="station-page-content">
 {{ if eq .Page.Params.tier "halt" }}

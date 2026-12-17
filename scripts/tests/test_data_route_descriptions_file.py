@@ -1,45 +1,10 @@
 """Tests for data/route_descriptions.yaml: the Hugo template trusts the file, so typos must be caught here."""
 
-import re
-from html.parser import HTMLParser
-
 import pytest
 import yaml
-from utils import ROUTE_DESCRIPTIONS_FILE
+from utils import ROUTE_DESCRIPTIONS_FILE, find_text_errors
 
-LANGUAGES = {'ru', 'en', 'ka'}
 TEXT_FIELDS = {'short', 'full'}
-VOID_TAGS = {'br', 'hr', 'img', 'input', 'source', 'wbr', 'col', 'embed', 'track'}
-
-
-class TagChecker(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.open_tags = []
-        self.errors = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag not in VOID_TAGS:
-            self.open_tags.append(tag)
-
-    def handle_startendtag(self, tag, attrs):
-        # Browsers ignore the slash in <div/> (but not inside svg), so the tag stays open
-        if 'svg' not in self.open_tags:
-            self.handle_starttag(tag, attrs)
-
-    def handle_endtag(self, tag):
-        if self.open_tags and self.open_tags[-1] == tag:
-            self.open_tags.pop()
-        else:
-            self.errors.append(f"unexpected </{tag}>")
-
-
-def find_html_errors(text):
-    checker = TagChecker()
-    # Markdown autolinks (<https://...>) are not tags
-    checker.feed(re.sub(r'<https?://[^>\s]*>', '', text))
-    checker.close()
-    return checker.errors + [f"<{tag}> is not closed" for tag in checker.open_tags]
 
 
 def find_errors(data):
@@ -62,15 +27,7 @@ def find_errors(data):
         if not TEXT_FIELDS & set(entry):
             errors.append(f"{refs}: no text")
         for field in sorted(TEXT_FIELDS & set(entry)):
-            texts = entry[field]
-            if not isinstance(texts, dict) or set(texts) != LANGUAGES:
-                errors.append(f"{refs}, {field}: expected a text in each of {sorted(LANGUAGES)}")
-                continue
-            for lang, text in texts.items():
-                if not isinstance(text, str) or not text.strip():
-                    errors.append(f"{refs}, {field}, {lang}: empty text")
-                else:
-                    errors += [f"{refs}, {field}, {lang}: {e}" for e in find_html_errors(text)]
+            errors += [f"{refs}, {field}, {e}" for e in find_text_errors(entry[field])]
     return errors
 
 

@@ -3,9 +3,9 @@ import pytest
 from gtfs import stops
 from gtfs.config import STOP_TIMEZONES
 from gtfs.ids import stop_id
-from gtfs.source import load_json, select_routes
-from gtfs.text import html_to_text
-from utils import ROUTES_FILE, STATIONS_FILE
+from gtfs.source import load_json, load_stations, select_routes
+from gtfs.text import html_to_text, markdown_to_text
+from utils import ROUTES_FILE, STATION_DESCRIPTIONS_FILE, STATIONS_FILE
 
 
 def station(code, **extra):
@@ -42,6 +42,15 @@ class TestHtmlToText:
     def test_empty(self):
         assert html_to_text(None) == ''
         assert html_to_text('') == ''
+
+
+class TestMarkdownToText:
+    def test_markdown_and_html(self):
+        value = '## Title\n\nBus #3 to [Rioni](/stations/rioni/).\n**Open** 8:00<br>22:00\n\n- one\n- two\n'
+        assert markdown_to_text(value) == 'Title Bus #3 to Rioni. Open 8:00 22:00 one two'
+
+    def test_empty(self):
+        assert markdown_to_text(None) == ''
 
 
 class TestBuildStops:
@@ -95,10 +104,11 @@ class TestRealData:
 
     def test_builds_from_current_data(self):
         routes = select_routes(load_json(ROUTES_FILE))
-        rows = stops.build_stops(routes, load_json(STATIONS_FILE))
+        rows = stops.build_stops(routes, load_stations(STATIONS_FILE, STATION_DESCRIPTIONS_FILE))
         assert rows
         assert all(row['stop_id'].isascii() for row in rows)
-        assert all('<' not in row['stop_desc'] for row in rows)
+        assert any(row['stop_desc'] for row in rows)
+        assert not any(mark in row['stop_desc'] for row in rows for mark in ('<', '](', '**', '\n'))
 
     def test_timezone_config_refers_to_existing_stations(self):
         assert set(STOP_TIMEZONES) <= set(load_json(STATIONS_FILE))

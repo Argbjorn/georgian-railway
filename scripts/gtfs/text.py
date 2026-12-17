@@ -28,3 +28,13 @@ def html_to_text(value):
     parser.feed(value)
     parser.close()
     return re.sub(r'\s+', ' ', ''.join(parser.parts)).strip()
+
+
+def markdown_to_text(value):
+    """Plain text of a description: markdown with optional HTML. Covers links, bold, headings and list markers."""
+    if not value:
+        return ''
+    value = re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', value)
+    value = re.sub(r'\*\*(.+?)\*\*', r'\1', value)
+    value = re.sub(r'^\s*(?:#{1,6}|[-*])\s+', '', value, flags=re.MULTILINE)
+    return html_to_text(value)

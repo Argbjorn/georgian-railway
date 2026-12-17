@@ -48,15 +48,6 @@ STATIONS_SCHEMA = {
     "gr_code": {
       "type": ["integer", "string"]
     },
-    "description": {
-      "type": "object",
-      "properties": {
-        "en": {"type": "string", "minLength": 1},
-        "ru": {"type": "string", "minLength": 1},
-        "ka": {"type": "string", "minLength": 1}
-      },
-      "required": ["en", "ru"]
-    },
     "routes": {
       "type": "object",
       "properties": {
