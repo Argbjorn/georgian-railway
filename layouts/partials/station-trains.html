@@ -1,0 +1,26 @@
+{{- /* Titled list of trains on a station page, by time. Takes a dict: title, trains (a list from the station's
+     routes), arrival (show the arrival time where it is known instead of the departure time). */ -}}
+{{ $arrival := .arrival }}
+{{ $nameKey := printf "name_%s" site.Language.Lang }}
+{{ $trains := slice }}
+{{ range .trains }}
+    {{ if not (partial "is-upcoming.html" .) }}
+        {{ $time := .departure_time }}
+        {{ if and $arrival .arrival_time }}{{ $time = .arrival_time }}{{ end }}
+        {{ $trains = $trains | append (dict
+            "time" $time
+            "ref" .ref
+            "name" (index . $nameKey)
+            "frequency" .frequency
+            "stop_time" .stop_time
+        ) }}
+    {{ end }}
+{{ end }}
+{{ if $trains }}
+<h2 class="section-title not-prose">{{ .title }}</h2>
+<ul class="station-trains not-prose">
+{{ range sort $trains "time" }}
+    {{ partial "route-link.html" . }}
+{{ end }}
+</ul>
+{{ end }}

@@ -1,177 +1,48 @@
-{{ $lang := .Get 0 }}
-{{ $stations := .Page.Params.stations }}
-
-{{ $translations := dict
-    "ru" (dict
-        "analogue" "Другие поезда в этом направлении"
-        "status_active" "✅ Маршрут активен. Последние изменения"
-        "status_upcoming" "🔜 Маршрут скоро запускается. Начало"
-        "status_inactive" "❌ Маршрут не активен. Последние изменения"
-        "frequency" "Частота"
-        "frequency_daily" "ежедневно"
-        "frequency_every_second_day" "через день"
-        "frequency_on_even_days" "по чётным числам"
-        "frequency_on_odd_days" "по нечётным числам"
-        "frequency_on_workdays" "по рабочим дням"
-        "travel_time" "Время в пути"
-        "hours_short" "ч"
-        "minutes_short" "мин"
-        "train_type" "Тип поезда"
-        "uncomplete_disclaimer" "🚧 В официальном расписании нет информации о времени прибытия на часть станций"
-        "schedule" "Расписание"
-        "station" "Станция"
-        "arrival" "Прибытие"
-        "stop" "Стоянка, мин"
-        "departure" "Отправление"
-        "back_to_map" "На полную карту поездов"
-        "route_on_map" "Маршрут на карте"
-        "reverse" "Обратные поезда"
-    )
-    "en" (dict
-        "analogue" "Other trains in this direction"
-        "status_active" "✅ Route is currently active. Last updated"
-        "status_upcoming" "🔜 Route is coming soon. Starts"
-        "status_inactive" "❌ Route is currently inactive. Last updated"
-        "frequency" "Frequency"
-        "frequency_daily" "daily"
-        "frequency_every_second_day" "every second day"
-        "frequency_on_even_days" "on even days"
-        "frequency_on_odd_days" "on odd days"
-        "frequency_on_workdays" "on workdays"
-        "travel_time" "Travel time"
-        "hours_short" "h"
-        "minutes_short" "min"
-        "train_type" "Train type"
-        "uncomplete_disclaimer" "🚧 The official timetable has no arrival times for some stations"
-        "schedule" "Schedule"
-        "station" "Station"
-        "arrival" "Arrival"
-        "stop" "Stop, min"
-        "departure" "Departure"
-        "back_to_map" "To the entire routes map"
-        "route_on_map" "Route on the map"
-        "reverse" "Trains in the opposite direction"
-    )
-    "ka" (dict
-        "analogue" "სხვა მარშრუტები ამ მიმართულებაში"
-        "status_active" "✅ მარშრუტი აქტიურია. ბოლო ცვლილებები"
-        "status_upcoming" "🔜 მარშრუტი მალე იწყება. დაწყება"
-        "status_inactive" "❌ მარშრუტი აქტიური არაა. ბოლო ცვლილებები"
-        "frequency" "სიხშირე"
-        "frequency_daily" "ყოველდღიურად"
-        "frequency_every_second_day" "თითოეული მეორე დღისთვის"
-        "frequency_on_even_days" "ზუთ დღეებში"
-        "frequency_on_odd_days" "კენტ დღეებში"
-        "frequency_on_workdays" "სამუშაო დღეებში"
-        "travel_time" "მოგზაურობის დრო"
-        "hours_short" "სთ"
-        "minutes_short" "წთ"
-        "train_type" "მატარებლის ტიპი"
-        "uncomplete_disclaimer" "🚧 ოფიციალურ განრიგში ზოგიერთ სადგურზე ჩამოსვლის დრო მითითებული არ არის"
-        "schedule" "განრიგი"
-        "station" "სადგური"
-        "arrival" "ჩამოსვლა"
-        "stop" "გამგზავრება, წ"
-        "departure" "გამგზავრება"
-        "back_to_map" "მარშრუტთა სრულ რუკაზე დაბრუნება"
-        "route_on_map" "მარშრუტი რუკაზე"
-        "reverse" "მატარებლები საპირისპირო მიმართულებით"
-    )
-}}
-
-{{ $t := index $translations $lang }}
+{{ $params := .Page.Params }}
+{{ $stations := $params.stations }}
+{{ $nameKey := printf "name_%s" site.Language.Lang }}
+{{ $hasCalendar := and $params.active $params.start_date (eq $params.frequency "every second day") }}
 
 <!-- Status -->
 {{- /* A temporary disruption (data/disruptions.yaml) replaces the "route is active" line */}}
-{{ $disruption := partial "disruption.html" .Page.Params.ref }}
+{{ $disruption := partial "disruption.html" $params.ref }}
 {{ if $disruption }}
     {{ partial "disruption-notice.html" $disruption }}
     <p>{{ T "lastUpdated" }}: {{ now.Format "02.01.2006" }}</p>
-{{ else if and .Page.Params.active .Page.Params.start_date (gt (int .Page.Params.start_date) now.UnixMilli) }}
-    {{ $startTime := time (div (int .Page.Params.start_date) 1000) }}
-    <p>{{ $t.status_upcoming }}: {{ $startTime.Format "02.01.2006" }}</p>
-{{ else if .Page.Params.active }}
-    <p>{{ $t.status_active }}: {{ now.Format "02.01.2006" }}</p>
+{{ else if and $params.active (partial "is-upcoming.html" $params) }}
+    {{ $startTime := time (div (int $params.start_date) 1000) }}
+    <p>{{ T "routeStatusUpcoming" }}: {{ $startTime.Format "02.01.2006" }}</p>
+{{ else if $params.active }}
+    <p>{{ T "routeStatusActive" }}: {{ now.Format "02.01.2006" }}</p>
 {{ else }}
-    <p>{{ $t.status_inactive }}: {{ now.Format "02.01.2006" }}</p>
+    <p>{{ T "routeStatusInactive" }}: {{ now.Format "02.01.2006" }}</p>
 {{ end }}
 
 {{ partial "route-description.html" (dict "page" .Page "field" "short") }}
 
-{{ if .Page.Params.active }}
+{{ if $params.active }}
     <dl class="route-facts not-prose">
     <!-- Frequency -->
-        <dt>{{ $t.frequency }}</dt>
+        {{ $frequency := partial "frequency.html" $params.frequency }}
+        <dt>{{ T "frequency" }}</dt>
         <dd>
-        {{ if eq .Page.Params.frequency "daily" }}
-            {{ $t.frequency_daily }}
-        {{ else if eq .Page.Params.frequency "every second day" }}
-            {{ if .Page.Params.start_date }}
-                <span class="esd-calendar" data-timestamp="{{ .Page.Params.start_date }}" {{ if .Page.Params.end_date }}data-end-date="{{ .Page.Params.end_date }}"{{ end }} data-lang="{{ $lang }}">{{ $t.frequency_every_second_day }}</span>
-            {{ else }}
-                {{ $t.frequency_every_second_day }}
-            {{ end }}
-        {{ else if eq .Page.Params.frequency "on even days" }}
-            {{ $t.frequency_on_even_days }}
-        {{ else if eq .Page.Params.frequency "on odd days" }}
-            {{ $t.frequency_on_odd_days }}
-        {{ else if eq .Page.Params.frequency "on workdays" }}
-            {{ $t.frequency_on_workdays }}
-        {{ else if eq $lang "ru" }}
-            {{ $months := dict 
-                "January" "января"
-                "February" "февраля" 
-                "March" "марта" 
-                "April" "апреля" 
-                "May" "мая" 
-                "June" "июня" 
-                "July" "июля" 
-                "August" "августа" 
-                "September" "сентября" 
-                "October" "октября" 
-                "November" "ноября" 
-                "December" "декабря" }}
-            
-            {{ $frequency := .Page.Params.frequency }}
-            {{ range $en, $ru := $months }}
-                {{ $frequency = replace $frequency $en $ru }}
-            {{ end }}
-            {{ $frequency }}
-        {{ else if eq $lang "ka" }}
-            {{ $months := dict 
-                "January" "იანვარი"
-                "February" "თებერვალი" 
-                "March" "მარტი" 
-                "April" "აპრილი" 
-                "May" "მაისი" 
-                "June" "ივნისი" 
-                "July" "ივლისი" 
-                "August" "აგვისტო" 
-                "September" "სექტემბერი" 
-                "October" "ოქტომბერი" 
-                "November" "ნოემბერი" 
-                "December" "დეკემბერი" }}
-            
-            {{ $frequency := .Page.Params.frequency }}
-            {{ range $en, $ka := $months }}
-                {{ $frequency = replace $frequency $en $ka }}
-            {{ end }}
-            {{ $frequency }}
+        {{ if $hasCalendar }}
+            <span class="esd-calendar" data-timestamp="{{ $params.start_date }}" {{ with $params.end_date }}data-end-date="{{ . }}"{{ end }} data-lang="{{ site.Language.Lang }}">{{ $frequency }}</span>
         {{ else }}
-            {{ .Page.Params.frequency }}
+            {{ $frequency }}
         {{ end }}</dd>
 
     <!-- Travel time -->
     {{- /* "04:01" -> "4 h 1 min" */}}
-    {{ $travelTimeParts := split .Page.Params.travel_time ":" }}
+    {{ $travelTimeParts := split $params.travel_time ":" }}
     {{ $hours := strings.TrimLeft "0" (index $travelTimeParts 0) | default "0" }}
     {{ $minutes := strings.TrimLeft "0" (index $travelTimeParts 1) | default "0" }}
-        <dt>{{ $t.travel_time }}</dt>
-        <dd>{{ $hours }} {{ $t.hours_short }} {{ $minutes }} {{ $t.minutes_short }}</dd>
+        <dt>{{ T "travelTime" }}</dt>
+        <dd>{{ $hours }} {{ T "hoursShort" }} {{ $minutes }} {{ T "minutesShort" }}</dd>
 
     <!-- Train type -->
-    {{ with .Page.Params.train_type }}
-        <dt>{{ $t.train_type }}</dt>
+    {{ with $params.train_type }}
+        <dt>{{ T "trainType" }}</dt>
         <dd>
         {{ with site.GetPage (printf "/trains/%s" .) }}
             <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ with .Summary | plainify }}<span class="route-facts-note">{{ . }}</span>{{ end }}
@@ -189,142 +60,59 @@
     </dl>
 
     <!-- Schedule -->
-    <h3 class="section-title not-prose">{{ $t.schedule }}</h3>
-    {{ if not .Page.Params.complete }}
-    <p>{{ $t.uncomplete_disclaimer }}</p>
+    <h3 class="section-title not-prose">{{ T "schedule" }}</h3>
+    {{ if not $params.complete }}
+    <p>{{ T "scheduleIncomplete" }}</p>
     {{ end }}
 
     <!-- Stations -->
-    {{ if not .Page.Params.has_arrival_time }}
+    {{ if not $params.has_arrival_time }}
     <ol class="route-stops not-prose">
         {{ range $index, $station := $stations }}
-        {{ $stationInfo := index $.Site.Data.stations .code }}
         <li class="route-stop{{ if or (eq $index 0) (eq $index (sub (len $stations) 1)) }} is-terminal{{ end }}">
             <span class="route-stop-time">{{ with .departure_time }}{{ if ne . "-" }}{{ . }}{{ end }}{{ end }}</span>
             <span class="route-stop-line" aria-hidden="true"></span>
-            <span class="route-stop-name"><a href="/{{ if eq $lang "ru" }}ru/{{ else if eq $lang "ka" }}ka/{{ end }}stations/{{ .code }}/" class="station-name">{{ if eq $lang "ru" }}{{ $stationInfo.name_ru }}{{ else if eq $lang "ka" }}{{ $stationInfo.name_ka }}{{ else }}{{ $stationInfo.name_en }}{{ end }}</a></span>
+            <span class="route-stop-name"><a href="{{ printf "stations/%s/" .code | relLangURL }}" class="station-name">{{ index site.Data.stations .code $nameKey }}</a></span>
         </li>
         {{ end }}
     </ol>
     {{ else }}
     <table class="route-schedule-table">
         <tr>
-            <th>{{ $t.station }}</th>
-            <th>{{ $t.arrival }}</th>
-            <th>{{ $t.stop }}</th>
-            <th>{{ $t.departure }}</th>
+            <th>{{ T "station" }}</th>
+            <th>{{ T "arrival" }}</th>
+            <th>{{ T "stopMinutes" }}</th>
+            <th>{{ T "departure" }}</th>
         </tr>
-        {{ range $index, $station := $stations }}
-        {{ $stationInfo := index $.Site.Data.stations .code }}
+        {{ range $stations }}
         <tr>
-            <td>
-                <a href="/{{ if eq $lang "ru" }}ru/{{ else if eq $lang "ka" }}ka/{{ end }}stations/{{ .code }}/" class="station-name">
-                    {{ if eq $lang "ru" }}
-                        {{ $stationInfo.name_ru }}
-                    {{ else if eq $lang "ka" }}
-                        {{ $stationInfo.name_ka }}
-                    {{ else }}
-                        {{ $stationInfo.name_en }}
-                    {{ end }}
-                </a>
-            </td>
-            <td>
-                {{ if eq .role "start" }}
-                    -
-                {{ else if .arrival_time }}
-                    {{ .arrival_time }}
-                {{ else }}
-                    {{ .time }}
-                {{ end }}
-            </td>
-            {{ if .stop_time }}
-                <td>{{ .stop_time }}</td>
-            {{ else }}
-                <td>-</td>
-            {{ end }}
-            <td>
-                {{ if eq .role "end" }}
-                    -
-                {{ else }}
-                    {{ .departure_time }}
-                {{ end }}
-            </td>
+            <td><a href="{{ printf "stations/%s/" .code | relLangURL }}" class="station-name">{{ index site.Data.stations .code $nameKey }}</a></td>
+            <td>{{ if eq .role "start" }}-{{ else }}{{ .arrival_time | default .time }}{{ end }}</td>
+            <td>{{ .stop_time | default "-" }}</td>
+            <td>{{ if eq .role "end" }}-{{ else }}{{ .departure_time }}{{ end }}</td>
         </tr>
         {{ end }}
     </table>
     {{ end }}
 
     <!-- Analogues -->
-    {{ if .Page.Params.analogue }}
-        <h3 class="section-title not-prose">{{ $t.analogue }}</h3>
-        {{ $analogueRoutes := slice }}
-        {{ range .Page.Params.analogue }}
-            {{ $analogueRef := . }}
-            {{ range $route := $.Site.Data.routes }}
-                {{ if eq (string $route.ref) (string $analogueRef) }}
-                    {{ $routeNameEn := index $route "name:en" }}
-                    {{ $routeNameRu := index $route "name:ru" }}
-                    {{ $routeNameKa := index $route "name:ka" }}
-                    {{ $departureTime := "" }}
-                    {{ range $route.stations }}
-                        {{ if eq .role "start" }}
-                            {{ $departureTime = .departure_time }}
-                        {{ end }}
-                    {{ end }}
-                    {{ $routeData := dict "time" $departureTime "ref" $route.ref "lang" $lang "name_ru" $routeNameRu "name_ka" $routeNameKa "name_en" $routeNameEn "start_date" $route.start_date "end_date" $route.end_date "frequency" $route.frequency }}
-                    {{ $analogueRoutes = $analogueRoutes | append $routeData }}
-                {{ end }}
-            {{ end }}
-        {{ end }}
-        {{ $sortedRoutes := sort $analogueRoutes "time" }}
-        <ul class="station-trains not-prose">
-        {{ range $sortedRoutes }}
-            {{ partial "route-link.html" . }}
-        {{ end }}
-        </ul>
+    {{ with $params.analogue }}
+        {{ partial "route-trains.html" (dict "title" (T "sameDirectionTrains") "refs" .) }}
     {{ end }}
 
     <!-- Reverse -->
-    {{ if .Page.Params.reverse }}
-        <h3 class="section-title not-prose">{{ $t.reverse }}</h3>
-        {{ $reverseRoutes := slice }}
-        {{ range .Page.Params.reverse }}
-            {{ $reverseRef := . }}
-            {{ range $route := $.Site.Data.routes }}
-                {{ if eq (string $route.ref) (string $reverseRef) }}
-                    {{ $routeNameEn := index $route "name:en" }}
-                    {{ $routeNameRu := index $route "name:ru" }}
-                    {{ $routeNameKa := index $route "name:ka" }}
-                    {{ $departureTime := "" }}
-                    {{ range $route.stations }}
-                        {{ if eq .role "start" }}
-                            {{ $departureTime = .departure_time }}
-                        {{ end }}
-                    {{ end }}
-                    {{ $routeData := dict "time" $departureTime "ref" $route.ref "lang" $lang "name_ru" $routeNameRu "name_ka" $routeNameKa "name_en" $routeNameEn "start_date" $route.start_date "end_date" $route.end_date "frequency" $route.frequency }}
-                    {{ $reverseRoutes = $reverseRoutes | append $routeData }}
-                {{ end }}
-            {{ end }}
-        {{ end }}
-        {{ $sortedRoutes := sort $reverseRoutes "time" }}
-        <ul class="station-trains not-prose">
-        {{ range $sortedRoutes }}
-            {{ partial "route-link.html" . }}
-        {{ end }}
-        </ul>
+    {{ with $params.reverse }}
+        {{ partial "route-trains.html" (dict "title" (T "oppositeDirectionTrains") "refs" .) }}
     {{ end }}
 
     <!-- Route map -->
-    <h3 class="section-title not-prose">{{ $t.route_on_map }}</h3>
+    <h3 class="section-title not-prose">{{ T "routeOnMap" }}</h3>
     {{ partial "route-map.html" .Page }}
 {{ end }}
-<p>🗺 <a href='/{{ if ne $lang "en" }}{{ $lang }}/{{ end }}'>{{ $t.back_to_map }}</a></p>
+<p>🗺 <a href="{{ site.Home.RelPermalink }}">{{ T "routeBackToMap" }}</a></p>
 <br>
 {{ partial "route-description.html" (dict "page" .Page "field" "full") }}
 
-{{- /* Same condition as the calendar placeholder in the facts above */}}
-{{ with .Page.Params }}
-{{ if and .active .start_date (eq .frequency "every second day") }}
-    {{ partial "esd_calendar.html" (dict "Page" $.Page "className" "esd-calendar") }}
-{{ end }}
+{{ if $hasCalendar }}
+    {{ partial "esd_calendar.html" (dict "className" "esd-calendar") }}
 {{ end }}

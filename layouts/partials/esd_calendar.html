@@ -1,9 +1,11 @@
 <!-- Flatpickr CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
 
 <!-- Flatpickr JS -->
-<script defer src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ru.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13"></script>
+{{ if ne site.Language.Lang "en" }}
+<script defer src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/{{ site.Language.Lang }}.js"></script>
+{{ end }}
 
 <style>
 .flatpickr-day {

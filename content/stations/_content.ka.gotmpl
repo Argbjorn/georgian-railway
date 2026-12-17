@@ -1,7 +1,7 @@
 {{ range site.Data.stations }}
     {{ $content := dict
         "mediaType" "text/markdown"
-        "value" (printf "{{< single-station \"%v\" >}}" "ka")
+        "value" "{{< single-station >}}"
     }}
     {{ $params := dict 
         "coords" .coords

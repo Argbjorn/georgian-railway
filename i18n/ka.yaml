@@ -24,7 +24,7 @@ stationsHalts: გაჩერების პუნქტები
 stationsHaltsDescription: მატარებლები აქ ჩერდება, მაგრამ საქართველოს რკინიგზა გაჩერების დროს არ აქვეყნებს.
 expandMap: რუკის გაშლა
 frequencyEverySecondDay: თითოეული მეორე დღისთვის
-frequencyOnEvenDays: ზუთ დღეებში
+frequencyOnEvenDays: ლუწ დღეებში
 frequencyOnOddDays: კენტ დღეებში
 frequencyOnWorkdays: სამუშაო დღეებში
 disruptionCancelled: მატარებელი დროებით არ დადის
@@ -41,3 +41,28 @@ onlineTickets: "ონლაინ ბილეთები"
 ticketsAvailable: "ხელმისაწვდომია"
 ticketsAnd: "და"
 ticketsNotAvailable: "არაა ხელმისაწვდომი"
+frequencyDaily: "ყოველდღიურად"
+frequency: "სიხშირე"
+travelTime: "მოგზაურობის დრო"
+hoursShort: "სთ"
+minutesShort: "წთ"
+trainType: "მატარებლის ტიპი"
+routeStatusActive: "✅ მარშრუტი აქტიურია. ბოლო ცვლილებები"
+routeStatusUpcoming: "🔜 მარშრუტი მალე იწყება. დაწყება"
+routeStatusInactive: "❌ მარშრუტი აქტიური არაა. ბოლო ცვლილებები"
+schedule: "განრიგი"
+scheduleIncomplete: "🚧 ოფიციალურ განრიგში ზოგიერთ სადგურზე ჩამოსვლის დრო მითითებული არ არის"
+station: "სადგური"
+arrival: "ჩამოსვლა"
+stopMinutes: "გაჩერება, წთ"
+departure: "გამგზავრება"
+stopFor: "გაჩერება"
+sameDirectionTrains: "სხვა მარშრუტები ამ მიმართულებაში"
+oppositeDirectionTrains: "მატარებლები საპირისპირო მიმართულებით"
+routeOnMap: "მარშრუტი რუკაზე"
+routeBackToMap: "მარშრუტთა სრულ რუკაზე დაბრუნება"
+departures: "გამგზავრება"
+arrivals: "ჩამოსვლა"
+passingTrains: "ჩერდება"
+haltNote: "ეს გაჩერების პუნქტია. მატარებლები აქ ჩერდება, მაგრამ საქართველოს რკინიგზა გაჩერების დროს არ აქვეყნებს. სავარაუდო დრო შეგიძლიათ განსაზღვროთ მატარებლის გვერდზე მეზობელი სადგურების მიხედვით."
+stationBackToMap: "მარშრუტთა რუკაზე დაბრუნება"

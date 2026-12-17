@@ -5,7 +5,7 @@
     {{ $aliases := index site.Data.redirects.routes (string .ref) | default slice | complement $livePaths }}
     {{ $content := dict
         "mediaType" "text/markdown"
-        "value" (printf "{{< single-route \"%v\" >}}" "ru")
+        "value" "{{< single-route >}}"
     }}
     {{ $params := dict 
         "id" .id

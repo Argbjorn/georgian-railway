@@ -1,36 +1,23 @@
 {{- /* Train row in a <ul class="station-trains not-prose">, the same row as in the home page panel (styles in custom.css).
+     Takes a dict: time, ref, name, frequency, stop_time (optional).
      A train that does not run daily gets its frequency in the meta line under the name. */ -}}
-{{ $url := printf "%s/routes/%v/" (cond (eq .lang "ru") "/ru" (cond (eq .lang "ka") "/ka" "")) .ref }}
-
-{{ $frequencyKeys := dict
-    "every second day" "frequencyEverySecondDay"
-    "on even days" "frequencyOnEvenDays"
-    "on odd days" "frequencyOnOddDays"
-    "on workdays" "frequencyOnWorkdays"
-}}
 {{ $meta := slice }}
 {{ with .frequency }}
-    {{ if ne . "daily" }}
-        {{ with index $frequencyKeys . }}
-            {{ $meta = $meta | append (T .) }}
-        {{ else }}
-            {{ $meta = $meta | append . }}
-        {{ end }}
-    {{ end }}
+    {{ if ne . "daily" }}{{ $meta = $meta | append (partial "frequency.html" .) }}{{ end }}
 {{ end }}
 {{ with .stop_time }}
-    {{ $meta = $meta | append (printf "%s %v %s" (cond (eq $.lang "ru") "остановка" (cond (eq $.lang "ka") "გაჩერება" "stop for")) . (cond (eq $.lang "ru") "мин" (cond (eq $.lang "ka") "წთ" "min"))) }}
+    {{ $meta = $meta | append (printf "%s %v %s" (T "stopFor") . (T "minutesShort")) }}
 {{ end }}
 
 {{- /* A temporary disruption (data/disruptions.yaml) goes first in the meta line, in its own colour */}}
 {{ $disruption := partial "disruption.html" .ref }}
 
 <li>
-    <a href="{{ $url }}" class="station-train{{ if or $meta $disruption }} has-meta{{ end }}{{ with $disruption }} is-{{ .kind }}{{ end }}">
+    <a href="{{ printf "routes/%v/" .ref | relLangURL }}" class="station-train{{ if or $meta $disruption }} has-meta{{ end }}{{ with $disruption }} is-{{ .kind }}{{ end }}">
         <span class="station-train-time">{{ .time }}</span>
         <span class="train-number-badge is-small">{{ .ref }}</span>
         <span class="station-train-name">
-            <span class="station-train-label">{{ if eq .lang "ru" }}{{ .name_ru }}{{ else if eq .lang "ka" }}{{ .name_ka }}{{ else }}{{ .name_en }}{{ end }}</span>
+            <span class="station-train-label">{{ .name }}</span>
             {{ if or $meta $disruption }}<span class="station-train-meta">{{ with $disruption }}<span class="disruption-label">{{ T (cond (eq .kind "cancelled") "disruptionCancelledShort" "disruptionLimitedShort") }}</span>{{ if $meta }}, {{ end }}{{ end }}{{ delimit $meta ", " }}</span>{{ end }}
         </span>
     </a>

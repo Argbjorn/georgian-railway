@@ -12,51 +12,31 @@
         {{ if .Title }}<h1>{{ .Title }}</h1>{{ end }}
         {{ .Content }}
       </div>
-      {{ $pages := .Pages }}
+      {{ $fromTbilisi := slice }}
+      {{ $toTbilisi := slice }}
+      {{ $other := slice }}
+      {{ range .Pages }}
+        {{ if and (ne .Params.active false) (not (partial "is-upcoming.html" .Params)) }}
+          {{ $from := in (index .Params.stations 0).code "tbilisi" }}
+          {{ $to := in (index (last 1 .Params.stations) 0).code "tbilisi" }}
+          {{ if $from }}{{ $fromTbilisi = $fromTbilisi | append . }}{{ end }}
+          {{ if $to }}{{ $toTbilisi = $toTbilisi | append . }}{{ end }}
+          {{ if not (or $from $to) }}{{ $other = $other | append . }}{{ end }}
+        {{ end }}
+      {{ end }}
 
-      <h2 class="section-title">{{ i18n "routesFromTbilisi" }}</h2>
-      <div>{{ i18n "routesFromTbilisiDescription" }}</div>
-      <ul class="link-list not-prose">
-        {{ range $pages }}
-          {{ if and (ne .Params.active false) (not (and .Params.start_date (gt (int .Params.start_date) now.UnixMilli))) }}
-          {{ $first := index .Params.stations 0 }}
-          {{ if and $first (findRE "tbilisi" (lower (index $first "code" | default ""))) }}
+      {{ range $group := slice
+          (dict "pages" $fromTbilisi "title" "routesFromTbilisi" "description" "routesFromTbilisiDescription")
+          (dict "pages" $toTbilisi "title" "routesToTbilisi" "description" "routesToTbilisiDescription")
+          (dict "pages" $other "title" "routesOther") }}
+        <h2 class="section-title">{{ i18n $group.title }}</h2>
+        {{ with $group.description }}<div>{{ i18n . }}</div>{{ end }}
+        <ul class="link-list not-prose">
+          {{ range $group.pages }}
             {{ partial "route-list-item.html" . }}
           {{ end }}
-          {{ end }}
-        {{ end }}
-      </ul>
-
-      <h2 class="section-title">{{ i18n "routesToTbilisi" }}</h2>
-      <div>{{ i18n "routesToTbilisiDescription" }}</div>
-      <ul class="link-list not-prose">
-        {{ range $pages }}
-          {{ if and (ne .Params.active false) (not (and .Params.start_date (gt (int .Params.start_date) now.UnixMilli))) }}
-          {{ $stations := .Params.stations }}
-          {{ if and $stations (gt (len $stations) 0) }}
-            {{ $last := index $stations (sub (len $stations) 1) }}
-            {{ if and $last (findRE "tbilisi" (lower (index $last "code" | default ""))) }}
-              {{ partial "route-list-item.html" . }}
-            {{ end }}
-          {{ end }}
-          {{ end }}
-        {{ end }}
-      </ul>
-
-      <h2 class="section-title">{{ i18n "routesOther" }}</h2>
-      <ul class="link-list not-prose">
-        {{ range $pages }}
-          {{ if and (ne .Params.active false) (not (and .Params.start_date (gt (int .Params.start_date) now.UnixMilli))) }}
-          {{ $first := index .Params.stations 0 }}
-          {{ $stations := .Params.stations }}
-          {{ $fromTbilisi := and $first (findRE "tbilisi" (lower (index $first "code" | default ""))) }}
-          {{ $toTbilisi := and $stations (gt (len $stations) 0) (findRE "tbilisi" (lower (index (index $stations (sub (len $stations) 1)) "code" | default ""))) }}
-          {{ if and (not $fromTbilisi) (not $toTbilisi) }}
-            {{ partial "route-list-item.html" . }}
-          {{ end }}
-          {{ end }}
-        {{ end }}
-      </ul>
+        </ul>
+      {{ end }}
     </article>
   </div>
   </div>

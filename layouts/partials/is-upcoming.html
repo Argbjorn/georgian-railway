@@ -1,0 +1,5 @@
+{{- /* Whether a train has not started running yet. Takes anything with start_date (Unix ms): a route page's
+     .Params or a route from the data files. Upcoming trains are hidden from all lists. */ -}}
+{{- $upcoming := false -}}
+{{- with .start_date }}{{ $upcoming = gt (int .) now.UnixMilli }}{{ end -}}
+{{- return $upcoming -}}

@@ -1,0 +1,12 @@
+{{- /* Returns the translated text of a train's frequency. The values are limited by the schema in
+     scripts/tests/test_data_routes_file.py; an unknown one is returned as is. */ -}}
+{{- $keys := dict
+    "daily" "frequencyDaily"
+    "every second day" "frequencyEverySecondDay"
+    "on even days" "frequencyOnEvenDays"
+    "on odd days" "frequencyOnOddDays"
+    "on workdays" "frequencyOnWorkdays"
+-}}
+{{- $text := . -}}
+{{- with index $keys . }}{{ $text = T . }}{{ end -}}
+{{- return $text -}}

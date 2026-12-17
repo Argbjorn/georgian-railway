@@ -1,0 +1,26 @@
+{{- /* Titled list of other trains on a route page, by departure time. Takes a dict: title, refs (train numbers). */ -}}
+{{ $trains := slice }}
+{{ range $ref := .refs }}
+    {{ range $route := site.Data.routes }}
+        {{ if eq (string $route.ref) (string $ref) }}
+            {{ $time := "" }}
+            {{ range $route.stations }}
+                {{ if eq .role "start" }}{{ $time = .departure_time }}{{ end }}
+            {{ end }}
+            {{ $trains = $trains | append (dict
+                "time" $time
+                "ref" $route.ref
+                "name" (index $route (printf "name:%s" site.Language.Lang))
+                "frequency" $route.frequency
+            ) }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+{{ if $trains }}
+<h3 class="section-title not-prose">{{ .title }}</h3>
+<ul class="station-trains not-prose">
+{{ range sort $trains "time" }}
+    {{ partial "route-link.html" . }}
+{{ end }}
+</ul>
+{{ end }}

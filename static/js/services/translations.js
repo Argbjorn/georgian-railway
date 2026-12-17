@@ -99,7 +99,7 @@ export const translations = {
         stations_section_title: "სადგურები",
         all_stations: "ყველა სადგური",
         frequency_every_second_day: "თითოეული მეორე დღისთვის",
-        frequency_on_even_days: "ზუთ დღეებში",
+        frequency_on_even_days: "ლუწ დღეებში",
         frequency_on_odd_days: "კენტ დღეებში",
         frequency_on_workdays: "სამუშაო დღეებში",
         stop_for: "გაჩერება",

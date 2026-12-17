@@ -1,31 +1,3 @@
-{{ $lang := .Get 0 }}
-
-{{ $translations := dict
-    "ru" (dict
-        "departures" "Отправление"
-        "arrivals" "Прибытие"
-        "stops" "Останавливаются"
-        "back_to_map" "Вернуться на карту поездов"
-        "halt_note" "Это остановочная платформа. Поезда здесь останавливаются, но Грузинская железная дорога не публикует время остановки. Примерное время можно прикинуть по соседним станциям на странице поезда."
-    )
-    "en" (dict
-        "departures" "Departures"
-        "arrivals" "Arrivals"
-        "stops" "Stops"
-        "back_to_map" "Back to the entire routes map"
-        "halt_note" "This is a halt. Trains stop here, but Georgian Railways does not publish the stop times. You can estimate the time from the neighbouring stations on the train's page."
-    )
-    "ka" (dict
-    "departures" "გამგზავრება"
-    "arrivals" "ჩამოსვლა"
-    "stops" "ჩერდება"
-    "back_to_map" "მარშრუტთა რუკაზე დაბრუნება"
-    "halt_note" "ეს გაჩერების პუნქტია. მატარებლები აქ ჩერდება, მაგრამ საქართველოს რკინიგზა გაჩერების დროს არ აქვეყნებს. სავარაუდო დრო შეგიძლიათ განსაზღვროთ მატარებლის გვერდზე მეზობელი სადგურების მიხედვით."
-)
-}}
-
-{{ $t := index $translations $lang }}
-
 {{- /* The text is markdown and may contain HTML (data/station_descriptions.yaml) */}}
 {{ with index site.Data.station_descriptions .Page.Params.code }}
 <div class="station-page-description">{{ $.Page.RenderString (dict "display" "block") (partial "localized.html" .) }}</div>
@@ -35,55 +7,19 @@
 {{ if eq .Page.Params.tier "halt" }}
 {{- /* The same text on every halt page: kept out of search snippets (data-nosnippet for Google) and out
      of the indexed text (<noindex> for Yandex; its comment form would be stripped by Go templates and --minify) */}}
-<noindex><p data-nosnippet>{{ $t.halt_note }}</p></noindex>
+<noindex><p data-nosnippet>{{ T "haltNote" }}</p></noindex>
 {{ end }}
-{{ if .Page.Params.routes.departure }}
-<h2 class="section-title not-prose">{{ $t.departures }}</h2>
-<ul class="station-trains not-prose">
-    {{ range sort .Page.Params.routes.departure "departure_time" }}
-    {{ if not (and .start_date (gt (int .start_date) now.UnixMilli)) }}
-    {{ partial "route-link.html" (dict "time" .departure_time "ref" .ref "lang" $lang "name_ru" .name_ru "name_ka" .name_ka "name_en" .name_en "frequency" .frequency "start_date" .start_date "end_date" .end_date "stop_time" .stop_time) }}
-    {{ end }}
-    {{ end }}
-</ul>
+{{ with .Page.Params.routes.departure }}
+    {{ partial "station-trains.html" (dict "title" (T "departures") "trains" .) }}
 {{ end }}
-
-{{ if .Page.Params.routes.arrival }}
-<h2 class="section-title not-prose">{{ $t.arrivals }}</h2>
-<ul class="station-trains not-prose">
-    {{ $routes := slice }}
-    {{ range .Page.Params.routes.arrival }}
-        {{ $time := .arrival_time }}
-        {{ if not $time }}
-            {{ $time = .departure_time }}
-        {{ end }}
-        {{ $route := merge . (dict "time" $time) }}
-        {{ $routes = $routes | append $route }}
-    {{ end }}
-    {{ range sort $routes "time" }}
-        {{ if not (and .start_date (gt (int .start_date) now.UnixMilli)) }}
-        {{ partial "route-link.html" (dict "time" .time "ref" .ref "lang" $lang "name_ru" .name_ru "name_ka" .name_ka "name_en" .name_en "frequency" .frequency "start_date" .start_date "end_date" .end_date "stop_time" .stop_time) }}
-        {{ end }}
-    {{ end }}
-</ul>
+{{ with .Page.Params.routes.arrival }}
+    {{ partial "station-trains.html" (dict "title" (T "arrivals") "trains" . "arrival" true) }}
 {{ end }}
-
-{{ if .Page.Params.routes.via }}
-<h2 class="section-title not-prose">{{ $t.stops }}</h2>
-<ul class="station-trains not-prose">
-    {{ range sort .Page.Params.routes.via "departure_time" }}
-    {{ if not (and .start_date (gt (int .start_date) now.UnixMilli)) }}
-    {{ $time := .departure_time }}
-    {{ if .arrival_time }}
-        {{ $time = .arrival_time }}
-    {{ end }}
-    {{ partial "route-link.html" (dict "time" $time "ref" .ref "lang" $lang "name_ru" .name_ru "name_ka" .name_ka "name_en" .name_en "frequency" .frequency "start_date" .start_date "end_date" .end_date "stop_time" .stop_time) }}
-    {{ end }}
-    {{ end }}
-</ul>
+{{ with .Page.Params.routes.via }}
+    {{ partial "station-trains.html" (dict "title" (T "passingTrains") "trains" . "arrival" true) }}
 {{ end }}
 </div>
 
 {{ partial "station-map.html" (dict "coords" .Page.Params.coords) }}
 
-<p>🗺 <a href='/{{ $lang }}/'>{{ $t.back_to_map }}</a></p>
+<p>🗺 <a href="{{ site.Home.RelPermalink }}">{{ T "stationBackToMap" }}</a></p>
