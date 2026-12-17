@@ -1,0 +1,28 @@
+{{- /* The home page panel with nothing selected, so that its text is on screen before the scripts load.
+     static/js/components/sidebar/sidebar.js takes over this element, adds the routes and the stations, and
+     shows this content again whenever the selection is cleared. */ -}}
+<div id="sidebar" class="sidebar is-default">
+    <div class="sidebar-handle-area">
+        <div class="sidebar-handle"></div>
+    </div>
+    <div class="sidebar-header">
+        <div class="sidebar-heading">
+            <div class="sidebar-back-slot"></div>
+            <h2 class="sidebar-title">{{ T "panelTitle" }}</h2>
+            {{- /* The build date, like "Last updated" on train pages */}}
+            <div class="sidebar-subtitle"><span class="sidebar-subtitle-text">{{ T "lastUpdated" }}: {{ now.Format "02.01.2006" }}</span></div>
+        </div>
+        <button type="button" class="sidebar-close" id="sidebar-close-btn" aria-label="{{ T "galleryClose" }}">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    </div>
+    <div class="sidebar-body">
+        <div class="sidebar-default-top">
+            {{ partial "disruption-banners.html" . }}
+            <p class="sidebar-intro">{{ T "mainPageIntro" }}</p>
+        </div>
+    </div>
+</div>

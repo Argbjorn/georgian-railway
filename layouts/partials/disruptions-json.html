@@ -32,10 +32,7 @@
         "routes" $routes
         "title" (T (cond $cancelled "disruptionCancelled" "disruptionLimited"))
         "label" (T (cond $cancelled "disruptionCancelledShort" "disruptionLimitedShort"))
-        "bannerTitle" (T (cond $cancelled "disruptionBannerCancelled" "disruptionBannerLimited"))
         "html" (index .text $lang | markdownify | string)
-        "bannerHtml" (index (.banner | default .text) $lang | markdownify | string)
-        "showBanner" (ne .home_banner false)
     ) -}}
 {{- end -}}
 {{- $result | jsonify -}}

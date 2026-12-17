@@ -8,7 +8,8 @@ export function disruptionForRoute(ref) {
     return disruptions.find(disruption => disruption.routes.includes(Number(ref)));
 }
 
-// The home page banner can be closed for good; dismissal is kept per entry id, so a new entry shows again
+// The home page banner can be closed for good; dismissal is kept per entry id, so a new entry shows again. The banners
+// and the script that takes out the dismissed ones are in layouts/partials/disruption-banners.html
 const DISMISSED_KEY = 'dismissedDisruptions';
 
 function readDismissed() {
@@ -17,11 +18,6 @@ function readDismissed() {
     } catch {
         return [];
     }
-}
-
-export function bannerDisruptions() {
-    const dismissed = readDismissed();
-    return disruptions.filter(disruption => disruption.showBanner && !dismissed.includes(disruption.id));
 }
 
 export function dismissDisruption(id) {

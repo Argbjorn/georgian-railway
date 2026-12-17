@@ -17,7 +17,7 @@
     {{ end }}
 {{ end }}
 {{ if $trains }}
-<h3 class="section-title not-prose">{{ .title }}</h3>
+<h2 class="section-title not-prose">{{ .title }}</h2>
 <ul class="station-trains not-prose">
 {{ range sort $trains "time" }}
     {{ partial "route-link.html" . }}

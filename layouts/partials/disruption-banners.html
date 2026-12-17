@@ -1,0 +1,33 @@
+{{- /* Banners of the home page panel, one per entry of data/disruptions.yaml (validated in disruptions-json.html).
+     sidebar.js handles the buttons. The script runs before the first paint and takes out the banners the
+     visitor has closed: the key is DISMISSED_KEY in static/js/services/disruptions.js. */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- range site.Data.disruptions }}{{ if ne .home_banner false }}
+    {{- $cancelled := eq .kind "cancelled" }}
+    {{- $title := cond $cancelled "disruptionBannerCancelled" "disruptionBannerLimited" }}
+    {{- if eq (len .routes) 1 }}{{ $title = cond $cancelled "disruptionCancelled" "disruptionLimited" }}{{ end }}
+    <div class="disruption-notice is-{{ .kind }} is-banner" role="note" data-disruption-id="{{ .id }}">
+        <div class="disruption-notice-header">
+            <p class="disruption-notice-title">{{ T $title }}</p>
+            <button type="button" class="disruption-notice-dismiss" data-action="dismiss-disruption" aria-label="{{ T "disruptionDismiss" }}">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <div class="disruption-notice-trains">
+            {{- range .routes }}
+            <button type="button" class="route-link disruption-notice-train" data-route-ref="{{ . }}"><span class="train-number-badge is-small">{{ . }}</span></button>
+            {{- end }}
+        </div>
+        <div class="disruption-notice-text">{{ index (.banner | default .text) $lang | markdownify }}</div>
+    </div>
+{{- end }}{{ end }}
+<script>
+(function () {
+  try {
+    var dismissed = JSON.parse(localStorage.getItem("dismissedDisruptions")) || [];
+    document.querySelectorAll("[data-disruption-id]").forEach(function (banner) {
+      if (dismissed.indexOf(banner.dataset.disruptionId) !== -1) banner.remove();
+    });
+  } catch (e) {}
+})();
+</script>

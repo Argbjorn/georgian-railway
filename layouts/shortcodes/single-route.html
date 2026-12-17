@@ -60,7 +60,7 @@
     </dl>
 
     <!-- Schedule -->
-    <h3 class="section-title not-prose">{{ T "schedule" }}</h3>
+    <h2 class="section-title not-prose">{{ T "schedule" }}</h2>
     {{ if not $params.complete }}
     <p>{{ T "scheduleIncomplete" }}</p>
     {{ end }}
@@ -106,7 +106,7 @@
     {{ end }}
 
     <!-- Route map -->
-    <h3 class="section-title not-prose">{{ T "routeOnMap" }}</h3>
+    <h2 class="section-title not-prose">{{ T "routeOnMap" }}</h2>
     {{ partial "route-map.html" .Page }}
 {{ end }}
 <p>🗺 <a href="{{ site.Home.RelPermalink }}">{{ T "routeBackToMap" }}</a></p>

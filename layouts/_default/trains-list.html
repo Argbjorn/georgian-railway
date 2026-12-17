@@ -6,21 +6,26 @@
         "displayPlaceholder" false
     ) }}
   <div class="content-column">
-  <div class="content-narrow">
+  <main id="content" class="content-narrow">
     <article class="hx:w-full">
       <div class="content">
         {{ if .Title }}<h1>{{ .Title }}</h1>{{ end }}
         {{ .Content }}
       </div>
       {{- $cards := "" -}}
-      {{- range .Pages -}}
+      {{- range $index, $page := .Pages -}}
         {{- $image := "" -}}
+        {{- $srcset := slice -}}
         {{- $width := 0 -}}
         {{- $height := 0 -}}
         {{- $dir := printf "images/trains/%s" .File.ContentBaseName -}}
         {{- with resources.Get (printf "%s/photos.yaml" $dir) -}}
           {{- with (transform.Unmarshal .).cover -}}
-            {{- with resources.Get (printf "%s/%s" $dir .) -}}
+            {{- with $cover := resources.Get (printf "%s/%s" $dir .) -}}
+              {{- range slice "400x225" "640x360" "800x450" -}}
+                {{- $variant := $cover.Fill (printf "%s webp q80" .) -}}
+                {{- $srcset = $srcset | append (printf "%s %dw" $variant.RelPermalink $variant.Width) -}}
+              {{- end -}}
               {{- $processed := .Fill "800x450 webp q80" -}}
               {{- $image = $processed.RelPermalink -}}
               {{- $width = $processed.Width -}}
@@ -37,7 +42,12 @@
           {{- $width = 800 -}}
           {{- $height = 450 -}}
         {{- end -}}
-        {{- $cards = printf "%s%s" $cards (partial "shortcodes/card" (dict
+        {{- /* The card partial has no srcset and makes every image lazy; the first one is on screen at once */ -}}
+        {{- $attributes := cond (eq $index 0) `loading="eager" fetchpriority="high"` `loading="lazy"` -}}
+        {{- with $srcset -}}
+          {{- $attributes = printf `%s srcset="%s" sizes="(max-width: 564px) calc(100vw - 3rem), 376px"` $attributes (delimit . ", ") -}}
+        {{- end -}}
+        {{- $card := partial "shortcodes/card" (dict
               "page"     .
               "link"     .RelPermalink
               "title"    .LinkTitle
@@ -46,13 +56,14 @@
               "alt"      .LinkTitle
               "width"    $width
               "height"   $height
-            )) -}}
+            ) -}}
+        {{- $cards = printf "%s%s" $cards (replace $card `loading="lazy"` $attributes) -}}
       {{- end -}}
       <div class="trains-cards">
         {{ partial "shortcodes/cards" (dict "cols" 3 "content" ($cards | safeHTML)) }}
       </div>
     </article>
-  </div>
+  </main>
   </div>
 </div>
 

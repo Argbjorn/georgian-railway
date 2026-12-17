@@ -43,7 +43,6 @@ export const translations = {
         view_route_details: "View route details",
         view_station_details: "View station details",
         back_to_train_list: "Back to the train list",
-        default_panel_title: "Trains of Georgia",
         train_number_sign: "No.",
         routes_section_title: "Routes",
         arrival_at: "arrives at",
@@ -57,7 +56,6 @@ export const translations = {
         frequency_on_odd_days: "on odd days",
         frequency_on_workdays: "on workdays",
         stop_for: "stop for",
-        disruption_dismiss: "Hide",
     },
 
     ru: {
@@ -66,7 +64,6 @@ export const translations = {
         view_route_details: "Подробнее о поезде",
         view_station_details: "Подробнее о станции",
         back_to_train_list: "Назад к списку поездов",
-        default_panel_title: "Поезда Грузии",
         train_number_sign: "№",
         routes_section_title: "Маршруты",
         arrival_at: "прибытие в",
@@ -80,7 +77,6 @@ export const translations = {
         frequency_on_odd_days: "по нечётным числам",
         frequency_on_workdays: "по рабочим дням",
         stop_for: "остановка",
-        disruption_dismiss: "Скрыть",
     },
 
     ka: {
@@ -89,7 +85,6 @@ export const translations = {
         view_route_details: "მარშრუტის დეტალები",
         view_station_details: "უფრო მეტი სადგურის შესახებ",
         back_to_train_list: "მატარებლების სიაზე დაბრუნება",
-        default_panel_title: "საქართველოს მატარებლები",
         train_number_sign: "№",
         routes_section_title: "მარშრუტები",
         arrival_at: "ჩასვლა",
@@ -103,6 +98,5 @@ export const translations = {
         frequency_on_odd_days: "კენტ დღეებში",
         frequency_on_workdays: "სამუშაო დღეებში",
         stop_for: "გაჩერება",
-        disruption_dismiss: "დამალვა",
     }
 };

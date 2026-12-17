@@ -1,4 +1,4 @@
-{{ partial "maplibre.html" . }}
+<template id="maplibre">{{ partial "maplibre.html" . }}</template>
 <div class="route-map-container">
     <div id="route-map" data-route-ref="{{ .Params.ref }}" class="route-map-container">
         {{ partial "map-expand-controls.html" . }}
@@ -6,11 +6,13 @@
 </div>
 
 <script type="module">
-    import SimpleRouteMap from '/js/components/map/SimpleRouteMap.js';
+    import { showMapWhenNear } from '/js/components/map/lazyMap.js';
     import { makeMapExpandable } from '/js/components/map/expandableMap.js';
 
     const mapContainer = document.getElementById('route-map');
-    const map = new SimpleRouteMap('route-map', mapContainer.dataset.routeRef);
-    map.initialize();
-    makeMapExpandable(mapContainer, map.map);
+    showMapWhenNear(mapContainer, () => import('/js/components/map/SimpleRouteMap.js'), ({ default: SimpleRouteMap }) => {
+        const map = new SimpleRouteMap('route-map', mapContainer.dataset.routeRef);
+        map.initialize();
+        makeMapExpandable(mapContainer, map.map);
+    });
 </script>

@@ -38,17 +38,23 @@
           {{- range $i, $p := $photos -}}
             {{- $img := $p.img -}}
             {{- $srcset := slice -}}
-            {{- range $w := slice 640 1024 1600 -}}
+            {{- range $w := slice 480 640 800 1024 1600 -}}
               {{- if lt $w $img.Width -}}
                 {{- $r := $img.Resize (printf "%dx webp q82" $w) -}}
                 {{- $srcset = $srcset | append (printf "%s %dw" $r.RelPermalink $w) -}}
               {{- end -}}
             {{- end -}}
             {{- if le $img.Width 1600 -}}
-              {{- $srcset = $srcset | append (printf "%s %dw" $img.RelPermalink $img.Width) -}}
+              {{- $full := $img.Resize (printf "%dx webp q82" $img.Width) -}}
+              {{- $srcset = $srcset | append (printf "%s %dw" $full.RelPermalink $img.Width) -}}
             {{- end -}}
             {{- $src := $img -}}
             {{- if gt $img.Width 1024 }}{{ $src = $img.Resize "1024x webp q82" }}{{ end -}}
+            {{- /* Width the photo takes inside the frame, for "sizes": the text column is 720px or the screen minus
+                 3rem, and the frame height (--tg-frame-height in custom.css) makes narrower photos smaller */ -}}
+            {{- $ratio := div (float $img.Width) $img.Height -}}
+            {{- $narrow := math.Min 1 (mul $ratio (cond (eq $group "main") 0.75 0.5625)) -}}
+            {{- $wide := math.Min 720 (mul $ratio (cond (eq $group "main") 480 360)) -}}
             {{- $blur := $img.Resize "48x webp q50" -}}
             <figure class="tg-slide">
               <div class="tg-frame">
@@ -56,10 +62,10 @@
                 <img class="tg-img"
                   src="{{ $src.RelPermalink }}"
                   srcset="{{ delimit $srcset ", " }}"
-                  sizes="(max-width: 1200px) 100vw, 1160px"
+                  sizes="(max-width: 768px) calc((100vw - 3rem) * {{ printf "%.2f" $narrow }}), {{ printf "%.0f" $wide }}px"
                   width="{{ $img.Width }}" height="{{ $img.Height }}"
                   alt="{{ $p.alt }}"
-                  {{ if $i }}loading="lazy"{{ end }}>
+                  {{ if or $i (ne $group "main") }}loading="lazy"{{ else }}fetchpriority="high"{{ end }}>
               </div>
               <figcaption class="tg-caption">
                 {{- with $p.alt }}<span>{{ . }}</span>{{ end -}}

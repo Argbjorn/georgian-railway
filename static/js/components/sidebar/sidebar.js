@@ -43,7 +43,6 @@ class Sidebar {
         if (!this.sidebar) {
             this.create();
         }
-        this.sidebar.classList.add('active');
     }
 
     // Update sidebar content
@@ -59,7 +58,7 @@ class Sidebar {
         } else if (stateManager.selectedPoi) {
             sidebarContent = new SidebarContent(stateManager.selectedPoi, 'poi');
         } else {
-            sidebarContent = new SidebarContent(null, 'default');
+            sidebarContent = new SidebarContent(this.defaultContent, 'default');
         }
         this.sidebar.classList.toggle('is-default', sidebarContent.type === 'default');
         this.sidebar.querySelector('.sidebar-back-slot').innerHTML = sidebarContent.getBackButton();
@@ -84,40 +83,16 @@ class Sidebar {
 
     // Create sidebar
     create() {
-        this.createDOM();
+        // Rendered by Hugo with the default content (layouts/partials/home-panel.html); it is replaced when
+        // something is selected, so keep it to come back to
+        this.sidebar = document.getElementById('sidebar');
+        this.defaultContent = {
+            title: this.sidebar.querySelector('.sidebar-title').innerHTML,
+            subtitle: this.sidebar.querySelector('.sidebar-subtitle').innerHTML,
+            top: this.sidebar.querySelector('.sidebar-default-top')
+        };
         this.setupEvents();
         this.sheet = new BottomSheet(this.sidebar);
-    }
-
-    // Returns template for sidebar content
-    getTemplate() {
-        return `
-            <div class="sidebar-handle-area">
-                <div class="sidebar-handle"></div>
-            </div>
-            <div class="sidebar-header">
-                <div class="sidebar-heading">
-                    <div class="sidebar-back-slot"></div>
-                    <h2 class="sidebar-title"></h2>
-                    <div class="sidebar-subtitle"></div>
-                </div>
-                <button class="sidebar-close" id="sidebar-close-btn">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
-                </button>
-            </div>
-            <div class="sidebar-body"></div>
-        `;
-    }
-
-    createDOM() {
-        this.sidebar = document.createElement('div');
-        this.sidebar.id = 'sidebar';
-        this.sidebar.className = 'sidebar';
-        this.sidebar.innerHTML = this.getTemplate();
-        document.body.appendChild(this.sidebar);
     }
 
     // Setup event listeners
@@ -144,6 +119,7 @@ class Sidebar {
                 const banner = dismissButton.closest('[data-disruption-id]');
                 dismissDisruption(banner.dataset.disruptionId);
                 banner.remove();
+                this.defaultContent.top.querySelector(`[data-disruption-id="${banner.dataset.disruptionId}"]`)?.remove();
                 return;
             }
 

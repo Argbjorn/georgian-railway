@@ -35,9 +35,22 @@ a {
     margin-top: 0;
 }
 
+/* Hextra's gray is too light for the gray card background (contrast below 4.5:1). */
+.trains-cards .hextra-card-subtitle {
+    color: var(--gr-muted);
+}
+
 /* Stub cover for trains without photos (trains-list.html). */
 .trains-cards .hextra-card-image[src$="/placeholder.svg"] {
     background: var(--gr-border);
+}
+
+/* The closed mobile menu is only moved off the screen and marked aria-hidden, so its links would still get
+   the keyboard focus. Hidden after the closing animation; opening must not be delayed: Hextra's menu.js moves
+   the focus into the menu right away. */
+.hextra-sidebar-container[aria-hidden="true"] {
+    visibility: hidden;
+    transition: transform 0.4s cubic-bezier(0.52, 0.16, 0.04, 1), visibility 0s 0.4s;
 }
 
 /* Page frame of our own layouts (layouts/_default/*, 404.html): as wide as the header, no horizontal
@@ -682,6 +695,13 @@ body .maplibregl-map {
     margin-top: 0.25rem;
 }
 
+.whats-new-title {
+    font-size: 1.5rem;
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
 .whats-new-entry p {
     margin-top: 0.5rem;
 }
@@ -1106,6 +1126,7 @@ body, html {
     height: 400px;
     width: 100%;
     margin-top: 10px;
+    background: var(--gr-hover);
 }
 
 /* Стили для оверлея карты */

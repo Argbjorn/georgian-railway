@@ -1,0 +1,29 @@
+{{- /* Replaces Hextra's partial of the same name. Google Analytics loads on the first action of the visitor or
+     a few seconds after the page: it takes up to 0.4 s of a phone's CPU while the page is still loading. The cost is that the shortest visits without any action are not counted. */ -}}
+{{- if hugo.IsProduction -}}
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", "{{ site.Config.Services.GoogleAnalytics.ID }}");
+
+  var DELAY = 8000;
+  var events = ["pointerdown", "keydown", "scroll", "wheel"];
+  var started = false;
+
+  function start() {
+    if (started) return;
+    started = true;
+    events.forEach(function (name) { window.removeEventListener(name, start, true); });
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id={{ site.Config.Services.GoogleAnalytics.ID }}";
+    document.head.appendChild(script);
+  }
+
+  events.forEach(function (name) { window.addEventListener(name, start, { capture: true, passive: true }); });
+  window.addEventListener("load", function () { setTimeout(start, DELAY); });
+})();
+</script>
+{{- end -}}

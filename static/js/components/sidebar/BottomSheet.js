@@ -1,8 +1,6 @@
 import { MOBILE_SIDEBAR_HEIGHT_WINDOW_HEIGHT_RATIO } from "../../constants.js";
 
 const SNAP_ORDER = ['collapsed', 'half', 'expanded'];
-// Site header height (64px) plus a gap, so the expanded panel doesn't cover the header
-const EXPANDED_TOP_GAP = 76;
 const DRAG_THRESHOLD = 6;
 const FLICK_VELOCITY = 0.5;
 
@@ -34,8 +32,7 @@ export class BottomSheet {
         this.el.addEventListener('click', this.onClickCapture, true);
         window.addEventListener('resize', this.refresh);
 
-        // Measuring the header in setSnap applies the height before the offset, so the first position
-        // would otherwise animate from fully expanded down to its place
+        // After a switch from the desktop layout the panel takes its position without animation
         this.el.classList.add('is-instant');
         this.setSnap(this.snap);
         void this.el.offsetHeight;
@@ -51,23 +48,18 @@ export class BottomSheet {
         this.stopDrag();
         this.el.classList.remove('is-dragging');
         this.el.style.removeProperty('--sheet-offset');
-        this.el.style.removeProperty('--sheet-height');
         delete this.el.dataset.snap;
     }
 
-    // Recalculate the position: the header height depends on the content, the panel height on the viewport
+    // Recalculate the collapsed position: it depends on the header height, which depends on the content
     refresh() {
         if (this.enabled) {
             this.setSnap(this.snap);
         }
     }
 
-    getHeight() {
-        return window.innerHeight - EXPANDED_TOP_GAP;
-    }
-
     getOffsets() {
-        const height = this.getHeight();
+        const height = this.el.offsetHeight;
         const collapsedVisible = this.handleArea.offsetHeight + this.header.offsetHeight;
         const halfVisible = Math.round(window.innerHeight * MOBILE_SIDEBAR_HEIGHT_WINDOW_HEIGHT_RATIO);
         return {
@@ -80,11 +72,19 @@ export class BottomSheet {
     setSnap(snap) {
         this.snap = snap;
         this.el.dataset.snap = snap;
-        this.el.style.setProperty('--sheet-height', `${this.getHeight()}px`);
         if (snap !== 'expanded') {
             this.body.scrollTop = 0;
         }
-        this.setOffset(this.getOffsets()[snap]);
+        // The "half" position is set in sidebar.css, where the panel stands before this script starts
+        if (snap === 'half') {
+            this.el.style.removeProperty('--sheet-offset');
+        } else {
+            this.setOffset(this.getOffsets()[snap]);
+        }
+    }
+
+    getCurrentOffset() {
+        return new DOMMatrix(getComputedStyle(this.el).transform).m42;
     }
 
     setOffset(offset) {
@@ -115,12 +115,13 @@ export class BottomSheet {
         if (!fromHeader && this.snap === 'expanded') return;
 
         const offsets = this.getOffsets();
+        const startOffset = this.getCurrentOffset();
         this.drag = {
             fromHeader,
             offsets,
             startY: e.clientY,
-            startOffset: offsets[this.snap],
-            offset: offsets[this.snap],
+            startOffset,
+            offset: startOffset,
             lastY: e.clientY,
             lastTime: e.timeStamp,
             velocity: 0,

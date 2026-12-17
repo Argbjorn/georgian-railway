@@ -1,4 +1,3 @@
-{{ partial "clicky-counter.html" . }}
 {{ partial "breadcrumb-jsonld.html" . }}
 <link rel="preload" href="{{ "fonts/onest-800-latin-letters.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
 {{- /* Reserves the scrollbar space so the header does not shift between short and long pages.
@@ -6,6 +5,9 @@
 {{- if not .IsHome }}
 <style>html { scrollbar-gutter: stable; }</style>
 {{- else }}
+{{- /* Inlined: as a separate file it delays the first paint of the panel */}}
+<style>{{ (resources.Get "css/sidebar.css" | minify).Content | safeCSS }}</style>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 {{- /* The home page header gets the same width as on the other pages: its content is moved off the right
      edge by the scrollbar width (--home-scrollbar-width, see custom.css). Overlay scrollbars give 0. */}}
 <script>

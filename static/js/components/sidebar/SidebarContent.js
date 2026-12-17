@@ -4,7 +4,7 @@ import { fromCityForms } from "../../services/translations.js";
 import { stations } from "../station/stations-list.js";
 import { routes } from "../route/routes-list.js";
 import { groupRouteLines, lineName, lineDirections, formatRefs } from "../route/routeLines.js";
-import { disruptionForRoute, bannerDisruptions } from "../../services/disruptions.js";
+import { disruptionForRoute } from "../../services/disruptions.js";
 
 // Daily trains get no frequency in their meta line
 const FREQUENCY_KEYS = {
@@ -60,7 +60,7 @@ export class SidebarContent {
 
     getTitle() {
         if (this.type === 'default') {
-            return LanguageService.translate('default_panel_title');
+            return this.entity.title;
         }
         if (this.type === 'poi') {
             return this.entity.title;
@@ -106,8 +106,7 @@ export class SidebarContent {
             return `<a href="${this.generateStationDetailsLink()}" class="sidebar-subtitle-link" target="_blank">${LanguageService.translate('view_station_details')}</a>`;
         }
         if (this.type === 'default') {
-            const subtitle = document.getElementById('sidebar-default-subtitle');
-            return subtitle ? `<span class="sidebar-subtitle-text">${subtitle.innerHTML.trim()}</span>` : '';
+            return this.entity.subtitle;
         }
         if (this.type === 'line') {
             const refs = formatRefs(this.entity.trains.map(train => train.ref));
@@ -158,29 +157,6 @@ export class SidebarContent {
     }
 
     // Default panel: one banner per entry until it is closed; the train numbers open the trains
-    renderDisruptionBanners() {
-        return bannerDisruptions().map(disruption => {
-            const title = disruption.routes.length === 1 ? disruption.title : disruption.bannerTitle;
-            const trainsHTML = disruption.routes.map(ref => `
-                <button type="button" class="route-link disruption-notice-train" data-route-ref="${ref}">
-                    <span class="train-number-badge is-small">${ref}</span>
-                </button>
-            `).join('');
-            return `
-                <div class="disruption-notice is-${disruption.kind} is-banner" role="note" data-disruption-id="${disruption.id}">
-                    <div class="disruption-notice-header">
-                        <p class="disruption-notice-title">${title}</p>
-                        <button type="button" class="disruption-notice-dismiss" data-action="dismiss-disruption" aria-label="${LanguageService.translate('disruption_dismiss')}">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-                        </button>
-                    </div>
-                    <div class="disruption-notice-trains">${trainsHTML}</div>
-                    <div class="disruption-notice-text">${disruption.bannerHtml}</div>
-                </div>
-            `;
-        }).join('');
-    }
-
     formatArrivalAndDuration(arrival, travelTime, frequency) {
         const parts = [];
         const frequencyText = this.formatFrequency(frequency);
@@ -265,10 +241,8 @@ export class SidebarContent {
 
     getBody() {
         if (this.type === 'default') {
-            const intro = document.getElementById('sidebar-default-intro');
             const footer = document.getElementById('sidebar-default-footer');
-            this.content.innerHTML = this.renderDisruptionBanners()
-                + (intro ? intro.innerHTML : '')
+            this.content.innerHTML = this.entity.top.innerHTML
                 + this.renderRouteLines()
                 + this.renderFeaturedStations()
                 + (footer ? footer.innerHTML : '');

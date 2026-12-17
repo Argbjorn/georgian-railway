@@ -5,7 +5,8 @@
 
 .sidebar {
     position: fixed;
-    z-index: 10;
+    /* Above #map (10), below the mobile menu (15) */
+    z-index: 11;
     display: flex;
     flex-direction: column;
     background: #FFFFFF;
@@ -119,7 +120,7 @@
 .sidebar-intro {
     margin: 0 0 20px;
     font-size: 15px;
-    line-height: 1.5;
+    line-height: 23px;
     color: var(--gr-text-2);
 }
 
@@ -401,6 +402,8 @@ html[lang="ka"] .route-line-directions {
     .sidebar-body {
         padding: 20px 24px 32px;
         overflow-y: auto;
+        /* The routes are added by JS and bring the scrollbar: without its place reserved the text rewraps */
+        scrollbar-gutter: stable;
     }
 }
 
@@ -409,18 +412,19 @@ html[lang="ka"] .route-line-directions {
 @media (max-width: 767px) {
     .sidebar {
         width: 100%;
-        height: var(--sheet-height, 46dvh);
+        /* The height and the "half" position (no --sheet-offset) are set only here, BottomSheet.js sets the offset
+           of the other positions: if it also computed this one, the panel would jerk when the script starts.
+           76px is the site header and a gap, so that the expanded panel does not cover the header; 54svh is the
+           rest of MOBILE_SIDEBAR_HEIGHT_WINDOW_HEIGHT_RATIO (constants.js). svh, unlike dvh, does not change
+           when the browser hides or shows its bars */
+        height: calc(100svh - 76px);
         left: 0;
-        bottom: -100%;
+        bottom: 0;
         border-radius: 16px 16px 0 0;
         box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.14);
         overflow: hidden;
-        transform: translateY(var(--sheet-offset, 0px));
-        transition: bottom 0.3s ease, transform 0.3s ease;
-    }
-
-    .sidebar.active {
-        bottom: 0;
+        transform: translateY(var(--sheet-offset, max(0px, 54svh - 76px)));
+        transition: transform 0.3s ease;
     }
 
     .sidebar.is-dragging {

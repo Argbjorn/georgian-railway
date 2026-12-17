@@ -6,7 +6,7 @@
         "displayPlaceholder" false
     ) }}
   <div class="content-column">
-  <div class="content-narrow">
+  <main id="content" class="content-narrow">
     <article class="hx:w-full">
       <div class="content">
         {{ if .Title }}<h1>{{ .Title }}</h1>{{ end }}
@@ -18,7 +18,7 @@
         {{ $anchor := .File.ContentBaseName }}
         <section id="{{ $anchor }}" class="whats-new-entry content">
           <a class="whats-new-date" href="#{{ $anchor }}">{{ partial "utils/format-date" .Date }}</a>
-          {{ with .Title }}<h3>{{ . }}</h3>{{ end }}
+          {{ with .Title }}<h2 class="whats-new-title not-prose">{{ . }}</h2>{{ end }}
           {{ .Content }}
         </section>
       {{ end }}
@@ -26,7 +26,7 @@
         <p class="whats-new-rss"><a href="{{ .RelPermalink }}">RSS</a></p>
       {{ end }}
     </article>
-  </div>
+  </main>
   </div>
 </div>
 {{ end }}

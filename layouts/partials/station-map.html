@@ -2,7 +2,7 @@
 {{ $lat := index $coords 0 }}
 {{ $lng := index $coords 1 }}
 
-{{ partial "maplibre.html" . }}
+<template id="maplibre">{{ partial "maplibre.html" . }}</template>
 <div class="route-map-container">
     <div id="station-map" data-station-lat="{{ $lat }}" data-station-lng="{{ $lng }}" class="route-map-container">
         {{ partial "map-expand-controls.html" . }}
@@ -10,14 +10,16 @@
 </div>
 
 <script type="module">
-    import SimpleStationMap from '/js/components/map/SimpleStationMap.js';
+    import { showMapWhenNear } from '/js/components/map/lazyMap.js';
     import { makeMapExpandable } from '/js/components/map/expandableMap.js';
 
     const mapContainer = document.getElementById('station-map');
-    const map = new SimpleStationMap('station-map', [
-        parseFloat(mapContainer.dataset.stationLat),
-        parseFloat(mapContainer.dataset.stationLng),
-    ]);
-    map.initialize();
-    makeMapExpandable(mapContainer, map.map);
+    showMapWhenNear(mapContainer, () => import('/js/components/map/SimpleStationMap.js'), ({ default: SimpleStationMap }) => {
+        const map = new SimpleStationMap('station-map', [
+            parseFloat(mapContainer.dataset.stationLat),
+            parseFloat(mapContainer.dataset.stationLng),
+        ]);
+        map.initialize();
+        makeMapExpandable(mapContainer, map.map);
+    });
 </script>
