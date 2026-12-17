@@ -1,0 +1,205 @@
+# Route descriptions shown on route pages. Edited by hand.
+# Rules and reasons: CLAUDE.md, section "Описания маршрутов". Checked by scripts/tests/test_data_route_descriptions_file.py.
+#
+# - routes: [371, 372]   # train numbers (ref) that share the text; a train belongs to one entry at most
+#   short:               # top of the page, under the status; optional if there is "full"
+#     ru: |              # "|" keeps the text as is: no need to escape quotes, colons or #
+#       Markdown with [links](/ru/routes/201/). A single line break is just a space.
+#
+#       An empty line starts a new paragraph. <b>HTML</b> works too.
+#     en: |              # all three languages are required
+#       ...
+#     ka: |
+#       ...
+#   full:                # optional: bottom of the page, same format
+#     ...
+
+- routes: [17]
+  short:
+    ru: |
+      Этот поезд был отменен в 2025 году.
+      Теперь прямого железнодорожного сообщения между Кутаиси и Тбилиси нет.
+      Но есть несколько альтернатив.
+
+      Проще всего добраться до Тбилиси со станции [Международный аэропорт Кутаиси](/ru/stations/kutaisiinternationalairport/).
+      Хотя она находится в 20 км от города, в ее сторону отправляется множество маршруток и шаттл аэропорта.
+
+      Еще один вариант: доехать на маршрутке или такси до станции [Риони](/ru/stations/rioni/).
+      Она ближе к центру и там останавливаются те же поезда, кроме экспресса Батуми - Тбилиси.
+    en: |
+      This train was cancelled in 2025.
+      There is now no direct rail connection between Kutaisi and Tbilisi, but there are several alternatives.
+
+      The easiest way to get to Tbilisi is from [Kutaisi International Airport](/stations/kutaisiinternationalairport/) station.
+      Although it is 20 km from the city, many marshrutkas (minibuses) and the airport shuttle run there.
+
+      Another option is to take a marshrutka or a taxi to [Rioni](/stations/rioni/) station.
+      It is closer to the city centre, and the same trains stop there, except for the Batumi – Tbilisi express.
+    ka: |
+      ეს მატარებელი 2025 წელს გაუქმდა.
+      ამჟამად ქუთაისსა და თბილისს შორის პირდაპირი სარკინიგზო მიმოსვლა არ არის, თუმცა რამდენიმე ალტერნატივა არსებობს.
+
+      თბილისამდე მისასვლელად ყველაზე მარტივია [ქუთაისის საერთაშორისო აეროპორტის](/ka/stations/kutaisiinternationalairport/) სადგურიდან გამგზავრება.
+      სადგური ქალაქიდან 20 კმ-შია, თუმცა იქ ბევრი მარშრუტკა და აეროპორტის შატლი დადის.
+
+      კიდევ ერთი ვარიანტი: მარშრუტკით ან ტაქსით მიხვიდეთ [რიონის](/ka/stations/rioni/) სადგურამდე.
+      ის ცენტრთან უფრო ახლოსაა და იქ იგივე მატარებლები ჩერდება, გარდა ბათუმი – თბილისის ექსპრესისა.
+
+- routes: [18]
+  short:
+    ru: |
+      Этот поезд был отменен в 2025 году.
+      Теперь прямого железнодорожного сообщения между Тбилиси и Кутаиси нет.
+      Но есть альтернатива.
+
+      Проще всего добраться до станции [Международный аэропорт Кутаиси](/ru/stations/kutaisiinternationalairport/).
+      Хотя она находится в 20 км от города, в сторону Кутаиси отправляется множество маршруток и шаттл аэропорта.
+
+      Еще один вариант: доехать до станции [Риони](/ru/stations/rioni/), а там сесть на маршрутку или взять такси до центра Кутаиси.
+    en: |
+      This train was cancelled in 2025.
+      There is now no direct rail connection between Tbilisi and Kutaisi, but there is an alternative.
+
+      The easiest option is to travel to [Kutaisi International Airport](/stations/kutaisiinternationalairport/) station.
+      Although it is 20 km from the city, many marshrutkas (minibuses) and the airport shuttle run from there to Kutaisi.
+
+      Another option is to travel to [Rioni](/stations/rioni/) station and then take a marshrutka or a taxi to central Kutaisi.
+    ka: |
+      ეს მატარებელი 2025 წელს გაუქმდა.
+      ამჟამად თბილისსა და ქუთაისს შორის პირდაპირი სარკინიგზო მიმოსვლა არ არის, თუმცა ალტერნატივა არსებობს.
+
+      ყველაზე მარტივია [ქუთაისის საერთაშორისო აეროპორტის](/ka/stations/kutaisiinternationalairport/) სადგურამდე მისვლა.
+      სადგური ქალაქიდან 20 კმ-შია, თუმცა იქიდან ქუთაისის მიმართულებით ბევრი მარშრუტკა და აეროპორტის შატლი გადის.
+
+      კიდევ ერთი ვარიანტი: მიხვიდეთ [რიონის](/ka/stations/rioni/) სადგურამდე და იქიდან ქუთაისის ცენტრამდე მარშრუტკით ან ტაქსით იმგზავროთ.
+
+- routes: [37, 38, 39, 40]
+  short:
+    ru: |
+      Поезд Баку — Тбилиси — Баку запущен 26 мая 2026 года, впервые после закрытия этого направления в 2020 году.
+
+      Важно: билеты (в обе стороны) могут приобрести только граждане стран, имеющих безвизовый режим с Азербайджаном.
+      Граждане Евросоюза, Великобритании, США и ряда других стран купить билет не могут.
+      Список стран с безвизовым режимом можно найти на [сайте МИД Азербайджана](https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler).
+    en: |
+      The Baku — Tbilisi — Baku train launched on May 26, 2026, for the first time since the route was suspended in 2020.
+
+      Important: tickets (in both directions) can only be purchased by citizens of countries with a visa-free regime with Azerbaijan.
+      Citizens of the European Union, the United Kingdom, the USA, and a number of other countries cannot purchase tickets.
+      The list of visa-free countries can be found on the [website of the Ministry of Foreign Affairs of Azerbaijan](https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler).
+    ka: |
+      ბაქო — თბილისი — ბაქოს მატარებელი გაიხსნა 2026 წლის 26 მაისს, პირველად 2020 წელს ამ მიმართულების დახურვის შემდეგ.
+
+      მნიშვნელოვანია: ბილეთების შეძენა (ორივე მიმართულებით) შეუძლიათ მხოლოდ იმ ქვეყნების მოქალაქეებს, რომლებსაც აზერბაიჯანთან უვიზო რეჟიმი აქვთ.
+      ევროკავშირის, დიდი ბრიტანეთის, აშშ-ის და სხვა ქვეყნების მოქალაქეებს ბილეთის შეძენა არ შეუძლიათ.
+      უვიზო რეჟიმის მქონე ქვეყნების სია შეგიძლიათ იხილოთ [აზერბაიჯანის საგარეო საქმეთა სამინისტროს საიტზე](https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler).
+  full:
+    ru: |
+      <h3 class="section-title not-prose">Порядок прохождения границы</h3>
+
+      Для прохождения пограничных и таможенных процедур поезд делает длительные остановки в Гардабани (Грузия) и Бёюк Кясик (Азербайджан).
+      Проверки обычно проходят прямо в поезде, и выходить из него не требуется.
+      Стоит учитывать, что поспать, если поезд ночной, в это время не получится.
+    en: |
+      <h3 class="section-title not-prose">Crossing the border</h3>
+
+      The train makes long stops at Gardabani (Georgia) and Boyuk Kasik (Azerbaijan) for border and customs checks.
+      The checks usually take place on board, so you do not need to leave the train.
+      Keep in mind that on a night train you will not be able to sleep during this time.
+    ka: |
+      <h3 class="section-title not-prose">საზღვრის გადაკვეთა</h3>
+
+      სასაზღვრო და საბაჟო პროცედურების გასავლელად მატარებელი დიდხანს ჩერდება გარდაბანში (საქართველო) და სადგურ Böyük Kəsik-ში (აზერბაიჯანი).
+      შემოწმება, როგორც წესი, პირდაპირ მატარებელში ტარდება და მისგან ჩამოსვლა საჭირო არ არის.
+      გაითვალისწინეთ, რომ ღამის მატარებელში ამ დროს დაძინებას ვერ შეძლებთ.
+
+- routes: [201]
+  short:
+    ru: |
+      Этот поезд - летняя версия поезда [№371 Тбилиси - Ереван](/ru/routes/371/).
+      В 2026 году он ходит с 15 июня по 29 сентября.
+      Билеты можно купить онлайн на сайте ЮКЖД по ссылке ниже.
+      Грузинская железная дорога не продает билеты на этот поезд онлайн, однако их можно приобрести в кассах вокзалов.
+      Доступны плацкарт, купе и СВ.
+    en: |
+      This train is the summer version of [train #371 Tbilisi – Yerevan](/routes/371/).
+      In 2026, it runs from June 15 to September 29.
+      Tickets can be purchased online on the South Caucasus Railway website via the link below.
+      Georgian Railway does not sell tickets for this train online, but they can be bought at station ticket offices.
+      Platzkart, coupe, and SV (first class sleeper) are available.
+    ka: |
+      ეს მატარებელი არის [მატარებელი №371 თბილისი – ერევანის](/ka/routes/371/) საზაფხულო ვერსია.
+      2026 წელს იგი დადის 15 ივნისიდან 29 სექტემბრამდე.
+      ბილეთების ონლაინ შეძენა შესაძლებელია სამხრეთ კავკასიის რკინიგზის ვებსაიტზე, ქვემოთ მოცემული ბმულის საშუალებით.
+      საქართველოს რკინიგზა ამ მატარებლის ბილეთებს ონლაინ არ ყიდის, თუმცა მათი შეძენა შესაძლებელია სადგურების სალაროებში.
+      ხელმისაწვდომია პლაცკარტი, კუპე და სვ.
+
+- routes: [202]
+  short:
+    ru: |
+      Этот поезд - летняя версия поезда [№372 Ереван - Тбилиси](/ru/routes/372/).
+      В 2026 году он ходит с 14 июня по 30 сентября.
+      Билеты можно купить онлайн на сайте ЮКЖД по ссылке ниже.
+      Грузинская железная дорога не продает билеты на этот поезд онлайн, однако их можно приобрести в кассах вокзалов.
+      Доступны плацкарт, купе и СВ.
+    en: |
+      This train is the summer version of [train #372 Yerevan – Tbilisi](/routes/372/).
+      In 2026, it runs from June 14 to September 30.
+      Tickets can be purchased online on the South Caucasus Railway website via the link below.
+      Georgian Railway does not sell tickets for this train online, but they can be bought at station ticket offices.
+      Platzkart, coupe, and SV (first class sleeper) are available.
+    ka: |
+      ეს მატარებელი არის [მატარებელი №372 ერევანი – თბილისის](/ka/routes/372/) საზაფხულო ვერსია.
+      2026 წელს იგი დადის 14 ივნისიდან 30 სექტემბრამდე.
+      ბილეთების ონლაინ შეძენა შესაძლებელია სამხრეთ კავკასიის რკინიგზის ვებსაიტზე, ქვემოთ მოცემული ბმულის საშუალებით.
+      საქართველოს რკინიგზა ამ მატარებლის ბილეთებს ონლაინ არ ყიდის, თუმცა მათი შეძენა შესაძლებელია სადგურების სალაროებში.
+      ხელმისაწვდომია პლაცკარტი, კუპე და სვ.
+
+- routes: [371, 372]
+  short:
+    ru: |
+      В этом сезоне поезд ходит со 2 октября 2026 года по 13 июня 2027 года.
+      Летом его маршрут [продлевается до Батуми](/ru/routes/201/).
+      Билеты можно купить онлайн на сайтах ЮКЖД и Грузинской железной дороги по ссылкам ниже, а также в кассах вокзалов.
+      Доступны плацкарт, купе и СВ.
+    en: |
+      This season, the train runs from October 2, 2026 to June 13, 2027.
+      In summer, its route is [extended to Batumi](/routes/201/).
+      Tickets can be purchased online on the South Caucasus Railway and Georgian Railway websites via the links below, or at station ticket offices.
+      Platzkart, compartment, and SV sleeping cars are available.
+    ka: |
+      ამ სეზონში მატარებელი მოძრაობს 2026 წლის 2 ოქტომბრიდან 2027 წლის 13 ივნისამდე.
+      ზაფხულში მისი მარშრუტი [გრძელდება ბათუმამდე](/ka/routes/201/).
+      ბილეთების შეძენა შესაძლებელია ონლაინ სამხრეთ კავკასიის რკინიგზისა და საქართველოს რკინიგზის ვებსაიტებზე ქვემოთ მოცემული ბმულების საშუალებით, ასევე სადგურების სალაროებში.
+      ხელმისაწვდომია პლაცკარტი, კუპე და SV.
+  full:
+    ru: |
+      <h3 class="section-title not-prose">Порядок прохождения границы</h3>
+
+      Для прохождения пограничных и таможенных процедур поезд делает длительные остановки в Садахло (Грузия) и Айруме (Армения).
+      Для прохождения проверки на грузинской стороне пассажиров обычно просят выйти из вагона и пройти на станцию.
+      Армения осуществляет контроль прямо в вагоне.
+      При поездке из Еревана эти процессы происходят в середине ночи, поспать получится недолго.
+    en: |
+      <h3 class="section-title not-prose">Crossing the border</h3>
+
+      The train makes long stops at Sadakhlo (Georgia) and Ayrum (Armenia) for border and customs checks.
+      On the Georgian side, passengers are usually asked to leave the carriage and go to the station for the check.
+      On the Armenian side, the check takes place on board.
+      When travelling from Yerevan, this happens in the middle of the night, so you will not get much sleep.
+    ka: |
+      <h3 class="section-title not-prose">საზღვრის გადაკვეთა</h3>
+
+      სასაზღვრო და საბაჟო პროცედურების გასავლელად მატარებელი დიდხანს ჩერდება სადახლოში (საქართველო) და აირუმში (სომხეთი).
+      საქართველოს მხარეს შემოწმების გასავლელად მგზავრებს, როგორც წესი, სთხოვენ ვაგონიდან ჩამოსვლას და სადგურში გადასვლას.
+      სომხეთის მხარეს შემოწმება პირდაპირ ვაგონში ტარდება.
+      ერევნიდან მგზავრობისას ეს შუაღამისას ხდება, ამიტომ დიდხანს დაძინებას ვერ შეძლებთ.
+
+- routes: [6353, 6354, 6355, 6356]
+  short:
+    ru: |
+      Этот поезд был отменен весной 2026 года без предварительных уведомлений.
+    en: |
+      This train was cancelled in spring 2026 without prior notice.
+    ka: |
+      ეს მატარებელი გაუქმდა 2026 წლის გაზაფხულზე წინასწარი შეტყობინების გარეშე.

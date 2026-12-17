@@ -1,0 +1,15 @@
+{{- /* Description of a route in the current language (data/route_descriptions.yaml), or nothing if there is none.
+     Takes a dict: page, field ("short" or "full"). The text is markdown and may contain HTML.
+     The file is validated by scripts/tests/test_data_route_descriptions_file.py. */ -}}
+{{- $page := .page -}}
+{{- $field := .field -}}
+{{- $ref := string $page.Params.ref -}}
+{{- range $entry := site.Data.route_descriptions -}}
+    {{- range $entry.routes -}}
+        {{- if eq (string .) $ref -}}
+            {{- with index $entry $field -}}
+                {{- $page.RenderString (dict "display" "block") (partial "localized.html" .) -}}
+            {{- end -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}

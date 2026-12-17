@@ -60,15 +60,6 @@ ROUTE_SCHEMA = {
     "has_arrival_time": {
       "type": "boolean"
     },
-    "description_en": {
-      "type": ["string", "null"]
-    },
-    "description_ru": {
-      "type": ["string", "null"]
-    },
-    "description_ka": {
-      "type": ["string", "null"]
-    },
     "stations": {
       "type": "array",
       "items": {

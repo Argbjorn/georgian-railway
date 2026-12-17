@@ -14,12 +14,6 @@
       "train_type": null,
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": "This train was cancelled in 2025. There is now no direct rail connection between Kutaisi and Tbilisi, but there are several alternatives.<br>The easiest way to get to Tbilisi is from <a href=\"/stations/kutaisiinternationalairport/\">Kutaisi International Airport</a> station. Although it is 20 km from the city, many marshrutkas (minibuses) and the airport shuttle run there.<br>Another option is to take a marshrutka or a taxi to <a href=\"/stations/rioni/\">Rioni</a> station. It is closer to the city centre, and the same trains stop there, except for the Batumi – Tbilisi express.",
-      "description_ru": "Этот поезд был отменен в 2025 году. Теперь прямого железнодорожного сообщения между Кутаиси и Тбилиси нет. Но есть несколько альтернатив.<br>Проще всего добраться до Тбилиси со станции <a href=\"/ru/stations/kutaisiinternationalairport/\">Международный аэропорт Кутаиси</a>. Хотя она находится в 20 км от города, в ее сторону отправляется множество маршруток и шаттл аэропорта.<br>Еще один вариант: доехать на маршрутке или такси до станции <a href=\"/ru/stations/rioni/\">Риони</a>. Она ближе к центру и там останавливаются те же поезда, кроме экспресса Батуми - Тбилиси.",
-      "description_ka": "ეს მატარებელი 2025 წელს გაუქმდა. ამჟამად ქუთაისსა და თბილისს შორის პირდაპირი სარკინიგზო მიმოსვლა არ არის, თუმცა რამდენიმე ალტერნატივა არსებობს.<br>თბილისამდე მისასვლელად ყველაზე მარტივია <a href=\"/ka/stations/kutaisiinternationalairport/\">ქუთაისის საერთაშორისო აეროპორტის</a> სადგურიდან გამგზავრება. სადგური ქალაქიდან 20 კმ-შია, თუმცა იქ ბევრი მარშრუტკა და აეროპორტის შატლი დადის.<br>კიდევ ერთი ვარიანტი: მარშრუტკით ან ტაქსით მიხვიდეთ <a href=\"/ka/stations/rioni/\">რიონის</a> სადგურამდე. ის ცენტრთან უფრო ახლოსაა და იქ იგივე მატარებლები ჩერდება, გარდა ბათუმი – თბილისის ექსპრესისა.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "analogue": [],
       "reverse": []
    },
@@ -38,12 +32,6 @@
       "train_type": null,
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": "This train was cancelled in 2025. There is now no direct rail connection between Tbilisi and Kutaisi, but there is an alternative.<br>The easiest option is to travel to <a href=\"/stations/kutaisiinternationalairport/\">Kutaisi International Airport</a> station. Although it is 20 km from the city, many marshrutkas (minibuses) and the airport shuttle run from there to Kutaisi.<br>Another option is to travel to <a href=\"/stations/rioni/\">Rioni</a> station and then take a marshrutka or a taxi to central Kutaisi.",
-      "description_ru": "Этот поезд был отменен в 2025 году. Теперь прямого железнодорожного сообщения между Тбилиси и Кутаиси нет. Но есть альтернатива.<br>Проще всего добраться до станции <a href=\"/ru/stations/kutaisiinternationalairport/\">Международный аэропорт Кутаиси</a>. Хотя она находится в 20 км от города, в сторону Кутаиси отправляется множество маршруток и шаттл аэропорта.<br>Еще один вариант: доехать до станции <a href=\"/ru/stations/rioni/\">Риони</a>, а там сесть на маршрутку или взять такси до центра Кутаиси.",
-      "description_ka": "ეს მატარებელი 2025 წელს გაუქმდა. ამჟამად თბილისსა და ქუთაისს შორის პირდაპირი სარკინიგზო მიმოსვლა არ არის, თუმცა ალტერნატივა არსებობს.<br>ყველაზე მარტივია <a href=\"/ka/stations/kutaisiinternationalairport/\">ქუთაისის საერთაშორისო აეროპორტის</a> სადგურამდე მისვლა. სადგური ქალაქიდან 20 კმ-შია, თუმცა იქიდან ქუთაისის მიმართულებით ბევრი მარშრუტკა და აეროპორტის შატლი გადის.<br>კიდევ ერთი ვარიანტი: მიხვიდეთ <a href=\"/ka/stations/rioni/\">რიონის</a> სადგურამდე და იქიდან ქუთაისის ცენტრამდე მარშრუტკით ან ტაქსით იმგზავროთ.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "analogue": [],
       "reverse": []
    },
@@ -62,12 +50,6 @@
       "train_type": "ady",
       "operator": "AR",
       "has_arrival_time": false,
-      "description_en": "The Baku — Tbilisi — Baku train launched on May 26, 2026, for the first time since the route was suspended in 2020.<br><br>Important: tickets (in both directions) can only be purchased by citizens of countries with a visa-free regime with Azerbaijan. Citizens of the European Union, the United Kingdom, the USA, and a number of other countries cannot purchase tickets. The list of visa-free countries can be found on the <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">website of the Ministry of Foreign Affairs of Azerbaijan</a>.",
-      "description_ru": "Поезд Баку — Тбилиси — Баку запущен 26 мая 2026 года, впервые после закрытия этого направления в 2020 году. <br><br>Важно: билеты (в обе стороны) могут приобрести только граждане стран, имеющих безвизовый режим с Азербайджаном. Граждане Евросоюза, Великобритании, США и ряда других стран купить билет не могут. Список стран с безвизовым режимом можно найти на <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">сайте МИД Азербайджана</a>.",
-      "description_ka": "ბაქო — თბილისი — ბაქოს მატარებელი გაიხსნა 2026 წლის 26 მაისს, პირველად 2020 წელს ამ მიმართულების დახურვის შემდეგ.<br><br>მნიშვნელოვანია: ბილეთების შეძენა (ორივე მიმართულებით) შეუძლიათ მხოლოდ იმ ქვეყნების მოქალაქეებს, რომლებსაც აზერბაიჯანთან უვიზო რეჟიმი აქვთ. ევროკავშირის, დიდი ბრიტანეთის, აშშ-ის და სხვა ქვეყნების მოქალაქეებს ბილეთის შეძენა არ შეუძლიათ. უვიზო რეჟიმის მქონე ქვეყნების სია შეგიძლიათ იხილოთ <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">აზერბაიჯანის საგარეო საქმეთა სამინისტროს საიტზე</a>.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -150,12 +132,6 @@
       "train_type": "ady",
       "operator": "AR",
       "has_arrival_time": false,
-      "description_en": "The Baku — Tbilisi — Baku train launched on May 26, 2026, for the first time since the route was suspended in 2020.<br><br>Important: tickets (in both directions) can only be purchased by citizens of countries with a visa-free regime with Azerbaijan. Citizens of the European Union, the United Kingdom, the USA, and a number of other countries cannot purchase tickets. The list of visa-free countries can be found on the <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">website of the Ministry of Foreign Affairs of Azerbaijan</a>.",
-      "description_ru": "Поезд Баку — Тбилиси — Баку запущен 26 мая 2026 года, впервые после закрытия этого направления в 2020 году. <br><br>Важно: билеты (в обе стороны) могут приобрести только граждане стран, имеющих безвизовый режим с Азербайджаном. Граждане Евросоюза, Великобритании, США и ряда других стран купить билет не могут. Список стран с безвизовым режимом можно найти на <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">сайте МИД Азербайджана</a>.",
-      "description_ka": "ბაქო — თბილისი — ბაქოს მატარებელი გაიხსნა 2026 წლის 26 მაისს, პირველად 2020 წელს ამ მიმართულების დახურვის შემდეგ.<br><br>მნიშვნელოვანია: ბილეთების შეძენა (ორივე მიმართულებით) შეუძლიათ მხოლოდ იმ ქვეყნების მოქალაქეებს, რომლებსაც აზერბაიჯანთან უვიზო რეჟიმი აქვთ. ევროკავშირის, დიდი ბრიტანეთის, აშშ-ის და სხვა ქვეყნების მოქალაქეებს ბილეთის შეძენა არ შეუძლიათ. უვიზო რეჟიმის მქონე ქვეყნების სია შეგიძლიათ იხილოთ <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">აზერბაიჯანის საგარეო საქმეთა სამინისტროს საიტზე</a>.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "baku",
@@ -238,12 +214,6 @@
       "train_type": "ady",
       "operator": "AR",
       "has_arrival_time": false,
-      "description_en": "The Baku — Tbilisi — Baku train launched on May 26, 2026, for the first time since the route was suspended in 2020.<br><br>Important: tickets (in both directions) can only be purchased by citizens of countries with a visa-free regime with Azerbaijan. Citizens of the European Union, the United Kingdom, the USA, and a number of other countries cannot purchase tickets. The list of visa-free countries can be found on the <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">website of the Ministry of Foreign Affairs of Azerbaijan</a>.",
-      "description_ru": "Поезд Баку — Тбилиси — Баку запущен 26 мая 2026 года, впервые после закрытия этого направления в 2020 году. <br><br>Важно: билеты (в обе стороны) могут приобрести только граждане стран, имеющих безвизовый режим с Азербайджаном. Граждане Евросоюза, Великобритании, США и ряда других стран купить билет не могут. Список стран с безвизовым режимом можно найти на <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">сайте МИД Азербайджана</a>.",
-      "description_ka": "ბაქო — თბილისი — ბაქოს მატარებელი გაიხსნა 2026 წლის 26 მაისს, პირველად 2020 წელს ამ მიმართულების დახურვის შემდეგ.<br><br>მნიშვნელოვანია: ბილეთების შეძენა (ორივე მიმართულებით) შეუძლიათ მხოლოდ იმ ქვეყნების მოქალაქეებს, რომლებსაც აზერბაიჯანთან უვიზო რეჟიმი აქვთ. ევროკავშირის, დიდი ბრიტანეთის, აშშ-ის და სხვა ქვეყნების მოქალაქეებს ბილეთის შეძენა არ შეუძლიათ. უვიზო რეჟიმის მქონე ქვეყნების სია შეგიძლიათ იხილოთ <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">აზერბაიჯანის საგარეო საქმეთა სამინისტროს საიტზე</a>.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -326,12 +296,6 @@
       "train_type": "ady",
       "operator": "AR",
       "has_arrival_time": false,
-      "description_en": "The Baku — Tbilisi — Baku train launched on May 26, 2026, for the first time since the route was suspended in 2020.<br><br>Important: tickets (in both directions) can only be purchased by citizens of countries with a visa-free regime with Azerbaijan. Citizens of the European Union, the United Kingdom, the USA, and a number of other countries cannot purchase tickets. The list of visa-free countries can be found on the <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">website of the Ministry of Foreign Affairs of Azerbaijan</a>.",
-      "description_ru": "Поезд Баку — Тбилиси — Баку запущен 26 мая 2026 года, впервые после закрытия этого направления в 2020 году. <br><br>Важно: билеты (в обе стороны) могут приобрести только граждане стран, имеющих безвизовый режим с Азербайджаном. Граждане Евросоюза, Великобритании, США и ряда других стран купить билет не могут. Список стран с безвизовым режимом можно найти на <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">сайте МИД Азербайджана</a>.",
-      "description_ka": "ბაქო — თბილისი — ბაქოს მატარებელი გაიხსნა 2026 წლის 26 მაისს, პირველად 2020 წელს ამ მიმართულების დახურვის შემდეგ.<br><br>მნიშვნელოვანია: ბილეთების შეძენა (ორივე მიმართულებით) შეუძლიათ მხოლოდ იმ ქვეყნების მოქალაქეებს, რომლებსაც აზერბაიჯანთან უვიზო რეჟიმი აქვთ. ევროკავშირის, დიდი ბრიტანეთის, აშშ-ის და სხვა ქვეყნების მოქალაქეებს ბილეთის შეძენა არ შეუძლიათ. უვიზო რეჟიმის მქონე ქვეყნების სია შეგიძლიათ იხილოთ <a href=\"https://mfa.gov.az/en/category/viza/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler\" target=\"_blank\">აზერბაიჯანის საგარეო საქმეთა სამინისტროს საიტზე</a>.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "baku",
@@ -414,12 +378,6 @@
       "train_type": "armenia",
       "operator": "SCR",
       "has_arrival_time": true,
-      "description_en": "This train is the summer version of <a href=\"/routes/371/\">train #371 Tbilisi – Yerevan</a>. In 2026, it runs from June 15 to September 29. Tickets can be purchased online on the South Caucasus Railway website via the link below. Georgian Railway does not sell tickets for this train online, but they can be bought at station ticket offices. Platzkart, coupe, and SV (first class sleeper) are available.",
-      "description_ru": "Этот поезд - летняя версия поезда <a href=\"/ru/routes/371/\">№371 Тбилиси - Ереван</a>. В 2026 году он ходит с 15 июня по 29 сентября. Билеты можно купить онлайн на сайте ЮКЖД по ссылке ниже. Грузинская железная дорога не продает билеты на этот поезд онлайн, однако их можно приобрести в кассах вокзалов. Доступны плацкарт, купе и СВ.",
-      "description_ka": "ეს მატარებელი არის <a href=\"/ka/routes/371/\">მატარებელი №371 თბილისი – ერევანის</a> საზაფხულო ვერსია. 2026 წელს იგი დადის 15 ივნისიდან 29 სექტემბრამდე. ბილეთების ონლაინ შეძენა შესაძლებელია სამხრეთ კავკასიის რკინიგზის ვებსაიტზე, ქვემოთ მოცემული ბმულის საშუალებით. საქართველოს რკინიგზა ამ მატარებლის ბილეთებს ონლაინ არ ყიდის, თუმცა მათი შეძენა შესაძლებელია სადგურების სალაროებში. ხელმისაწვდომია პლაცკარტი, კუპე და სვ.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "batumicentral",
@@ -552,12 +510,6 @@
       "train_type": "armenia",
       "operator": "SCR",
       "has_arrival_time": true,
-      "description_en": "This train is the summer version of <a href=\"/routes/372/\">train #372 Yerevan – Tbilisi</a>. In 2026, it runs from June 14 to September 30. Tickets can be purchased online on the South Caucasus Railway website via the link below. Georgian Railway does not sell tickets for this train online, but they can be bought at station ticket offices. Platzkart, coupe, and SV (first class sleeper) are available.",
-      "description_ru": "Этот поезд - летняя версия поезда <a href=\"/ru/routes/372/\">№372 Ереван - Тбилиси</a>. В 2026 году он ходит с 14 июня по 30 сентября. Билеты можно купить онлайн на сайте ЮКЖД по ссылке ниже. Грузинская железная дорога не продает билеты на этот поезд онлайн, однако их можно приобрести в кассах вокзалов. Доступны плацкарт, купе и СВ.",
-      "description_ka": "ეს მატარებელი არის <a href=\"/ka/routes/372/\">მატარებელი №372 ერევანი – თბილისის</a> საზაფხულო ვერსია. 2026 წელს იგი დადის 14 ივნისიდან 30 სექტემბრამდე. ბილეთების ონლაინ შეძენა შესაძლებელია სამხრეთ კავკასიის რკინიგზის ვებსაიტზე, ქვემოთ მოცემული ბმულის საშუალებით. საქართველოს რკინიგზა ამ მატარებლის ბილეთებს ონლაინ არ ყიდის, თუმცა მათი შეძენა შესაძლებელია სადგურების სალაროებში. ხელმისაწვდომია პლაცკარტი, კუპე და სვ.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "yerevan",
@@ -683,12 +635,6 @@
       "train_type": "armenia",
       "operator": "SCR",
       "has_arrival_time": true,
-      "description_en": "This season, the train runs from October 2, 2026 to June 13, 2027. In summer, its route is <a href=\"/routes/201/\">extended to Batumi</a>. Tickets can be purchased online on the South Caucasus Railway website via the link below. Georgian Railway does not sell tickets for this train online; however, they can be purchased at station ticket offices. Platzkart, compartment, and SV sleeping cars are available.",
-      "description_ru": "В этом сезоне поезд ходит со 2 октября 2026 года по 13 июня 2027 года. Летом его маршрут <a href=\"/ru/routes/201/\">продлевается до Батуми</a>. Билеты можно купить онлайн на сайте ЮКЖД по ссылке ниже. Грузинская железная дорога не продает билеты на этот поезд онлайн, однако их можно приобрести в кассах вокзалов. Доступны плацкарт, купе и СВ.",
-      "description_ka": "ამ სეზონში მატარებელი მოძრაობს 2026 წლის 2 ოქტომბრიდან 2027 წლის 13 ივნისამდე. ზაფხულში მისი მარშრუტი <a href=\"/ka/routes/201/\">გრძელდება ბათუმამდე</a>. ბილეთების შეძენა შესაძლებელია ონლაინ სამხრეთ კავკასიის რკინიგზის ვებსაიტზე ქვემოთ მოცემული ბმულის საშუალებით. საქართველოს რკინიგზა ამ მატარებელზე ბილეთებს ონლაინ არ ყიდის, თუმცა მათი შეძენა შესაძლებელია სადგურების სალაროებში. ხელმისაწვდომია პლაცკარტი, კუპე და SV.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -761,12 +707,6 @@
       "train_type": "armenia",
       "operator": "SCR",
       "has_arrival_time": true,
-      "description_en": "This season, the train runs from October 2, 2026 to June 13, 2027. In summer, its route is <a href=\"/routes/201/\">extended to Batumi</a>. Tickets can be purchased online on the South Caucasus Railway website via the link below. Georgian Railway does not sell tickets for this train online; however, they can be purchased at station ticket offices. Platzkart, compartment, and SV sleeping cars are available.",
-      "description_ru": "В этом сезоне поезд ходит со 2 октября 2026 года по 13 июня 2027 года. Летом его маршрут <a href=\"/ru/routes/201/\">продлевается до Батуми</a>. Билеты можно купить онлайн на сайте ЮКЖД по ссылке ниже. Грузинская железная дорога не продает билеты на этот поезд онлайн, однако их можно приобрести в кассах вокзалов. Доступны плацкарт, купе и СВ.",
-      "description_ka": "ამ სეზონში მატარებელი მოძრაობს 2026 წლის 2 ოქტომბრიდან 2027 წლის 13 ივნისამდე. ზაფხულში მისი მარშრუტი <a href=\"/ka/routes/201/\">გრძელდება ბათუმამდე</a>. ბილეთების შეძენა შესაძლებელია ონლაინ სამხრეთ კავკასიის რკინიგზის ვებსაიტზე ქვემოთ მოცემული ბმულის საშუალებით. საქართველოს რკინიგზა ამ მატარებელზე ბილეთებს ონლაინ არ ყიდის, თუმცა მათი შეძენა შესაძლებელია სადგურების სალაროებში. ხელმისაწვდომია პლაცკარტი, კუპე და SV.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "yerevan",
@@ -839,12 +779,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "borjomiparki",
@@ -1039,12 +973,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -1239,12 +1167,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "kutaisi1",
@@ -1338,12 +1260,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "sachkhere",
@@ -1437,12 +1353,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "batumicentral",
@@ -1595,12 +1505,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "kutaisi1",
@@ -1753,12 +1657,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "batumicentral",
@@ -1911,12 +1809,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "kutaisi1",
@@ -2069,12 +1961,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "borjomiparki",
@@ -2269,12 +2155,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -2469,12 +2349,6 @@
       "train_type": "stadler-kiss",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "batumicentral",
@@ -2536,12 +2410,6 @@
       "train_type": "stadler-kiss",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -2603,12 +2471,6 @@
       "train_type": "stadler-kiss",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "batumicentral",
@@ -2670,12 +2532,6 @@
       "train_type": "stadler-kiss",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -2737,12 +2593,6 @@
       "train_type": "vmk-grt",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "ozurgeti",
@@ -2948,12 +2798,6 @@
       "train_type": "vmk-grt",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -3166,12 +3010,6 @@
       "train_type": "vmk-grt",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "zugdidi",
@@ -3314,12 +3152,6 @@
       "train_type": "vmk-grt",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -3455,12 +3287,6 @@
       "train_type": "vmk-grt",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "poti",
@@ -3596,12 +3422,6 @@
       "train_type": "vmk-grt",
       "operator": "GR",
       "has_arrival_time": true,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -3730,12 +3550,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": "This train was cancelled in spring 2026 without prior notice.",
-      "description_ru": "Этот поезд был отменен весной 2026 года без предварительных уведомлений.",
-      "description_ka": "ეს მატარებელი გაუქმდა 2026 წლის გაზაფხულზე წინასწარი შეტყობინების გარეშე.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "kutaisi1",
@@ -3777,12 +3591,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": "This train was cancelled in spring 2026 without prior notice.",
-      "description_ru": "Этот поезд был отменен весной 2026 года без предварительных уведомлений.",
-      "description_ka": "ეს მატარებელი გაუქმდა 2026 წლის გაზაფხულზე წინასწარი შეტყობინების გარეშე.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "rioni",
@@ -3824,12 +3632,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": "This train was cancelled in spring 2026 without prior notice.",
-      "description_ru": "Этот поезд был отменен весной 2026 года без предварительных уведомлений.",
-      "description_ka": "ეს მატარებელი გაუქმდა 2026 წლის გაზაფხულზე წინასწარი შეტყობინების გარეშე.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "kutaisi1",
@@ -3871,12 +3673,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": "This train was cancelled in spring 2026 without prior notice.",
-      "description_ru": "Этот поезд был отменен весной 2026 года без предварительных уведомлений.",
-      "description_ka": "ეს მატარებელი გაუქმდა 2026 წლის გაზაფხულზე წინასწარი შეტყობინების გარეშე.",
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "rioni",
@@ -3918,12 +3714,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -4041,12 +3831,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "gardabani",
@@ -4164,12 +3948,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "tbilisicentralstation",
@@ -4287,12 +4065,6 @@
       "train_type": "er2",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "gardabani",
@@ -4410,12 +4182,6 @@
       "train_type": "locomotive-coach",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "zestafoni",
@@ -4485,12 +4251,6 @@
       "train_type": "locomotive-coach",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "khashuri",
@@ -4588,12 +4348,6 @@
       "train_type": "locomotive-coach",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "zestafoni",
@@ -4691,12 +4445,6 @@
       "train_type": "locomotive-coach",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "khashuri",
@@ -4794,12 +4542,6 @@
       "train_type": "locomotive-coach",
       "operator": "GR",
       "has_arrival_time": false,
-      "description_en": null,
-      "description_ru": null,
-      "description_ka": null,
-      "extended_description_en": null,
-      "extended_description_ru": null,
-      "extended_description_ka": null,
       "stations": [
          {
             "code": "zestafoni",

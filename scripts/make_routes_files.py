@@ -136,12 +136,6 @@ def build_route(row, gr_workbook):
         "train_type": empty_to_none(row["train_type"]),
         "operator": empty_to_none(row["operator"]),
         "has_arrival_time": has_arrival_time(sheet_rows),
-        "description_en": empty_to_none(row["description_en"]),
-        "description_ru": empty_to_none(row["description_ru"]),
-        "description_ka": empty_to_none(row["description_ka"]),
-        "extended_description_en": empty_to_none(row["extended_description_en"]),
-        "extended_description_ru": empty_to_none(row["extended_description_ru"]),
-        "extended_description_ka": empty_to_none(row["extended_description_ka"]),
     }
 
     if sheet_exists:
