@@ -22,6 +22,9 @@
         "available" "доступны на"
         "official_site" "официальном сайте"
         "armenian_site" "официальном сайте Южно-Кавказской железной дороги (Армения)"
+        "and" "и на"
+        "georgian_site" "сайте Грузинской железной дороги"
+        "seat_choice_note" "На сайте Грузинской железной дороги можно выбрать место, на сайте Южно-Кавказской — нельзя."
         "azerbaijani_site" "официальном сайте Азербайджанских железных дорог"
         "not_available" "не доступны"
         "uncomplete_disclaimer" "🚧 В официальном расписании нет информации о времени прибытия на часть станций"
@@ -53,6 +56,9 @@
         "available" "available on the"
         "official_site" "official website"
         "armenian_site" "official website of the South Caucasus Railway (Armenia)"
+        "and" "and on the"
+        "georgian_site" "Georgian Railway website"
+        "seat_choice_note" "You can choose your seat on the Georgian Railway website, but not on the South Caucasus Railway one."
         "azerbaijani_site" "official website of Azerbaijan Railways"
         "not_available" "not available"
         "uncomplete_disclaimer" "🚧 The official timetable has no arrival times for some stations"
@@ -84,6 +90,9 @@
         "available" "ხელმისაწვდომია"
         "official_site" "ოფიციალურ საიტზე"
         "armenian_site" "სამხრეთ კავკასიის რკინიგზის (სომხეთი) ოფიციალურ ვებგვერდზე"
+        "and" "და"
+        "georgian_site" "საქართველოს რკინიგზის ვებგვერდზე"
+        "seat_choice_note" "საქართველოს რკინიგზის ვებგვერდზე შეგიძლიათ ადგილის არჩევა, სამხრეთ კავკასიის რკინიგზის ვებგვერდზე კი — არა."
         "azerbaijani_site" "აზერბაიჯანის რკინიგზის ოფიციალურ ვებგვერდზე"
         "not_available" "არაა ხელმისაწვდომი"
         "uncomplete_disclaimer" "🚧 ოფიციალურ განრიგში ზოგიერთ სადგურზე ჩამოსვლის დრო მითითებული არ არის"
@@ -217,6 +226,11 @@
         {{ $t.available }}
         {{ if or (eq (int .Page.Params.ref) 201) (eq (int .Page.Params.ref) 202) (eq (int .Page.Params.ref) 371) (eq (int .Page.Params.ref) 372) }}
             <a href="https://www.railway.am/eng" target="_blank">{{ $t.armenian_site }}</a>
+            {{- /* Tbilisi – Yerevan trains are sold by both railways */}}
+            {{ if in (slice 371 372) (int .Page.Params.ref) }}
+                {{ $t.and }} <a href="https://gr.com.ge/en" target="_blank">{{ $t.georgian_site }}</a>
+                <span class="route-facts-note">{{ $t.seat_choice_note }}</span>
+            {{ end }}
         {{ else if or (eq (int .Page.Params.ref) 37) (eq (int .Page.Params.ref) 38) (eq (int .Page.Params.ref) 39) (eq (int .Page.Params.ref) 40) }}
             <a href="https://ticket.ady.az/en" target="_blank">{{ $t.azerbaijani_site }}</a>
         {{ else }}
