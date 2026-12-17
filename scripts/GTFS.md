@@ -390,8 +390,8 @@
 
 | Файл | Почему нет | Когда может понадобиться |
 |---|---|---|
-| `fare_attributes.txt` + `fare_rules.txt` (Fares v1) | `price` бывает «от X» (минимум по классам), а не точный тариф O-D | Для пригородных с `price_type=exact` (0.5 / 2 GEL — плоский тариф на линию) это реализуемо: `fare_attributes` (price, `currency_type=GEL`, `payment_method=1`, `transfers=0`) + `fare_rules` по `route_id`. Кандидат на этап 3 |
-| `fare_products`, `fare_media`, `rider_categories`, `fare_leg_rules`, `fare_leg_join_rules`, `fare_transfer_rules`, `timeframes`, `areas`, `stop_areas`, `networks`, `route_networks` (Fares v2) | Нет тарифов по классам и станциям | Если появятся цены по классам (`price_2_class`, `price_1_class`, `price_business`, `price_standard` уже есть в Sheets!) — `fare_products` по классам + `rider_categories` |
+| `fare_attributes.txt` + `fare_rules.txt` (Fares v1) | Цены (`data/prices.yaml`) известны только за весь маршрут, а не тариф O-D | Для пригородных без классов (0.5 / 2 GEL — плоский тариф на линию) это реализуемо: `fare_attributes` (price, `currency_type=GEL`, `payment_method=1`, `transfers=0`) + `fare_rules` по `route_id`. Кандидат на этап 3 |
+| `fare_products`, `fare_media`, `rider_categories`, `fare_leg_rules`, `fare_leg_join_rules`, `fare_transfer_rules`, `timeframes`, `areas`, `stop_areas`, `networks`, `route_networks` (Fares v2) | Нет тарифов по станциям, цены только за весь маршрут | Цены по классам есть в `data/prices.yaml`: `fare_products` по классам + `rider_categories` |
 | `frequencies.txt` | Расписание точное, не интервальное | — |
 | `transfers.txt` | Нет данных о гарантированных пересадках | Пересадки вроде Кутаиси-1 → Риони → поезд 853 или `min_transfer_time` на крупных станциях — ➕ |
 | `pathways.txt`, `levels.txt` | Нет данных о схеме станций | — |

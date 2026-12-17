@@ -33,3 +33,7 @@ disruptionCancelledShort: დროებით არ დადის
 disruptionLimitedShort: შეზღუდვები
 disruptionBannerCancelled: დროებით არ დადის მატარებლები
 disruptionBannerLimited: შეზღუდვები მატარებლებზე
+price: ფასი
+priceFrom: "{{ .Price }}-დან"
+priceDynamic: ფასები დინამიკურია და ძლიერ იცვლება, აქ მითითებულია მხოლოდ მიახლოებითი ფასები.
+classDetails: დაწვრილებით კლასების შესახებ

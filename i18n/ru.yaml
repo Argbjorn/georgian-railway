@@ -34,3 +34,7 @@ disruptionCancelledShort: временно не ходит
 disruptionLimitedShort: ограничения
 disruptionBannerCancelled: Временно не ходят поезда
 disruptionBannerLimited: Ограничения на поездах
+price: Цена
+priceFrom: "от {{ .Price }}"
+priceDynamic: Цены динамические и сильно меняются, здесь указан только их примерный порядок.
+classDetails: Подробнее о классах

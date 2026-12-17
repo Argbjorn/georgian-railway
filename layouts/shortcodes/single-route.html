@@ -18,8 +18,6 @@
         "hours_short" "ч"
         "minutes_short" "мин"
         "train_type" "Тип поезда"
-        "price" "Цена"
-        "from" "от"
         "online_tickets" "Онлайн билеты"
         "available" "доступны на"
         "official_site" "официальном сайте"
@@ -51,8 +49,6 @@
         "hours_short" "h"
         "minutes_short" "min"
         "train_type" "Train type"
-        "price" "Price"
-        "from" "from"
         "online_tickets" "Online tickets"
         "available" "available on the"
         "official_site" "official website"
@@ -84,8 +80,6 @@
         "hours_short" "სთ"
         "minutes_short" "წთ"
         "train_type" "მატარებლის ტიპი"
-        "price" "ფასი"
-        "from" "დან"
         "online_tickets" "ონლაინ ბილეთები"
         "available" "ხელმისაწვდომია"
         "official_site" "ოფიციალურ საიტზე"
@@ -214,10 +208,7 @@
     {{ end }}
 
     <!-- Price -->
-    {{ if .Page.Params.price }}
-        <dt>{{ $t.price }}</dt>
-        <dd>{{ if eq .Page.Params.price.price_type "from" }}{{ $t.from }} {{ end }}{{ .Page.Params.price.price }} ₾</dd>
-    {{ end }}
+    {{ partial "route-price.html" .Page }}
 
     <!-- Online tickets -->
         <dt>{{ $t.online_tickets }}</dt>

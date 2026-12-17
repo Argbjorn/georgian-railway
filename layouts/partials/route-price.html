@@ -1,0 +1,49 @@
+{{- /* Current ticket prices of a route page (data/prices.yaml), or nothing if they are unknown.
+     Takes the page. The current record is the last one that has started by the build date.
+     The file is validated by scripts/tests/test_data_prices_file.py. */ -}}
+{{- $page := . -}}
+{{- $ref := string .Params.ref -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $tariff := dict -}}
+{{- range site.Data.prices.tariffs -}}
+    {{- $entry := . -}}
+    {{- range .routes }}{{ if eq (string .) $ref }}{{ $tariff = $entry }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $current := dict -}}
+{{- range $tariff.history -}}
+    {{- if le ((time .since).Format "2006-01-02") $today }}{{ $current = . }}{{ end -}}
+{{- end -}}
+{{- if $current -}}
+    {{- $sign := index (dict "GEL" "₾" "AZN" "₼" "AMD" "֏") $tariff.currency -}}
+    {{- $prices := $current.prices -}}
+    {{- $hasClasses := reflect.IsMap $prices -}}
+    {{- /* Hugo loses the order of YAML map keys, so classes are sorted by price */ -}}
+    {{- $rows := slice -}}
+    {{- if $hasClasses -}}
+        {{- range $class, $price := $prices -}}
+            {{- $name := partial "localized.html" (index site.Data.prices.classes $class) -}}
+            {{- $rows = $rows | append (dict "name" $name "price" (float $price)) -}}
+        {{- end -}}
+        {{- $rows = sort $rows "price" -}}
+    {{- else -}}
+        {{- $rows = $rows | append (dict "name" "" "price" (float $prices)) -}}
+    {{- end }}
+        <dt>{{ T "price" }}</dt>
+        <dd>
+            <ul class="route-prices">
+            {{- range $rows }}
+                {{- $text := printf "%v %s" .price $sign }}
+                {{- if $tariff.from_price }}{{ $text = T "priceFrom" (dict "Price" $text) }}{{ end }}
+                <li>{{ with .name }}<span>{{ . }}</span> {{ end }}<span>{{ $text }}</span></li>
+            {{- end }}
+            </ul>
+            {{- if $tariff.dynamic }}
+            <span class="route-facts-note">{{ T "priceDynamic" }}</span>
+            {{- end }}
+            {{- if $tariff.class_details }}
+            {{- with $page.Params.train_type }}{{ with site.GetPage (printf "/trains/%s" .) }}
+            <a href="{{ .RelPermalink }}">{{ T "classDetails" }}</a>
+            {{- end }}{{ end }}
+            {{- end }}
+        </dd>
+{{- end -}}

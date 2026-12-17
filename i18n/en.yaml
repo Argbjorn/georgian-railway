@@ -34,3 +34,7 @@ disruptionCancelledShort: temporarily not running
 disruptionLimitedShort: restrictions
 disruptionBannerCancelled: Trains temporarily not running
 disruptionBannerLimited: Restrictions on trains
+price: Price
+priceFrom: "from {{ .Price }}"
+priceDynamic: Prices are dynamic and vary a lot, these figures are only a rough guide.
+classDetails: More about classes

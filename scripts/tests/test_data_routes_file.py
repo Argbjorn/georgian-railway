@@ -110,20 +110,6 @@ ROUTE_SCHEMA = {
       "type": "string",
       "pattern": "^([01]?[0-9]|2[0-3]):[0-5][0-9]$"
     },
-    "price": {
-      "type": ["object", "null"],
-      "properties": {
-        "price_type": {
-          "type": "string",
-          "enum": ["exact", "from"]
-        },
-        "price": {
-          "type": "number",
-          "minimum": 0
-        }
-      },
-      "required": ["price_type", "price"]
-    },
     "analogue": {
       "type": "array",
       "items": {"type": "integer"}

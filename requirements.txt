@@ -7,4 +7,5 @@ openpyxl
 gspread
 google-auth
 python-dotenv
+pyyaml
 pillow

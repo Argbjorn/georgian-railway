@@ -1,0 +1,118 @@
+# Ticket prices with history. Edited by hand. Only the current prices are shown on the site (route pages).
+# Rules and reasons: CLAUDE.md, section "Цены на билеты". Checked by scripts/tests/test_data_prices_file.py.
+#
+# classes: class code -> name in three languages. Add new classes here.
+# tariffs: groups of trains with the same prices. A train belongs to one group at most.
+#   - id: tbilisi-batumi       # unique
+#     routes: [801, 802]       # train numbers (ref); trains that no longer run stay here for the history
+#     currency: GEL            # GEL, AZN or AMD; required once there is a history
+#     dynamic: true            # optional: adds a note that the prices vary a lot and are only a rough guide
+#     from_price: true         # optional: these are the lowest prices, shown as "from X"
+#     class_details: true      # optional: "More about classes" link to the train's page
+#     history:                 # oldest first; [] — the price is unknown, nothing is shown
+#       - since: 2027-01-15    # valid from this date until the next record; may be in the future
+#         since_approx: true   # optional: the price was already in effect on this date, real start unknown
+#         prices:              # all classes on sale, or a single number if the train has no classes
+#           second: 35
+#           first: 75
+#         source: https://...  # optional
+
+classes:
+  second: { ru: Второй класс, en: Second class, ka: მეორე კლასი }
+  first: { ru: Первый класс, en: First class, ka: პირველი კლასი }
+  business: { ru: Бизнес-класс, en: Business class, ka: ბიზნეს კლასი }
+  # Baku, trains 37/38
+  comfort: { ru: Комфорт, en: Comfort, ka: კომფორტი }
+  comfort_plus: { ru: Комфорт+, en: Comfort+, ka: კომფორტი+ }
+  lux: { ru: Люкс, en: Lux, ka: ლუქსი }
+  # Baku, trains 39/40
+  standard: { ru: Стандарт (плацкарт), en: Standard, ka: სტანდარტი (პლაცკარტი) }
+  standard_plus: { ru: Стандарт+ (купе), en: Standard+, ka: სტანდარტი+ (კუპე) }
+  business_sv: { ru: Бизнес (СВ), en: Business, ka: ბიზნესი (ორადგილიანი კუპე) }
+  # Yerevan
+  platzkart: { ru: Плацкарт, en: Platzkart, ka: პლაცკარტი }
+  kupe: { ru: Купе, en: Kupe, ka: კუპე }
+  kupe_comfort: { ru: Купе с комфортом, en: Comfort kupe, ka: კომფორტული კუპე }
+  sv: { ru: СВ, en: SV, ka: ორადგილიანი კუპე (СВ) }
+
+tariffs:
+  - id: tbilisi-batumi
+    routes: [801, 802, 803, 804, 805, 806, 807, 808, 811, 812]
+    currency: GEL
+    class_details: true
+    history:
+      - since: 2025-02-17
+        since_approx: true
+        prices: { second: 35, first: 75, business: 125 }
+
+  - id: tbilisi-ozurgeti
+    routes: [853, 854]
+    currency: GEL
+    class_details: true
+    history:
+      - since: 2025-02-17
+        since_approx: true
+        prices: { second: 16, first: 28 }
+
+  - id: tbilisi-zugdidi-poti
+    routes: [869, 870, 873, 874]
+    currency: GEL
+    class_details: true
+    history:
+      - since: 2025-02-17
+        since_approx: true
+        prices: { second: 16, first: 28, business: 43 }
+
+  - id: regional
+    routes: [617, 618, 633, 634, 681, 682, 683, 684, 685, 686]
+    currency: GEL
+    history:
+      - since: 2025-02-25
+        since_approx: true
+        prices: 2
+
+  - id: suburban
+    routes: [6353, 6354, 6355, 6356, 6413, 6414, 6415, 6416, 6417, 6418, 6445, 6446, 6447]
+    currency: GEL
+    history:
+      - since: 2025-02-25
+        since_approx: true
+        prices: 0.5
+
+  - id: regional-613-614
+    routes: [613, 614]
+    currency: GEL
+    history:
+      - since: 2025-02-25
+        since_approx: true
+        prices: 0.8
+
+  - id: baku-stadler
+    routes: [37, 38]
+    currency: AZN
+    dynamic: true
+    class_details: true
+    history:
+      - since: 2026-12-17
+        since_approx: true
+        prices: { comfort: 77.5, comfort_plus: 112, lux: 177 }
+
+  - id: baku-soviet-cars
+    routes: [39, 40]
+    currency: AZN
+    dynamic: true
+    class_details: true
+    history:
+      - since: 2026-12-17
+        since_approx: true
+        prices: { standard: 54, standard_plus: 75, business_sv: 135 }
+
+  - id: yerevan
+    routes: [371, 372]
+    currency: GEL
+    from_price: true
+    class_details: true
+    history:
+      - since: 2026-12-17
+        since_approx: true
+        prices: { platzkart: 107, kupe: 137, kupe_comfort: 161, sv: 203 }

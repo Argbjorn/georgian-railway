@@ -20,7 +20,6 @@ export const routes = [
       "extended_description_en": null,
       "extended_description_ru": null,
       "extended_description_ka": null,
-      "price": null,
       "analogue": [],
       "reverse": []
    },
@@ -45,7 +44,6 @@ export const routes = [
       "extended_description_en": null,
       "extended_description_ru": null,
       "extended_description_ka": null,
-      "price": null,
       "analogue": [],
       "reverse": []
    },
@@ -129,7 +127,6 @@ export const routes = [
          }
       ],
       "travel_time": "09:26",
-      "price": null,
       "analogue": [
          39
       ],
@@ -218,7 +215,6 @@ export const routes = [
          }
       ],
       "travel_time": "09:31",
-      "price": null,
       "analogue": [
          40
       ],
@@ -307,7 +303,6 @@ export const routes = [
          }
       ],
       "travel_time": "09:57",
-      "price": null,
       "analogue": [
          37
       ],
@@ -396,7 +391,6 @@ export const routes = [
          }
       ],
       "travel_time": "10:01",
-      "price": null,
       "analogue": [
          38
       ],
@@ -540,7 +534,6 @@ export const routes = [
             "stop_time": null
          }
       ],
-      "price": null,
       "analogue": [],
       "reverse": []
    },
@@ -672,7 +665,6 @@ export const routes = [
             "stop_time": null
          }
       ],
-      "price": null,
       "analogue": [],
       "reverse": []
    },
@@ -749,7 +741,6 @@ export const routes = [
          }
       ],
       "travel_time": "10:35",
-      "price": null,
       "analogue": [],
       "reverse": [
          372
@@ -828,7 +819,6 @@ export const routes = [
          }
       ],
       "travel_time": "10:05",
-      "price": null,
       "analogue": [],
       "reverse": [
          371
@@ -1026,10 +1016,6 @@ export const routes = [
          }
       ],
       "travel_time": "03:58",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          685
       ],
@@ -1230,10 +1216,6 @@ export const routes = [
          }
       ],
       "travel_time": "03:43",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          686
       ],
@@ -1336,10 +1318,6 @@ export const routes = [
          }
       ],
       "travel_time": "03:29",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [],
       "reverse": [
          634
@@ -1439,10 +1417,6 @@ export const routes = [
          }
       ],
       "travel_time": "03:37",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [],
       "reverse": [
          633
@@ -1598,10 +1572,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:13",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          683
       ],
@@ -1760,10 +1730,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:01",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          684
       ],
@@ -1922,10 +1888,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:02",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          681
       ],
@@ -2084,10 +2046,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:01",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          682
       ],
@@ -2288,10 +2246,6 @@ export const routes = [
          }
       ],
       "travel_time": "03:58",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          617
       ],
@@ -2492,10 +2446,6 @@ export const routes = [
          }
       ],
       "travel_time": "03:50",
-      "price": {
-         "price_type": "exact",
-         "price": 2.0
-      },
       "analogue": [
          618
       ],
@@ -2563,10 +2513,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:00",
-      "price": {
-         "price_type": "from",
-         "price": 35.0
-      },
       "analogue": [
          803
       ],
@@ -2634,10 +2580,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:01",
-      "price": {
-         "price_type": "from",
-         "price": 35.0
-      },
       "analogue": [
          804
       ],
@@ -2705,10 +2647,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:00",
-      "price": {
-         "price_type": "from",
-         "price": 35.0
-      },
       "analogue": [
          801
       ],
@@ -2776,10 +2714,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:01",
-      "price": {
-         "price_type": "from",
-         "price": 35.0
-      },
       "analogue": [
          802
       ],
@@ -2994,10 +2928,6 @@ export const routes = [
          }
       ],
       "travel_time": "06:42",
-      "price": {
-         "price_type": "from",
-         "price": 16.0
-      },
       "analogue": [],
       "reverse": [
          854
@@ -3216,10 +3146,6 @@ export const routes = [
          }
       ],
       "travel_time": "06:34",
-      "price": {
-         "price_type": "from",
-         "price": 16.0
-      },
       "analogue": [],
       "reverse": [
          853
@@ -3368,10 +3294,6 @@ export const routes = [
          }
       ],
       "travel_time": "05:28",
-      "price": {
-         "price_type": "from",
-         "price": 16.0
-      },
       "analogue": [],
       "reverse": [
          870
@@ -3513,10 +3435,6 @@ export const routes = [
          }
       ],
       "travel_time": "05:18",
-      "price": {
-         "price_type": "from",
-         "price": 16.0
-      },
       "analogue": [],
       "reverse": [
          869
@@ -3658,10 +3576,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:46",
-      "price": {
-         "price_type": "from",
-         "price": 16.0
-      },
       "analogue": [],
       "reverse": [
          874
@@ -3796,10 +3710,6 @@ export const routes = [
          }
       ],
       "travel_time": "04:35",
-      "price": {
-         "price_type": "from",
-         "price": 16.0
-      },
       "analogue": [],
       "reverse": [
          873
@@ -3849,10 +3759,6 @@ export const routes = [
             "stop_time": null
          }
       ],
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [],
       "reverse": []
    },
@@ -3900,10 +3806,6 @@ export const routes = [
             "stop_time": null
          }
       ],
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [],
       "reverse": []
    },
@@ -3951,10 +3853,6 @@ export const routes = [
             "stop_time": null
          }
       ],
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [],
       "reverse": []
    },
@@ -4002,10 +3900,6 @@ export const routes = [
             "stop_time": null
          }
       ],
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [],
       "reverse": []
    },
@@ -4124,10 +4018,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:05",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6415
       ],
@@ -4251,10 +4141,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:09",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6416
       ],
@@ -4378,10 +4264,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:05",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6413
       ],
@@ -4505,10 +4387,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:09",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6414
       ],
@@ -4583,10 +4461,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:47",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6445,
          6447
@@ -4690,10 +4564,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:48",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6446
       ],
@@ -4797,10 +4667,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:47",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6417,
          6447
@@ -4904,10 +4770,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:48",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6418
       ],
@@ -4983,10 +4845,6 @@ export const routes = [
          }
       ],
       "travel_time": "01:56",
-      "price": {
-         "price_type": "exact",
-         "price": 0.5
-      },
       "analogue": [
          6417,
          6445

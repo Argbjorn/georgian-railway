@@ -79,26 +79,6 @@ def get_route_travel_time(stations):
     return f"{hours:02d}:{minutes:02d}"
 
 
-def get_route_price(*args):
-    real_prices = [p for p in args if p is not None]
-    if len(real_prices) == 0:
-        return None
-    elif len(real_prices) == 1:
-        return {"price_type": "exact", "price": real_prices[0]}
-    else:
-        return {"price_type": "from", "price": min(real_prices)}
-
-
-def parse_price(val, field, route_ref):
-    if not val:
-        return None
-    try:
-        return float(val)
-    except (ValueError, TypeError):
-        raise ValueError(f"Route {route_ref}: invalid price value '{val}' in field '{field}'")
-
-
-
 def build_station(station, idx, total):
     data = {
         "code": station['station'],
@@ -171,13 +151,6 @@ def build_route(row, gr_workbook):
 
     if row['active'] == 'y':
         route['travel_time'] = get_route_travel_time(route['stations'])
-
-    route['price'] = get_route_price(
-        parse_price(row["price_2_class"], "price_2_class", row["ref"]),
-        parse_price(row["price_1_class"], "price_1_class", row["ref"]),
-        parse_price(row["price_business"], "price_business", row["ref"]),
-        parse_price(row["price_standard"], "price_standard", row["ref"]),
-    )
 
     return route
 
