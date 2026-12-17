@@ -3,7 +3,7 @@ import { Poi, poiInfo } from "./poi.js"
 export class PoiGroup {
     constructor(map) {
         this.map = map;
-        this.pois = poiInfo.map((poi, index) => new Poi(this.map, poi, index))
+        this.pois = poiInfo.map(poi => new Poi(this.map, poi, poi.id))
     }
 
     show() {

@@ -329,6 +329,14 @@ html[lang="ka"] .route-line-directions {
     color: var(--gr-text-2);
 }
 
+.poi-description p {
+    margin: 0;
+}
+
+.poi-description p + p {
+    margin-top: 0.75em;
+}
+
 /* ---------- Hover (mouse only, so it doesn't stick after a tap) ---------- */
 
 /* Only in the panel: on the pages the train rows have no hover background */

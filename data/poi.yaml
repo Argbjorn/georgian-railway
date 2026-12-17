@@ -1,0 +1,164 @@
+# Points of interest: the "?" markers on the home page map; the text opens in the panel. Edited by hand.
+# Rules: CLAUDE.md, section "Точки «?» на карте". Checked by scripts/tests/test_data_poi_file.py.
+#
+# - id: tkibuli                   # unique
+#   coords: [42.33774, 42.98264]  # latitude, longitude
+#   title: { ru: ..., en: ..., ka: ... }
+#   text:                         # all three languages are required
+#     ru: |                       # "|" keeps the text as is: no need to escape quotes, colons or #
+#       Markdown with [links](/ru/stations/rioni/). A single line break is just a space.
+#
+#       An empty line starts a new paragraph. <b>HTML</b> works too.
+#     en: |
+#       ...
+#     ka: |
+#       ...
+
+- id: abkhazia
+  coords: [42.7732, 41.3948]
+  title:
+    ru: Абхазская железная дорога
+    en: Abkhazian railway
+    ka: აფხაზეთის რკინიგზა
+  text:
+    ru: |
+      Абхазская железная дорога на сегодняшний день не соединена с Грузинской железной дорогой.
+      После станции Очамчире рельсы разобраны, никакой инфраструктуры нет.
+
+      Однако, пассажирское сообщение в Абхазии существует: поезда ходят до Сухуми со стороны России.
+      Например, действуют поезда из Москвы и Санкт-Петербурга.
+      Их расписание не сложно найти в интернете, на этом сайте о них не рассказывается.
+    en: |
+      Abkhazian railway is not connected to the Georgian railway.
+      After the Ochamchire station, the rails are dismantled, there is no infrastructure.
+
+      However, passenger communication in Abkhazia exists: trains run to Sukhumi from Russia.
+      For example, there are trains from Moscow and St. Petersburg.
+      Their schedule is not difficult to find online, this site does not talk about them.
+    ka: |
+      აფხაზეთის რკინიგზა დღესდღეობით არ უკავშირდება საქართველოს რკინიგზას.
+      ოჩამჩირის სადგურის შემდეგ რელსები დაშლილია, ინფრასტრუქტურა არ არსებობს.
+
+      თუმცა, აფხაზეთში სამგზავრო მიმოსვლა არსებობს: მატარებლები დადიან სოხუმამდე რუსეთის მხრიდან.
+      მაგალითად, მოქმედებს მატარებლები მოსკოვიდან და სანკტ-პეტერბურგიდან.
+      მათი განრიგის მოძიება ინტერნეტში არ არის რთული, ამ საიტზე მათ შესახებ არაფერია ნათქვამი.
+
+- id: tkibuli
+  coords: [42.33774, 42.98264]
+  title:
+    ru: Ткибули
+    en: Tkibuli
+    ka: ტყიბული
+  text:
+    ru: |
+      Пассажирские поезда в Ткибули не ходят как минимум с 2023 года.
+      До города можно добраться на маршрутке.
+    en: |
+      Passenger trains in Tkibuli do not run as of 2023.
+      To the city you can get by bus.
+    ka: |
+      სამგზავრო მატარებლები ტყიბულში არ დადიან სულ მცირე 2023 წლიდან.
+      ქალაქამდე შეგიძლიათ მიხვიდეთ მარშრუტკით.
+
+- id: kakheti
+  coords: [41.6467, 45.6118]
+  title:
+    ru: Кахетия
+    en: Kakheti
+    ka: კახეთი
+  text:
+    ru: |
+      Пассажирские поезда в Кахетию не ходят с 2007 года.
+      Новостей о планах возобновления пассажирских перевозок пока нет.
+    en: |
+      Passenger trains in Kakheti do not run since 2007.
+      There are no news about plans to resume passenger transportation.
+    ka: |
+      სამგზავრო მატარებლები კახეთში არ დადიან 2007 წლიდან.
+      სამგზავრო გადაზიდვების განახლების გეგმების შესახებ ჯერჯერობით სიახლეები არ არის.
+
+- id: borjomi-akhaltsikhe
+  coords: [41.69444, 43.11855]
+  title:
+    ru: Ветка Боржоми — Ахалцихе
+    en: Borjomi — Akhaltsikhe line
+    ka: ბორჯომი — ახალციხის ხაზი
+  text:
+    ru: |
+      Крайняя точка для пассажирских поездов на этой ветке - Боржоми.
+      В сторону Ахалцихе поезда не ходят с 2010 года.
+
+      В мае 2026 года руководство Грузинских железных дорог анонсировало возобновление движения до Ахалцихе, но без конкретных сроков.
+    en: |
+      The farthest point for passenger trains on this branch is Borjomi.
+      Passenger trains to Akhaltsikhe do not run since 2010.
+
+      In May 2026, Georgian Railway management announced the resumption of service to Akhaltsikhe, but without a specific timeline.
+    ka: |
+      მგზავრული მატარებლებისთვის ამ ხაზზე საბოლოო წერტილია ბორჯომი.
+      ახალციხის მიმართულებით მატარებლები 2010 წლიდან აღარ მოძრაობენ.
+
+      2026 წლის მაისში საქართველოს რკინიგზის ხელმძღვანელობამ გამოაცხადა ახალციხემდე მიმოსვლის განახლება, თუმცა კონკრეტული ვადების გარეშე.
+
+- id: borjomi-bakuriani
+  coords: [41.78172, 43.46672]
+  title:
+    ru: Боржоми — Бакуриани («Кукушка»)
+    en: Borjomi — Bakuriani («Kukushka»)
+    ka: ბორჯომი — ბაკურიანი („კუკუშკა“)
+  text:
+    ru: |
+      Синим цветом на карте обозначена узкоколейная железная дорога, которая использовалась поездом Боржоми - Бакуриани («Кукушка»).
+      Маршрут был отменен в 2020 году.
+
+      В мае 2026 года руководство Грузинских железных дорог сообщило о возобновлении маршрута в январе 2027 года.
+      В интернете уже опубликованы фотографии отреставрированного локомотива и вагонов, а также есть свидетельства ремонта путей и инфраструктуры.
+
+      Подробнее — на [странице «Кукушки»](/ru/trains/kukushka/).
+    en: |
+      The narrow-gauge railway marked in blue on the map was used by the Borjomi - Bakuriani train («Kukushka»).
+      The route was cancelled in 2020.
+
+      In May 2026, Georgian Railway management announced the resumption of the route in January 2027.
+      Photos of the restored locomotive and carriages have already been published online, and there is also evidence of repairs to the track and infrastructure.
+
+      More on the [Kukushka page](/trains/kukushka/).
+    ka: |
+      რუკაზე ლურჯი ფერით აღნიშნულია ვიწროლიანდაგიანი რკინიგზა, რომელზეც მოძრაობდა მატარებელი ბორჯომი - ბაკურიანი («კუკუშკა»).
+      მარშრუტი 2020 წელს გაუქმდა.
+
+      2026 წლის მაისში საქართველოს რკინიგზის ხელმძღვანელობამ განაცხადა მარშრუტის 2027 წლის იანვარში განახლების შესახებ.
+      ინტერნეტში უკვე გამოქვეყნებულია აღდგენილი ლოკომოტივისა და ვაგონების ფოტოები, ასევე არსებობს ცნობები ლიანდაგისა და ინფრასტრუქტურის შეკეთების შესახებ.
+
+      დაწვრილებით — [„კუკუშკას“ გვერდზე](/ka/trains/kukushka/).
+
+- id: tskhinvali
+  coords: [42.22909, 43.96977]
+  title:
+    ru: Ветка на Цхинвали
+    en: Tskhinvali line
+    ka: ცხინვალის ხაზი
+  text:
+    ru: |
+      Технически рельсы проложены практически до Цхинвали (и разобраны перед городом), но на практике ветка функционирует только до Гори.
+      Вокзал Цхинвали функционирует как автобусный.
+    en: |
+      Technically, the rails are laid almost to Tskhinvali (and dismantled before the city), but in practice the line only operates to Gori.
+      The Tskhinvali station functions as a bus station.
+    ka: |
+      ტექნიკურად, რელსები თითქმის ცხინვალამდეა გაყვანილი (და დაშლილია ქალაქის წინ), მაგრამ პრაქტიკაში ხაზის ფუნქციონირება მხოლოდ გორიმდე ხდება.
+      ცხინვალის ვაგზალი ფუნქციონირებს როგორც ავტობუსის სადგური.
+
+- id: kars
+  coords: [41.27316, 43.37754]
+  title:
+    ru: Направление на Карс
+    en: Line towards Kars
+    ka: ყარსის მიმართულება
+  text:
+    ru: |
+      Данная часть железнодорожной сети в направлении Карса используется только для грузовых перевозок.
+    en: |
+      This part of the railway network in the direction of Kars is used only for freight traffic.
+    ka: |
+      რკინიგზის ეს მონაკვეთი კარის მიმართულებით გამოიყენება მხოლოდ სატვირთო გადაზიდვებისთვის.

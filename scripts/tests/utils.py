@@ -11,6 +11,7 @@ STATION_META_FILE = os.path.join(_PROJECT_ROOT, 'data', 'station_meta.json')
 PRICES_FILE = os.path.join(_PROJECT_ROOT, 'data', 'prices.yaml')
 ROUTE_DESCRIPTIONS_FILE = os.path.join(_PROJECT_ROOT, 'data', 'route_descriptions.yaml')
 STATION_DESCRIPTIONS_FILE = os.path.join(_PROJECT_ROOT, 'data', 'station_descriptions.yaml')
+POI_FILE = os.path.join(_PROJECT_ROOT, 'data', 'poi.yaml')
 
 REQUIRED_FILES = [
     ROUTES_FILE,

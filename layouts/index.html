@@ -9,6 +9,7 @@
   {{/* The panel title changes with the selection, so the page heading is a separate, visually hidden h1 */}}
   <h1 class="visually-hidden">{{ T "mainPageTitle" }}</h1>
   <script type="application/json" id="disruptions">{{ partial "disruptions-json.html" . | safeJS }}</script>
+  <script type="application/json" id="poi">{{ partial "poi-json.html" . | safeJS }}</script>
   <template id="sidebar-default-intro"><p class="sidebar-intro">{{ T "mainPageIntro" }}</p></template>
   {{/* Subtitle of the default panel: the build date, like "Last updated" on train pages */}}
   <template id="sidebar-default-subtitle">{{ T "lastUpdated" }}: {{ now.Format "02.01.2006" }}</template>

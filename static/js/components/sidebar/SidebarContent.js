@@ -276,7 +276,7 @@ export class SidebarContent {
         }
 
         if (this.type === 'poi') {
-            this.content.innerHTML = `<p class="poi-description">${this.entity.description}</p>`;
+            this.content.innerHTML = `<div class="poi-description">${this.entity.description}</div>`;
             return this.content;
         }
 

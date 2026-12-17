@@ -1,0 +1,14 @@
+{{- /* data/poi.yaml as JSON for the home page map (static/js/components/poi/poi.js), in the page language.
+     Takes the page. The caller marks the output safeJS, as with disruptions-json.html.
+     The file is validated by scripts/tests/test_data_poi_file.py. */ -}}
+{{- $page := . -}}
+{{- $result := slice -}}
+{{- range site.Data.poi -}}
+    {{- $result = $result | append (dict
+        "id" .id
+        "coords" .coords
+        "title" (partial "localized.html" .title)
+        "html" ($page.RenderString (dict "display" "block") (partial "localized.html" .text) | string)
+    ) -}}
+{{- end -}}
+{{- $result | jsonify -}}
