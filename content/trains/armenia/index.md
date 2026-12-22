@@ -31,6 +31,8 @@ An open-plan car with lower and upper berths.
 
 A closed compartment with four berths: two lower and two upper. The compartment locks from the inside.
 
+{{< train-gallery "kupe" >}}
+
 ### Comfort kupe
 
 The same 4-berth compartment. The only difference is the travel kit: tea, coffee, a sandwich and a toiletry kit.
@@ -38,3 +40,5 @@ The same 4-berth compartment. The only difference is the travel kit: tea, coffee
 ### SV (2-berth compartment)
 
 A compartment for two, both berths are lower ones. The travel kit is the same as in comfort kupe. The compartment has a TV.
+
+{{< train-gallery "sv" >}}

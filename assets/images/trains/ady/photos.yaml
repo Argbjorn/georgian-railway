@@ -9,6 +9,46 @@ galleries:
         ka: ელმავალი AZ4A-0004 Stadler-ის ვაგონებისგან შემდგარი სამგზავრო მატარებლით. ამჟამად გამოიყენება AZ4A-0001.
       copyright: evo.series
       copyright_link: https://commons.wikimedia.org/wiki/File:AZ4A-0004_with_Stadler_train.jpg
+  stadler:
+    - src: exterior-2.jpg
+      alt:
+        ru: Поезд Баку – Тбилиси с электровозом AZ4A-0001 на вокзале Тбилиси
+        en: Baku – Tbilisi train with the AZ4A-0001 electric locomotive at Tbilisi Central Station
+        ka: მატარებელი ბაქო – თბილისი ელმავლით AZ4A-0001 თბილისის ცენტრალურ სადგურზე
+      # Anchor: the other "Transport and Travel" photos below reuse this credit as *transtravel.
+      copyright: &transtravel
+        ru: Телеграм-канал «Транспорт и путешествия»
+        en: Transport and Travel Telegram channel
+        ka: Telegram-არხი „ტრანსპორტი და მოგზაურობა“
+      copyright_link: https://t.me/transtravel
+    - src: restaurant-1.jpg
+      alt:
+        ru: Вагон-ресторан
+        en: Restaurant car
+        ka: ვაგონ-რესტორანი
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
+    - src: restaurant-2.jpg
+      alt:
+        ru: Вагон-ресторан
+        en: Restaurant car
+        ka: ვაგონ-რესტორანი
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
+    - src: shower-1.jpg
+      alt:
+        ru: Туалет и душ в вагоне
+        en: Toilet and shower in the car
+        ka: ტუალეტი და შხაპი ვაგონში
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
+    - src: toilet-1.jpg
+      alt:
+        ru: Туалет в вагоне
+        en: Toilet in the car
+        ka: ტუალეტი ვაგონში
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
   comfort:
     - src: comfort-1.jpg
       alt:
@@ -38,6 +78,20 @@ galleries:
         ka: კუპე, კლასი „კომფორტი“
       copyright: ADY
       copyright_link: https://ticket.ady.az/en/travel-classes/international/comfort-class-international-2
+    - src: comfort-5.jpg
+      alt:
+        ru: Купе класса «Комфорт»
+        en: Comfort class compartment
+        ka: კუპე, კლასი „კომფორტი“
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
+    - src: comfort-6.jpg
+      alt:
+        ru: Купе класса «Комфорт»
+        en: Comfort class compartment
+        ka: კუპე, კლასი „კომფორტი“
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
   comfort-plus:
     - src: comfort-plus-1.jpg
       alt:
@@ -74,6 +128,13 @@ galleries:
         ka: კუპე, კლასი „კომფორტი+“
       copyright: ADY
       copyright_link: https://ticket.ady.az/en/travel-classes/international/comfort-class-international-1
+    - src: comfort-plus-6.jpg
+      alt:
+        ru: Купе класса «Комфорт+»
+        en: Comfort+ class compartment
+        ka: კუპე, კლასი „კომფორტი+“
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
   lux:
     - src: lux-1.jpg
       alt:
@@ -96,6 +157,13 @@ galleries:
         ka: კუპე, კლასი „ლუქსი“
       copyright: ADY
       copyright_link: https://ticket.ady.az/en/travel-classes/international/luxury-class-international
+    - src: lux-4.jpg
+      alt:
+        ru: Душ и туалет в купе класса «Люкс»
+        en: Shower and toilet in a Lux class compartment
+        ka: შხაპი და ტუალეტი კუპეში, კლასი „ლუქსი“
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
   standard:
     - src: standard-1.jpg
       alt:

@@ -9,3 +9,37 @@ galleries:
         ka: ელმავალი VL10-149 მატარებლით „სომხეთი“
       copyright: pav_ezh
       copyright_link: https://www.threads.com/@pav_ezh
+    - src: exterior-2.jpg
+      alt:
+        ru: Поезд «Армения» на вокзале Еревана
+        en: The Armenia train at Yerevan station
+        ka: მატარებელი „სომხეთი“ ერევნის სადგურზე
+      # Anchor: the other South Caucasus Railway photos below reuse this credit as *scr.
+      copyright: &scr
+        ru: ЮКЖД
+        en: South Caucasus Railway
+        ka: სამხრეთ კავკასიის რკინიგზა
+      copyright_link: https://railway.am/
+    - src: exterior-3.jpg
+      alt:
+        ru: Вагон поезда «Армения»
+        en: A car of the Armenia train
+        ka: მატარებლის „სომხეთი“ ვაგონი
+      copyright: *scr
+      copyright_link: https://railway.am/
+  kupe:
+    - src: kupe-1.jpg
+      alt:
+        ru: Четырёхместное купе
+        en: 4-berth compartment
+        ka: ოთხადგილიანი კუპე
+      copyright: *scr
+      copyright_link: https://railway.am/
+  sv:
+    - src: sv-1.jpg
+      alt:
+        ru: Двухместное купе СВ
+        en: 2-berth SV compartment
+        ka: ორადგილიანი კუპე (СВ)
+      copyright: *scr
+      copyright_link: https://railway.am/

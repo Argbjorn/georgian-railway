@@ -22,6 +22,8 @@ Compartments open with an electronic key card, and the same card opens your pers
 
 The dining car has 28 seats; food is paid for separately.
 
+{{< train-gallery "stadler" >}}
+
 ### Comfort
 
 A 4-berth compartment. Luggage goes under the lower berths and on the shelf above. The shower and toilet are shared by the car. A bath kit costs extra.
