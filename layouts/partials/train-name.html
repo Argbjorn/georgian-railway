@@ -1,0 +1,10 @@
+{{- /* Proper name of train number `.` (a route ref) from data/train_names.yaml in the page language, or "".
+     The file is validated by scripts/tests/test_data_train_names_file.py. */ -}}
+{{- $ref := string . -}}
+{{- $name := "" -}}
+{{- range $entry := site.Data.train_names -}}
+    {{- range $entry.routes -}}
+        {{- if eq (string .) $ref }}{{ $name = partial "localized.html" $entry.name }}{{ end -}}
+    {{- end -}}
+{{- end -}}
+{{- return $name -}}

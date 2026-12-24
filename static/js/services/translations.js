@@ -4,6 +4,7 @@
 export const fromCityForms = {
     ru: {
         Baku: "Из Баку",
+        Bakuriani: "Из Бакуриани",
         Batumi: "Из Батуми",
         Borjomi: "Из Боржоми",
         Gardabani: "Из Гардабани",
@@ -20,6 +21,7 @@ export const fromCityForms = {
     },
     ka: {
         Baku: "ბაქოდან",
+        Bakuriani: "ბაკურიანიდან",
         Batumi: "ბათუმიდან",
         Borjomi: "ბორჯომიდან",
         Gardabani: "გარდაბნიდან",

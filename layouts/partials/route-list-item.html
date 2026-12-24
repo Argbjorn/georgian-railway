@@ -4,7 +4,7 @@
 <li>
   <a class="link-list-item" href="{{ .Permalink }}" aria-label="{{ .Title }}{{ with $disruption }}: {{ T (cond (eq .kind "cancelled") "disruptionCancelledShort" "disruptionLimitedShort") }}{{ end }}">
     <span class="train-number-badge is-small">{{ .Params.ref }}</span>
-    <span class="link-list-text">{{ replaceRE `^[^:]*:\s*` "" .Title }}</span>
+    <span class="link-list-text">{{ replaceRE `^[^:]*:\s*` "" .Title }}{{ with partial "train-name.html" .Params.ref }} <span class="train-name">{{ . }}</span>{{ end }}</span>
     {{ with $disruption }}<span class="disruption-tag is-{{ .kind }}">{{ T (cond (eq .kind "cancelled") "disruptionCancelledShort" "disruptionLimitedShort") }}</span>{{ end }}
   </a>
 </li>

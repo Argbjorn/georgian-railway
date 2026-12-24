@@ -1,0 +1,8 @@
+{{- /* data/train_names.yaml as JSON {train number: name} for the home page panel (static/js/services/trainNames.js),
+     in the page language. The caller marks the output safeJS, as with disruptions-json.html. */ -}}
+{{- $result := dict -}}
+{{- range $entry := site.Data.train_names -}}
+    {{- $name := partial "localized.html" $entry.name -}}
+    {{- range $entry.routes }}{{ $result = merge $result (dict (string .) $name) }}{{ end -}}
+{{- end -}}
+{{- $result | jsonify -}}

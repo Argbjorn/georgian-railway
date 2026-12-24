@@ -35,6 +35,9 @@ disruptionBannerCancelled: დროებით არ დადის მა�
 disruptionBannerLimited: შეზღუდვები მატარებლებზე
 price: ფასი
 priceFrom: "{{ .Price }}-დან"
+priceCitizens: საქართველოს მოქალაქეები
+priceForeigners: უცხოელები
+priceFree: უფასო
 priceDynamic: ფასები დინამიკურია და ძლიერ იცვლება, აქ მითითებულია მხოლოდ მიახლოებითი ფასები.
 classDetails: დაწვრილებით კლასების შესახებ
 onlineTickets: "ონლაინ ბილეთები"

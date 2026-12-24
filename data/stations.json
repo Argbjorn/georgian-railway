@@ -1006,6 +1006,52 @@
          "via": []
       }
    },
+   "bakuriani": {
+      "id": [
+         11144811883
+      ],
+      "coords": [
+         41.7546314,
+         43.5241005
+      ],
+      "code": "bakuriani",
+      "tier": "regular",
+      "name_en": "Bakuriani",
+      "name_ka": "ბაკურიანი",
+      "name_ru": "Бакуриани",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "14:30",
+               "stop_time": null
+            }
+         ],
+         "arrival": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "13:36",
+               "stop_time": null
+            }
+         ],
+         "via": []
+      }
+   },
    "batumicentral": {
       "id": [
          10056291776
@@ -1375,6 +1421,53 @@
                "stop_time": null
             }
          ]
+      }
+   },
+   "borjomifreight": {
+      "id": [
+         11144811881,
+         11144811882
+      ],
+      "coords": [
+         41.8472786,
+         43.4075858
+      ],
+      "code": "borjomifreight",
+      "tier": "regular",
+      "name_en": "Borjomi-Freight",
+      "name_ka": "ბორჯომი სატვირთო",
+      "name_ru": "Боржоми-Товарная",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "11:00",
+               "stop_time": null
+            }
+         ],
+         "arrival": [
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "17:06",
+               "stop_time": null
+            }
+         ],
+         "via": []
       }
    },
    "borjomiparki": {
@@ -1786,6 +1879,51 @@
                "arrival_time": "11:16",
                "departure_time": "11:19",
                "stop_time": 3
+            }
+         ]
+      }
+   },
+   "daba": {
+      "id": [
+         11144811892
+      ],
+      "coords": [
+         41.8108964,
+         43.4462275
+      ],
+      "code": "daba",
+      "tier": "regular",
+      "name_en": "Daba",
+      "name_ka": "დაბა",
+      "name_ru": "Даба",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [],
+         "arrival": [],
+         "via": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "11:27",
+               "stop_time": null
+            },
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "16:37",
+               "stop_time": null
             }
          ]
       }
@@ -4442,6 +4580,51 @@
          ]
       }
    },
+   "libani": {
+      "id": [
+         5672996702
+      ],
+      "coords": [
+         41.7913044,
+         43.4634043
+      ],
+      "code": "libani",
+      "tier": "regular",
+      "name_en": "Libani",
+      "name_ka": "ლიბანი",
+      "name_ru": "Либани",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [],
+         "arrival": [],
+         "via": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "12:39",
+               "stop_time": null
+            },
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "15:25",
+               "stop_time": null
+            }
+         ]
+      }
+   },
    "makhinjauri": {
       "id": [
          12579133942
@@ -5935,6 +6118,51 @@
          ]
       }
    },
+   "sakochavi": {
+      "id": [
+         11144811885
+      ],
+      "coords": [
+         41.7643713,
+         43.4645193
+      ],
+      "code": "sakochavi",
+      "tier": "regular",
+      "name_en": "Sakochavi",
+      "name_ka": "საკოჭავი",
+      "name_ru": "Сакочави",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [],
+         "arrival": [],
+         "via": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "13:01",
+               "stop_time": null
+            },
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "15:03",
+               "stop_time": null
+            }
+         ]
+      }
+   },
    "samtoteknikumi": {
       "id": [
          12699006801
@@ -6484,6 +6712,51 @@
          ]
       }
    },
+   "tba": {
+      "id": [
+         1185661917
+      ],
+      "coords": [
+         41.7989705,
+         43.4463452
+      ],
+      "code": "tba",
+      "tier": "regular",
+      "name_en": "Tba",
+      "name_ka": "ტბა",
+      "name_ru": "Тба",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [],
+         "arrival": [],
+         "via": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "12:19",
+               "stop_time": null
+            },
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "15:45",
+               "stop_time": null
+            }
+         ]
+      }
+   },
    "tbilisicentralstation": {
       "id": [
          1448030489,
@@ -6932,6 +7205,96 @@
                "end_date": null,
                "arrival_time": null,
                "departure_time": "18:38",
+               "stop_time": null
+            }
+         ]
+      }
+   },
+   "tsaghveri": {
+      "id": [
+         11144811891
+      ],
+      "coords": [
+         41.798806,
+         43.4795274
+      ],
+      "code": "tsaghveri",
+      "tier": "regular",
+      "name_en": "Tsaghveri",
+      "name_ka": "წაღვერი",
+      "name_ru": "Цагвери",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [],
+         "arrival": [],
+         "via": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "11:43",
+               "stop_time": null
+            },
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "16:15",
+               "stop_time": null
+            }
+         ]
+      }
+   },
+   "tsemi": {
+      "id": [
+         11144811890
+      ],
+      "coords": [
+         41.8033599,
+         43.4658085
+      ],
+      "code": "tsemi",
+      "tier": "regular",
+      "name_en": "Tsemi",
+      "name_ka": "ცემი",
+      "name_ru": "Цеми",
+      "gr_code": "00000",
+      "routes": {
+         "departure": [],
+         "arrival": [],
+         "via": [
+            {
+               "ref": 6467,
+               "name_en": "Borjomi → Bakuriani",
+               "name_ru": "Боржоми → Бакуриани",
+               "name_ka": "ბორჯომი → ბაკურიანი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "12:06",
+               "stop_time": null
+            },
+            {
+               "ref": 6468,
+               "name_en": "Bakuriani → Borjomi",
+               "name_ru": "Бакуриани → Боржоми",
+               "name_ka": "ბაკურიანი → ბორჯომი",
+               "frequency": "daily",
+               "start_date": null,
+               "end_date": null,
+               "arrival_time": null,
+               "departure_time": "15:55",
                "stop_time": null
             }
          ]

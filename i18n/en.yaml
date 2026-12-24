@@ -36,6 +36,9 @@ disruptionBannerCancelled: Trains temporarily not running
 disruptionBannerLimited: Restrictions on trains
 price: Price
 priceFrom: "from {{ .Price }}"
+priceCitizens: Citizens of Georgia
+priceForeigners: Foreigners
+priceFree: free
 priceDynamic: Prices are dynamic and vary a lot, these figures are only a rough guide.
 classDetails: More about classes
 onlineTickets: "Online tickets"

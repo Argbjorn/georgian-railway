@@ -5,6 +5,7 @@ import { stations } from "../station/stations-list.js";
 import { routes } from "../route/routes-list.js";
 import { groupRouteLines, lineName, lineDirections, formatRefs } from "../route/routeLines.js";
 import { disruptionForRoute } from "../../services/disruptions.js";
+import { trainName } from "../../services/trainNames.js";
 
 // Daily trains get no frequency in their meta line
 const FREQUENCY_KEYS = {
@@ -72,9 +73,10 @@ export class SidebarContent {
             return this.entity[`name_${this.currentLanguage}`];
         }
         if (this.type === 'route') {
+            const name = trainName(this.entity.ref);
             return `
                 <span class="train-number-badge">${this.entity.ref}</span>
-                <span>${this.entity.routeData[`name:${this.currentLanguage}`]}</span>
+                <span>${this.entity.routeData[`name:${this.currentLanguage}`]}${name ? ` <span class="train-name">${name}</span>` : ''}</span>
             `;
         }
     }
@@ -143,7 +145,7 @@ export class SidebarContent {
     joinMeta(ref, metaText) {
         const disruption = disruptionForRoute(ref);
         const label = disruption ? `<span class="disruption-label">${disruption.label}</span>` : '';
-        return [label, metaText].filter(Boolean).join(', ');
+        return [label, trainName(ref), metaText].filter(Boolean).join(', ');
     }
 
     // Notice box, the same markup as partials/disruption-notice.html

@@ -132,6 +132,12 @@ a {
   color: var(--link-color);
 }
 
+/* Proper name of a train after its route: route list, title of the home page panel */
+.train-name {
+  font-weight: 400;
+  color: var(--gr-muted);
+}
+
 /* Mobile menu (layouts/partials/sidebar.html) */
 .mobile-menu {
   gap: 2px;
@@ -560,6 +566,31 @@ body .maplibregl-map {
     display: grid;
     grid-template-columns: subgrid;
     grid-column: 1 / -1;
+}
+
+.route-passenger-prices {
+    border-collapse: collapse;
+}
+
+.route-passenger-prices th,
+.route-passenger-prices td {
+    padding: 0 0 4px 16px;
+    font-weight: 400;
+    text-align: left;
+    vertical-align: top;
+}
+
+.route-passenger-prices tr > :first-child {
+    padding-left: 0;
+}
+
+.route-passenger-prices tbody td {
+    white-space: nowrap;
+}
+
+.route-passenger-prices thead th {
+    font-size: 14px;
+    color: var(--gr-muted);
 }
 
 .route-facts-note {

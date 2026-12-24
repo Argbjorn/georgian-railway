@@ -9,19 +9,31 @@ from utils import PRICES_FILE
 CURRENCIES = {'GEL', 'AZN', 'AMD'}  # signs: layouts/partials/route-price.html
 LANGUAGES = {'ru', 'en', 'ka'}
 TARIFF_KEYS = {'id', 'routes', 'currency', 'dynamic', 'from_price', 'class_details', 'history'}
+RESIDENCIES = {'citizen', 'foreigner'}
 RECORD_KEYS = {'since', 'since_approx', 'prices', 'source'}
 
 
+def is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
 def is_price(value):
-    return isinstance(value, (int, float)) and not isinstance(value, bool) and value > 0
+    return is_number(value) and value > 0
+
+
+def is_passenger_price(value):
+    # 0 means free
+    return isinstance(value, dict) and set(value) == RESIDENCIES and all(is_number(v) and v >= 0 for v in value.values())
 
 
 def find_errors(data):
     errors = []
     classes = data['classes']
-    for code, names in classes.items():
-        if set(names) != LANGUAGES or not all(isinstance(n, str) and n.strip() for n in names.values()):
-            errors.append(f"class {code}: expected a name in each of {sorted(LANGUAGES)}")
+    passengers = data['passengers']
+    for kind, items in (('class', classes), ('passenger category', passengers)):
+        for code, names in items.items():
+            if set(names) != LANGUAGES or not all(isinstance(n, str) and n.strip() for n in names.values()):
+                errors.append(f"{kind} {code}: expected a name in each of {sorted(LANGUAGES)}")
 
     ids, refs = set(), set()
     for tariff in data['tariffs']:
@@ -61,6 +73,12 @@ def find_errors(data):
                     errors.append(f"{tariff_id}: {since} must be later than {previous}")
                 previous = since
             prices = record.get('prices')
+            if isinstance(prices, dict) and any(isinstance(v, dict) for v in prices.values()):
+                if unknown := set(prices) - set(passengers):
+                    errors.append(f"{tariff_id}, {since}: unknown passenger categories {sorted(map(str, unknown))}")
+                if not all(is_passenger_price(v) for v in prices.values()):
+                    errors.append(f"{tariff_id}, {since}: each passenger category needs prices for {sorted(RESIDENCIES)}")
+                continue
             if isinstance(prices, dict):
                 if not prices:
                     errors.append(f"{tariff_id}, {since}: no prices")
@@ -78,6 +96,7 @@ def find_errors(data):
 def make_data(**tariff):
     return {
         'classes': {'first': {'ru': 'а', 'en': 'a', 'ka': 'ა'}},
+        'passengers': {'adult': {'ru': 'а', 'en': 'a', 'ka': 'ა'}},
         'tariffs': [{'id': 'a', 'routes': [1], 'currency': 'GEL', 'history': [], **tariff}],
     }
 
@@ -98,6 +117,7 @@ class TestDataPricesFile:
     @pytest.mark.parametrize('tariff', [
         {'history': []},
         {'history': [record(1), record(2, {'first': 2.5})]},
+        {'history': [record(1, {'adult': {'citizen': 0, 'foreigner': 30}})]},
     ])
     def test_valid(self, tariff):
         assert find_errors(make_data(**tariff)) == []
@@ -106,6 +126,8 @@ class TestDataPricesFile:
         ({'history': [record(2), record(1)]}, 'must be later'),
         ({'history': [record(1, {'frist': 2})]}, 'unknown classes'),
         ({'history': [record(1, '2')]}, 'positive numbers'),
+        ({'history': [record(1, {'adlut': {'citizen': 1, 'foreigner': 3}})]}, 'unknown passenger categories'),
+        ({'history': [record(1, {'adult': {'citizen': 1}})]}, 'needs prices for'),
         ({'history': [record(1)], 'currency': 'USD'}, 'currency'),
         ({'routes': [1, 1]}, 'more than once'),
         ({'class_detials': True}, 'unknown fields'),

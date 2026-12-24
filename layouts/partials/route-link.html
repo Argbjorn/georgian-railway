@@ -1,7 +1,9 @@
 {{- /* Train row in a <ul class="station-trains not-prose">, the same row as in the home page panel (styles in custom.css).
      Takes a dict: time, ref, name, frequency, stop_time (optional).
-     A train that does not run daily gets its frequency in the meta line under the name. */ -}}
+     A train that does not run daily gets its frequency in the meta line under the name,
+     a train with a proper name (data/train_names.yaml) gets that name there. */ -}}
 {{ $meta := slice }}
+{{ with partial "train-name.html" .ref }}{{ $meta = $meta | append . }}{{ end }}
 {{ with .frequency }}
     {{ if ne . "daily" }}{{ $meta = $meta | append (partial "frequency.html" .) }}{{ end }}
 {{ end }}

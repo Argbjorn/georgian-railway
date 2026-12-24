@@ -23,6 +23,14 @@
         "has_arrival_time" .has_arrival_time
     }}
     {{ $name := index . "name:ru" }}
+    {{- /* Proper name of the train, if it has one (data/train_names.yaml) */}}
+    {{ $number := string .ref }}
+    {{ $title := printf "Поезд %s" $number }}
+    {{ range $entry := site.Data.train_names }}
+        {{ range $entry.routes }}
+            {{ if eq (string .) $number }}{{ $title = printf "%s %s" $title $entry.name.ru }}{{ end }}
+        {{ end }}
+    {{ end }}
     {{- /* Share-preview image (scripts/make_share_images.py), only if it was built */}}
     {{ $image := printf "/images/share/routes/%v.png" .ref }}
     {{ if fileExists (path.Join "static" $image) }}
@@ -37,7 +45,7 @@
         "description" $description
         "kind" "page"
         "path" .ref
-        "title" (printf "Поезд %v: %s" .ref $name)
+        "title" (printf "%s: %s" $title $name)
         "params" $params
         "weight" .ref
         "aliases" $aliases

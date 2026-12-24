@@ -4552,5 +4552,161 @@ export const routes = [
          6418,
          6446
       ]
+   },
+   {
+      "id": 16243890,
+      "ref": 6467,
+      "name:ka": "ბორჯომი → ბაკურიანი",
+      "name:en": "Borjomi → Bakuriani",
+      "name:ru": "Боржоми → Бакуриани",
+      "active": true,
+      "frequency": "daily",
+      "start_date": null,
+      "end_date": null,
+      "complete": true,
+      "train_type": "kukushka",
+      "operator": "GR",
+      "has_arrival_time": false,
+      "stations": [
+         {
+            "code": "borjomifreight",
+            "role": "start",
+            "departure_time": "11:00",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "daba",
+            "role": "middle",
+            "departure_time": "11:27",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tsaghveri",
+            "role": "middle",
+            "departure_time": "11:43",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tsemi",
+            "role": "middle",
+            "departure_time": "12:06",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tba",
+            "role": "middle",
+            "departure_time": "12:19",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "libani",
+            "role": "middle",
+            "departure_time": "12:39",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "sakochavi",
+            "role": "middle",
+            "departure_time": "13:01",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "bakuriani",
+            "role": "end",
+            "departure_time": "13:36",
+            "arrival_time": null,
+            "stop_time": null
+         }
+      ],
+      "travel_time": "02:36",
+      "analogue": [],
+      "reverse": [
+         6468
+      ]
+   },
+   {
+      "id": 16243889,
+      "ref": 6468,
+      "name:ka": "ბაკურიანი → ბორჯომი",
+      "name:en": "Bakuriani → Borjomi",
+      "name:ru": "Бакуриани → Боржоми",
+      "active": true,
+      "frequency": "daily",
+      "start_date": null,
+      "end_date": null,
+      "complete": true,
+      "train_type": "kukushka",
+      "operator": "GR",
+      "has_arrival_time": false,
+      "stations": [
+         {
+            "code": "bakuriani",
+            "role": "start",
+            "departure_time": "14:30",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "sakochavi",
+            "role": "middle",
+            "departure_time": "15:03",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "libani",
+            "role": "middle",
+            "departure_time": "15:25",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tba",
+            "role": "middle",
+            "departure_time": "15:45",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tsemi",
+            "role": "middle",
+            "departure_time": "15:55",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tsaghveri",
+            "role": "middle",
+            "departure_time": "16:15",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "daba",
+            "role": "middle",
+            "departure_time": "16:37",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "borjomifreight",
+            "role": "end",
+            "departure_time": "17:06",
+            "arrival_time": null,
+            "stop_time": null
+         }
+      ],
+      "travel_time": "02:36",
+      "analogue": [],
+      "reverse": [
+         6467
+      ]
    }
 ]

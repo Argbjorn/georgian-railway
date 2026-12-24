@@ -1,0 +1,11 @@
+# Proper names of trains, shown next to the train number and the route. Edited by hand.
+# Rules: CLAUDE.md, section "Имена поездов". Checked by scripts/tests/test_data_train_names_file.py.
+#
+# - routes: [6467, 6468]   # train numbers (ref); a train belongs to one entry at most
+#   name: { ru: ..., en: ..., ka: ... }   # with the quotes of the language, shown as is
+
+- routes: [6467, 6468]
+  name: { ru: "«Кукушка»", en: "“Kukushka”", ka: "„კუკუშკა“" }
+
+- routes: [371, 372, 201, 202]
+  name: { ru: "«Армения»", en: "“Armenia”", ka: "„სომხეთი“" }

@@ -10,6 +10,7 @@
     {{ partial "map.html" . }}
   </div>
   <script type="application/json" id="disruptions">{{ partial "disruptions-json.html" . | safeJS }}</script>
+  <script type="application/json" id="train-names">{{ partial "train-names-json.html" . | safeJS }}</script>
   <script type="application/json" id="poi">{{ partial "poi-json.html" . | safeJS }}</script>
   {{/* Bottom of the default panel: SidebarContent.js adds it after the routes and the stations, which it renders itself */}}
   <template id="sidebar-default-footer">

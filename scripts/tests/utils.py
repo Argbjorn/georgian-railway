@@ -13,6 +13,7 @@ ROUTE_DESCRIPTIONS_FILE = os.path.join(_PROJECT_ROOT, 'data', 'route_description
 STATION_DESCRIPTIONS_FILE = os.path.join(_PROJECT_ROOT, 'data', 'station_descriptions.yaml')
 POI_FILE = os.path.join(_PROJECT_ROOT, 'data', 'poi.yaml')
 TICKETS_FILE = os.path.join(_PROJECT_ROOT, 'data', 'tickets.yaml')
+TRAIN_NAMES_FILE = os.path.join(_PROJECT_ROOT, 'data', 'train_names.yaml')
 
 REQUIRED_FILES = [
     ROUTES_FILE,

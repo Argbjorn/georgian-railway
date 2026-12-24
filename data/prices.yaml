@@ -2,6 +2,7 @@
 # Rules and reasons: CLAUDE.md, section "Цены на билеты". Checked by scripts/tests/test_data_prices_file.py.
 #
 # classes: class code -> name in three languages. Add new classes here.
+# passengers: passenger category code -> name in three languages, for trains priced by age and citizenship.
 # tariffs: groups of trains with the same prices. A train belongs to one group at most.
 #   - id: tbilisi-batumi       # unique
 #     routes: [801, 802]       # train numbers (ref); trains that no longer run stay here for the history
@@ -15,6 +16,9 @@
 #         prices:              # all classes on sale, or a single number if the train has no classes
 #           second: 35
 #           first: 75
+#         prices:              # or by passenger category, for citizens of Georgia and foreigners; 0 — free
+#           child: { citizen: 5, foreigner: 15 }   # (from_price has no effect here)
+#           adult: { citizen: 10, foreigner: 30 }
 #         source: https://...  # optional
 
 classes:
@@ -34,6 +38,20 @@ classes:
   kupe: { ru: Купе, en: Kupe, ka: კუპე }
   kupe_comfort: { ru: Купе с комфортом, en: Comfort kupe, ka: კომფორტული კუპე }
   sv: { ru: СВ, en: SV, ka: ორადგილიანი კუპე (СВ) }
+
+passengers:
+  infant:
+    ru: Дети до 5 лет (без отдельного места)
+    en: Children under 5 (without a separate seat)
+    ka: 5 წლამდე ბავშვები (ცალკე ადგილის გარეშე)
+  child:
+    ru: Дети от 5 до 10 лет
+    en: Children from 5 to 10
+    ka: ბავშვები 5-დან 10 წლამდე
+  adult:
+    ru: Взрослые и дети от 10 лет
+    en: Adults and children from 10
+    ka: ზრდასრულები და ბავშვები 10 წლიდან
 
 tariffs:
   - id: tbilisi-batumi
@@ -116,3 +134,13 @@ tariffs:
       - since: 2026-12-17
         since_approx: true
         prices: { platzkart: 107, kupe: 137, kupe_comfort: 161, sv: 203 }
+
+  - id: kukushka
+    routes: [6467, 6468]
+    currency: GEL
+    history:
+      - since: 2026-12-25
+        prices:
+          infant: { citizen: 0, foreigner: 0 }
+          child: { citizen: 5, foreigner: 15 }
+          adult: { citizen: 10, foreigner: 30 }

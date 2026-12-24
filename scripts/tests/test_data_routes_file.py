@@ -47,7 +47,7 @@ ROUTE_SCHEMA = {
     "train_type": {
         "anyOf": [
                 {"type": "string", 
-                 "enum": ["stadler-kiss", "vmk-grt", "er2", "locomotive-coach", "ady", "armenia"]},
+                 "enum": ["stadler-kiss", "vmk-grt", "er2", "locomotive-coach", "ady", "armenia", "kukushka"]},
                 {"type": "null"}
         ]
     },
