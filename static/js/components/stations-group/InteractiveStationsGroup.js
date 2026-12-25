@@ -20,17 +20,17 @@ export class InteractiveStationsGroup extends BaseStationsGroup {
             } else {
                 this.show();
             }
-            this.updateHaltsVisibility();
+            this.updateMapClasses();
         });
-        this.map.on('zoom', () => this.updateHaltsVisibility());
-        this.updateHaltsVisibility();
+        this.map.on('zoom', () => this.updateMapClasses());
+        this.updateMapClasses();
     }
 
-    // A selected route shows its halts at any zoom, and a selected halt stays visible (CSS skips .active)
-    updateHaltsVisibility() {
-        this.map.getContainer().classList.toggle(
-            'halts-hidden',
-            this.showingAllStations && this.map.getZoom() < HALTS_MIN_ZOOM
-        );
+    // Classes for the marker styles in custom.css: zoomed out, the stations are smaller and the overview has no
+    // halts. A selected route shows its halts at any zoom
+    updateMapClasses() {
+        const { classList } = this.map.getContainer();
+        classList.toggle('network-overview', this.showingAllStations);
+        classList.toggle('zoomed-out', this.map.getZoom() < HALTS_MIN_ZOOM);
     }
 }

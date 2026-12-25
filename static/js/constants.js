@@ -25,7 +25,8 @@ export const DEFAULT_MAP_CENTER = [44.799748, 41.721700]; // [lon, lat]
 
 export const DEFAULT_MAP_ZOOM = 7;
 
-// On the main page halts show only from this zoom on, at country scale they crowd the larger stations
+// On the main page halts show only from this zoom on, at country scale they crowd the larger stations.
+// The other stations are drawn smaller below it
 export const HALTS_MIN_ZOOM = 9;
 
 // Zoom range in which the dashes of the network fade in: at country scale they would only flicker

@@ -27,6 +27,7 @@
     --gr-current-stop: #FDECEE;
     --gr-target: #FFFBE6;
     --gr-marker: #C8102E;
+    --gr-station-fill: #FFFFFF;
     --gr-poi: #020887;
 }
 
@@ -34,6 +35,8 @@
 .dark {
     --hx-color-dark: #15181C;
     --link-color: hsl(212 100% 70%);
+    /* Links in the page text, too dim in Hextra */
+    --hx-color-primary-600: var(--link-color);
     --gr-accent: #6DB3E8;
     --gr-accent-hover: #93C8EF;
     --gr-accent-soft: #1B2C3B;
@@ -57,8 +60,10 @@
     --gr-overlay-hover: rgba(255, 255, 255, 0.1);
     --gr-current-stop: #3A1D22;
     --gr-target: #2B2716;
-    --gr-marker: #FF4D5E;
-    --gr-poi: #9DB4FF;
+    --gr-marker: #EE3348;
+    /* Light in the dark theme too: a dark fill looks like a hole in the line */
+    --gr-station-fill: #FFFFFF;
+    --gr-poi: #4C6BFF;
 }
 
 .dark .hextra-footer {
@@ -259,8 +264,9 @@ nav > a, li > a {
   overflow: hidden;
   text-overflow: ellipsis;
 }
-/* The language name does not fit next to the title on phones; the icon alone is left. */
-@media (max-width: 479.98px) {
+/* The language name does not fit next to the title on phones, nor next to the menu links on narrow desktop
+   windows (Georgian ones squeeze even the logo); the icon alone is left. */
+@media (max-width: 479.98px), (min-width: 768px) and (max-width: 959.98px) {
   .hextra-nav-container .hextra-language-switcher span {
     display: none;
   }
@@ -1081,18 +1087,37 @@ body, html {
   overflow-x: hidden;
 }
 
-/* The marker red is repeated for the selected route line: MAP_LINE_COLORS in static/js/services/theme.js */
+/* One look for all stations, the tiers differ in size only; a selected station is filled.
+   The marker red is repeated for the selected route line: MAP_LINE_COLORS in static/js/services/theme.js */
 .station-marker {
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    width: 18px;
-    height: 18px;
+    width: 16px;
+    height: 16px;
     border-radius: 50%;
     border: 2px solid var(--gr-marker);
-    background: var(--gr-surface);
+    background: var(--gr-station-fill);
     box-sizing: border-box;
+}
+
+.zoomed-out .station-marker-regular {
+    width: 12px;
+    height: 12px;
+}
+
+/* Station tiers (scripts/make_stations_files.py) */
+.station-marker.station-marker-halt {
+    width: 10px;
+    height: 10px;
+}
+
+.station-marker.station-marker-main {
+    width: 18px;
+    height: 18px;
+    border-width: 3px;
+    z-index: 1;
 }
 
 .station-marker.station-marker-with-icon {
@@ -1100,38 +1125,38 @@ body, html {
     height: 22px;
 }
 
+.station-marker.active {
+    border: 2px solid #fff;
+    background: var(--gr-marker);
+    z-index: 2;
+}
+
+.station-marker.active:not(.station-marker-main, .station-marker-with-icon) {
+    width: 18px;
+    height: 18px;
+}
+
 .station-marker.hidden {
     display: none;
 }
 
-.station-marker.active {
-    background: var(--gr-marker);
-    border: 2px solid #fff;
-}
-
-/* Station tiers (scripts/make_stations_files.py). The rules come after .active so that its border
-   shorthand does not reset the width */
-.station-marker.station-marker-main {
-    width: 24px;
-    height: 24px;
-    border-width: 3px;
-    z-index: 1;
-}
-
-.station-marker.station-marker-halt {
-    width: 12px;
-    height: 12px;
-}
-
-/* A 12px dot is too small to tap, the pseudo-element widens the hit area */
+/* Small dots are hard to tap, the pseudo-element widens the hit area */
+.station-marker-regular::before,
 .station-marker-halt::before {
     content: "";
     position: absolute;
-    inset: -6px;
+    inset: -7px;
 }
 
-.halts-hidden .station-marker-halt:not(.active) {
+.network-overview.zoomed-out .station-marker-halt:not(.active) {
     display: none;
+}
+
+/* A ring, not transform or scale: MapLibre positions the marker with transform, and scale would shift it */
+@media (hover: hover) {
+    .station-marker:hover {
+        box-shadow: 0 0 0 2px var(--gr-marker);
+    }
 }
 
 .station-icon {
@@ -1228,7 +1253,7 @@ body, html {
   justify-content: center;
   width: 20px;
   height: 20px;
-  background-color: var(--gr-surface);
+  background-color: var(--gr-station-fill);
   border: 2px solid var(--gr-poi);
   color: var(--gr-poi);
   border-radius: 50%;
