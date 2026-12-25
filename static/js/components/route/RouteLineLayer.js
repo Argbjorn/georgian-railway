@@ -2,6 +2,7 @@ import stateManager from "../../state/mapStateManager.js";
 import { extractWayLines } from "./BaseRoute.js";
 import { fitBoundsClearOfSidebar } from "../../utils/utils.js";
 import { getMapLineColors, onThemeChange } from "../../services/theme.js";
+import { RAILWAY_LINE_WIDTH } from "../../constants.js";
 
 // Draws the selected line (all trains between the same terminal stations) as one thread on the map.
 // The geometry is the union of all the line's trains: they may take different tracks.
@@ -74,7 +75,7 @@ export class RouteLineLayer {
             },
             paint: {
                 'line-color': getMapLineColors().route,
-                'line-width': 3,
+                'line-width': RAILWAY_LINE_WIDTH,
             },
             layout: {
                 'visibility': 'none'

@@ -6,6 +6,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from config import RAILWAY_NETWORK_JS_PATH
 from utils.overpass_handler import OverpassHandler
+from track_lines import make_dashable_lines
 
 # Kukushka route relations, there and back: Borjomi - Bakuriani and Bakuriani - Borjomi
 KUKUSHKA_RELATION_IDS = (16243889, 16243890)
@@ -60,9 +61,9 @@ def overpass_to_geojson(data):
         print("WARNING: no Kukushka ways returned by Overpass")
 
     # The Kukushka feature goes last so it is drawn on top of the main network
-    features = [multiline_feature(network_lines, {})]
+    features = [multiline_feature(make_dashable_lines(network_lines), {})]
     if kukushka_lines:
-        features.append(multiline_feature(kukushka_lines, {"kind": "kukushka"}))
+        features.append(multiline_feature(make_dashable_lines(kukushka_lines), {"kind": "kukushka"}))
     return {"type": "FeatureCollection", "features": features}
 
 

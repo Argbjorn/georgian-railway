@@ -14,10 +14,10 @@ export function onThemeChange(callback) {
 }
 
 // Colors of the lines drawn over the map style. route is the same red as the station markers
-// (--gr-marker in custom.css)
+// (--gr-marker in custom.css), networkDashes in the dark theme is the background of the night map style
 const MAP_LINE_COLORS = {
-    light: { network: '#32373B', kukushka: '#1F5FBF', shadow: '#808080', route: '#C8102E' },
-    dark: { network: '#AEB6BF', kukushka: '#6FA8FF', shadow: '#646C75', route: '#FF4D5E' },
+    light: { network: '#32373B', networkDashes: '#FFFFFF', kukushka: '#1F5FBF', shadow: '#808080', route: '#C8102E' },
+    dark: { network: '#AEB6BF', networkDashes: '#1E2227', kukushka: '#6FA8FF', shadow: '#646C75', route: '#FF4D5E' },
 };
 
 export function getMapLineColors() {

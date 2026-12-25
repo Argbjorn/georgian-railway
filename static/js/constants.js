@@ -28,6 +28,12 @@ export const DEFAULT_MAP_ZOOM = 7;
 // On the main page halts show only from this zoom on, at country scale they crowd the larger stations
 export const HALTS_MIN_ZOOM = 9;
 
+// Zoom range in which the dashes of the network fade in: at country scale they would only flicker
+export const NETWORK_DASHES_ZOOM = [8, 9];
+
+// The network and the selected route share the width, so that the route covers the network under it
+export const RAILWAY_LINE_WIDTH = ['interpolate', ['linear'], ['zoom'], 8, 3, 10, 5];
+
 export const DESKTOP_THRESHOLD = 768;
 
 export const DESKTOP_BOUNDS_PADDING = 30;

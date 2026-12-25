@@ -1,6 +1,7 @@
 import { railwayNetworkData } from "./railway-network-data.js"
 import stateManager from "../../state/mapStateManager.js"
 import { getMapLineColors, onThemeChange } from "../../services/theme.js"
+import { NETWORK_DASHES_ZOOM, RAILWAY_LINE_WIDTH } from "../../constants.js"
 
 export class RailwayNetwork {
     constructor(map) {
@@ -28,7 +29,23 @@ export class RailwayNetwork {
                   source: 'railwayNetwork',
                   paint: {
                       'line-color': this.getLineColor(),
-                      'line-width': 3
+                      'line-width': RAILWAY_LINE_WIDTH
+                  }
+              });
+        const [dashesFrom, dashesFull] = NETWORK_DASHES_ZOOM;
+        this.map.addLayer({
+                  id: 'railwayNetworkDashes',
+                  type: 'line',
+                  source: 'railwayNetwork',
+                  minzoom: dashesFrom,
+                  layout: {
+                      'visibility': this.getDashesVisibility()
+                  },
+                  paint: {
+                      'line-color': getMapLineColors().networkDashes,
+                      'line-width': 2.5,
+                      'line-dasharray': [4, 4],
+                      'line-opacity': ['interpolate', ['linear'], ['zoom'], dashesFrom, 0, dashesFull, 1]
                   }
               });
     }
@@ -47,11 +64,21 @@ export class RailwayNetwork {
         }
         this.isShadow = isShadow;
         this.updateColor();
+        if (this.map.getLayer('railwayNetworkDashes')) {
+            this.map.setLayoutProperty('railwayNetworkDashes', 'visibility', this.getDashesVisibility());
+        }
+    }
+
+    getDashesVisibility() {
+        return this.isShadow ? 'none' : 'visible';
     }
 
     updateColor() {
         if (this.map.getLayer('railwayNetwork')) {
             this.map.setPaintProperty('railwayNetwork', 'line-color', this.getLineColor());
+        }
+        if (this.map.getLayer('railwayNetworkDashes')) {
+            this.map.setPaintProperty('railwayNetworkDashes', 'line-color', getMapLineColors().networkDashes);
         }
     }
 

@@ -1,6 +1,7 @@
 import { routes } from "./routes-list.js";
 import { fitBoundsClearOfSidebar } from "../../utils/utils.js";
 import { getMapLineColors, onThemeChange } from "../../services/theme.js";
+import { RAILWAY_LINE_WIDTH } from "../../constants.js";
 
 // Line coordinates of the route's ways from a routes_geodata file (Overpass JSON)
 export function extractWayLines(routeJSONData) {
@@ -49,7 +50,7 @@ export class BaseRoute {
                 },
                 paint: {
                     'line-color': getMapLineColors().route,
-                    'line-width': 3,
+                    'line-width': RAILWAY_LINE_WIDTH,
                 },
                 layout: {
                     'visibility': 'none'
