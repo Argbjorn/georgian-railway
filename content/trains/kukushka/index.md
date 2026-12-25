@@ -14,3 +14,5 @@ Kukushka is a small train that runs on the narrow-gauge line from Borjomi to Bak
 In April 2026 the government and Georgian Railway decided to fully restore the line: the track, the stations, the locomotive and the coaches. The opening ceremony was held on December 24, 2026, and the train started running on December 25.
 
 The train currently has four coaches.
+
+{{< train-routes >}}

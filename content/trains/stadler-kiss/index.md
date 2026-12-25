@@ -38,3 +38,5 @@ In both cases the cabin is separated from the rest of the car by a solid partiti
 {{< train-gallery "business" >}}
 
 **First class with tables.** 2+2 layout, 16 seats. The seats are the same as in first class. The only differences are the tables between the rows and more legroom. All seats face each other.
+
+{{< train-routes >}}

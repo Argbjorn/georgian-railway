@@ -42,3 +42,5 @@ The same 4-berth compartment. The only difference is the travel kit: tea, coffee
 A compartment for two, both berths are lower ones. The travel kit is the same as in comfort kupe. The compartment has a TV.
 
 {{< train-gallery "sv" >}}
+
+{{< train-routes >}}

@@ -1,4 +1,5 @@
-{{- /* Titled list of other trains on a route page, by departure time. Takes a dict: title, refs (train numbers). */ -}}
+{{- /* List of trains given by their numbers. Takes a dict: refs (train numbers), title (optional heading),
+     sort ("time", the departure time, by default, or "ref"). */ -}}
 {{ $trains := slice }}
 {{ range $ref := .refs }}
     {{ range $route := site.Data.routes }}
@@ -17,9 +18,9 @@
     {{ end }}
 {{ end }}
 {{ if $trains }}
-<h2 class="section-title not-prose">{{ .title }}</h2>
+{{ with .title }}<h2 class="section-title not-prose">{{ . }}</h2>{{ end }}
 <ul class="station-trains not-prose">
-{{ range sort $trains "time" }}
+{{ range sort $trains (.sort | default "time") }}
     {{ partial "route-link.html" . }}
 {{ end }}
 </ul>

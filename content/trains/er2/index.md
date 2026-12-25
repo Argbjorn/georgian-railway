@@ -28,3 +28,5 @@ There are toilets (usually in poor condition) and heating. There is no air condi
 ## Tickets
 
 Tickets are sold at the station ticket office, seats are not assigned. There is a conductor on board, who only accepts bank cards. The old ticket machines that took coins are gone.
+
+{{< train-routes >}}

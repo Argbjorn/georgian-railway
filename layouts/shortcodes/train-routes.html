@@ -1,0 +1,14 @@
+{{- /* "Routes" section of a train type page: the running trains of this type, in the same rows as on route pages.
+     The type is the name of the page's folder. Ordered by number, which keeps both directions of a route together.
+     A plain h2, not .section-title, to match the markdown headings around it. */ -}}
+{{ $type := .Page.File.ContentBaseName }}
+{{ $refs := slice }}
+{{ range site.Data.routes }}
+    {{ if and .active (eq .train_type $type) (not (partial "is-upcoming.html" .)) }}
+        {{ $refs = $refs | append .ref }}
+    {{ end }}
+{{ end }}
+{{ with $refs }}
+<h2>{{ T "trainRoutes" }}</h2>
+{{ partial "route-trains.html" (dict "refs" . "sort" "ref") }}
+{{ end }}

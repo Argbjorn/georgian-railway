@@ -65,3 +65,5 @@ A 4-berth compartment. Luggage goes under the lower berths and on the metal shel
 A 2-berth compartment, luggage goes under the berths. Each passenger has their own power socket and lamp. There is a folding table, a TV and a button to call the attendant. Toilets are at both ends of the car.
 
 {{< train-gallery "business" >}}
+
+{{< train-routes >}}

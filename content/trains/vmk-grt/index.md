@@ -36,3 +36,5 @@ It is essentially the same first class: the seats are the same, there is no serv
 {{< /callout >}}
 
 The cabin is separated from first class by a curtain, and the seats are in the same 2+2 layout. Trains to Ozurgeti have no business class.
+
+{{< train-routes >}}
