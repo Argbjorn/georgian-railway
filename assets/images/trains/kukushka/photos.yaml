@@ -1,7 +1,21 @@
-cover: exterior-1.jpg
+cover: exterior-2.jpg
 
 galleries:
   main:
+    - src: exterior-2.jpg
+      alt:
+        ru: «Кукушка» на заснеженных путях
+        en: Kukushka on snow-covered tracks
+        ka: „კუკუშკა“ დათოვლილ ლიანდაგზე
+      copyright: windhovergyre
+      copyright_link: https://www.instagram.com/windhovergyre/
+    - src: locomotive-1.jpg
+      alt:
+        ru: Электровоз «Кукушки», вид с площадки вагона
+        en: Kukushka's electric locomotive seen from the coach platform
+        ka: „კუკუშკას“ ელმავალი, ხედი ვაგონის ბაქნიდან
+      copyright: windhovergyre
+      copyright_link: https://www.instagram.com/windhovergyre/
     - src: exterior-1.jpg
       alt:
         ru: Отреставрированный вагон «Кукушки» в тёмно-зелёной окраске
