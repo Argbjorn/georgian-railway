@@ -1,0 +1,23 @@
+# Photos shown on station pages. Edited by hand; the files are in assets/images/stations/.
+# Rules: CLAUDE.md, section "Фото станций". Checked by scripts/tests/test_data_station_photos_file.py.
+#
+# rioni:                      # station code, as in data/stations.json and in the page address
+#   - src: rioni-1.jpg        # display order = order in the list
+#     alt: {ru: …, en: …, ka: …}
+#     copyright: author       # plain text or {ru: …, en: …, ka: …}
+#     copyright_link: https://…   # optional
+#
+# A photo of several stations: give it an anchor (&name) and reuse it (*name).
+
+borjomi:
+  - &borjomi-platform
+    src: borjomi-1.jpg
+    alt:
+      ru: Платформа станции Боржоми и пути узкоколейки
+      en: Borjomi station platform and the narrow-gauge tracks
+      ka: სადგურ ბორჯომის ბაქანი და ვიწროლიანდაგიანი რკინიგზის ლიანდაგი
+    copyright: windhovergyre
+    copyright_link: https://www.instagram.com/windhovergyre/
+
+borjomifreight:
+  - *borjomi-platform

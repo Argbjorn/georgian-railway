@@ -756,7 +756,7 @@ body .maplibregl-map {
     font-size: 0.875rem;
 }
 
-/* Train photo gallery: layouts/shortcodes/train-gallery.html, assets/js/train-gallery.js */
+/* Photo gallery of train and station pages: layouts/partials/photo-gallery.html, assets/js/train-gallery.js */
 .train-gallery {
     container-type: inline-size;
     margin: 1.5rem 0;

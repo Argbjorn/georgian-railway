@@ -20,6 +20,10 @@
 {{ end }}
 </div>
 
+{{ with index site.Data.station_photos .Page.Params.code }}
+{{ partial "photo-gallery.html" (dict "page" $.Page "dir" "images/stations" "photos" . "compact" true) }}
+{{ end }}
+
 {{ partial "station-map.html" (dict "coords" .Page.Params.coords) }}
 
 <p>🗺 <a href="{{ site.Home.RelPermalink }}">{{ T "stationBackToMap" }}</a></p>
