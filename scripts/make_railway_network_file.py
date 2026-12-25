@@ -7,13 +7,16 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from config import RAILWAY_NETWORK_JS_PATH
 from utils.overpass_handler import OverpassHandler
 
-KUKUSHKA_WIKIDATA = 'Q3650431'
+# Kukushka route relations, there and back: Borjomi - Bakuriani and Bakuriani - Borjomi
+KUKUSHKA_RELATION_IDS = (16243889, 16243890)
 
 # The Kukushka set is subtracted from the main network so a way matching both is drawn once.
-# The main network is output without tags, the Kukushka with them: ways are told apart by the wikidata tag
+# Ways shared by both relations are returned once: an Overpass set holds no duplicates.
+# The main network is output without tags, the Kukushka with them: this is how the ways are told apart
 QUERY = f"""[out:json][timeout:25];
 ( area(id:3600028699); )->.searchArea;
-way["railway"]["wikidata"="{KUKUSHKA_WIKIDATA}"](area.searchArea)->.kukushka;
+rel(id:{','.join(map(str, KUKUSHKA_RELATION_IDS))});
+way(r)->.kukushka;
 (
   way["railway"="rail"]["usage"!="industrial"]["service"!="spur"]["service"!="yard"]["service"!="siding"](area.searchArea);
   - .kukushka;
@@ -48,7 +51,7 @@ def overpass_to_geojson(data):
         if not geom:
             continue
         line = [[round(p['lon'], COORD_PRECISION), round(p['lat'], COORD_PRECISION)] for p in geom]
-        if element.get('tags', {}).get('wikidata') == KUKUSHKA_WIKIDATA:
+        if 'tags' in element:
             kukushka_lines.append(line)
         else:
             network_lines.append(line)
