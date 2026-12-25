@@ -1,6 +1,6 @@
 import { routes } from "./routes-list.js";
 import { fitBoundsClearOfSidebar } from "../../utils/utils.js";
-import { ROUTE_LINE_COLOR } from "../../constants.js";
+import { getMapLineColors, onThemeChange } from "../../services/theme.js";
 
 // Line coordinates of the route's ways from a routes_geodata file (Overpass JSON)
 export function extractWayLines(routeJSONData) {
@@ -16,6 +16,12 @@ export class BaseRoute {
         this.routeData = routes.find(route => route.ref === this.ref);
         this.layer = null;
         this.bounds = null;
+
+        onThemeChange(() => {
+            if (this.layer) {
+                this.map.setPaintProperty(`route-${this.ref}`, 'line-color', getMapLineColors().route);
+            }
+        });
     }
 
     async createLayer() {
@@ -42,7 +48,7 @@ export class BaseRoute {
                     data: geojson
                 },
                 paint: {
-                    'line-color': ROUTE_LINE_COLOR,
+                    'line-color': getMapLineColors().route,
                     'line-width': 3,
                 },
                 layout: {

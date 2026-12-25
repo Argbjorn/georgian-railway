@@ -1,7 +1,7 @@
 import stateManager from "../../state/mapStateManager.js";
 import { extractWayLines } from "./BaseRoute.js";
 import { fitBoundsClearOfSidebar } from "../../utils/utils.js";
-import { ROUTE_LINE_COLOR } from "../../constants.js";
+import { getMapLineColors, onThemeChange } from "../../services/theme.js";
 
 // Draws the selected line (all trains between the same terminal stations) as one thread on the map.
 // The geometry is the union of all the line's trains: they may take different tracks.
@@ -12,6 +12,13 @@ export class RouteLineLayer {
         this.shownKey = null;
 
         stateManager.subscribe(state => this.onStateChange(state));
+        onThemeChange(() => {
+            for (const key of this.loaded.keys()) {
+                if (this.map.getLayer(this.layerId(key))) {
+                    this.map.setPaintProperty(this.layerId(key), 'line-color', getMapLineColors().route);
+                }
+            }
+        });
     }
 
     async onStateChange(state) {
@@ -66,7 +73,7 @@ export class RouteLineLayer {
                 }
             },
             paint: {
-                'line-color': ROUTE_LINE_COLOR,
+                'line-color': getMapLineColors().route,
                 'line-width': 3,
             },
             layout: {

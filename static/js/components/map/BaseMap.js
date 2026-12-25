@@ -1,11 +1,25 @@
 import { DEFAULT_MAP_CENTER, DEFAULT_MAP_ZOOM, GLOBAL_MAP_BOUNDS } from "../../constants.js"
 import { LanguageService } from "../../services/LanguageService.js"
+import { isDarkTheme, onThemeChange } from "../../services/theme.js"
+
+// Without this setStyle would drop everything we have added over the map style: the network and the routes
+function keepOwnLayers(previousStyle, nextStyle) {
+    if (!previousStyle) return nextStyle;
+    const isOwnSource = id => !(id in nextStyle.sources);
+    const ownSources = Object.entries(previousStyle.sources).filter(([id]) => isOwnSource(id));
+    const ownLayers = previousStyle.layers.filter(layer => layer.source && isOwnSource(layer.source));
+    return {
+        ...nextStyle,
+        sources: { ...nextStyle.sources, ...Object.fromEntries(ownSources) },
+        layers: [...nextStyle.layers, ...ownLayers]
+    };
+}
 
 export class BaseMap {
     constructor(container) {
         this.map = new maplibregl.Map({
             container: container,
-            style: this.selectTilesByLanguage(),
+            style: this.getStyleUrl(),
             center: DEFAULT_MAP_CENTER,
             zoom: DEFAULT_MAP_ZOOM,
             maxBounds: GLOBAL_MAP_BOUNDS,
@@ -13,6 +27,7 @@ export class BaseMap {
         })
         // Same control as MapLibre's default one, added by hand so that subclasses can choose the corner
         this.map.addControl(new maplibregl.AttributionControl(), this.getAttributionControlPosition())
+        onThemeChange(() => this.map.setStyle(this.getStyleUrl(), { transformStyle: keepOwnLayers }))
     }
 
     getAttributionControlPosition() {
@@ -33,18 +48,11 @@ export class BaseMap {
     onMapLoad() {
     }
 
-    selectTilesByLanguage() {
+    getStyleUrl() {
         const lang = LanguageService.getCurrentLanguage();
-        switch (lang) {
-            case 'en':
-                return '/map_styles/osm_bright_en_v1.json';
-            case 'ru':
-                return '/map_styles/osm_bright_ru_v2.json';
-            case 'ka':
-                return '/map_styles/osm_bright_ka_v1.json';
-            default:
-                return '/map_styles/osm_bright_en_v1.json';
-        }
+        const styleLang = ['en', 'ru', 'ka'].includes(lang) ? lang : 'en';
+        const theme = isDarkTheme() ? 'night' : 'light';
+        return `/map_styles/georailway_${theme}_${styleLang}_v1.json`;
     }
 }
 

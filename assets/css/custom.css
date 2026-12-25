@@ -17,6 +17,52 @@
     --gr-danger-soft: #FEF3F2;
     --gr-warning: #B54708;
     --gr-warning-soft: #FFFAEB;
+    --gr-surface: #FFFFFF;
+    --gr-surface-hover: #F7F8FA;
+    --gr-on-accent: #FFFFFF;
+    --gr-icon: #4A525B;
+    --gr-border-hover: #8A9199;
+    --gr-handle: #C9CED4;
+    --gr-overlay-hover: rgba(0, 0, 0, 0.06);
+    --gr-current-stop: #FDECEE;
+    --gr-target: #FFFBE6;
+    --gr-marker: #C8102E;
+    --gr-poi: #020887;
+}
+
+/* Hextra puts the class on <html>. --hx-color-dark is its background of the page, header and mobile menu */
+.dark {
+    --hx-color-dark: #15181C;
+    --link-color: hsl(212 100% 70%);
+    --gr-accent: #6DB3E8;
+    --gr-accent-hover: #93C8EF;
+    --gr-accent-soft: #1B2C3B;
+    --gr-line: #3DBB3D;
+    --gr-text: #E8EAED;
+    --gr-text-2: #CDD2D8;
+    --gr-muted: #9AA3AD;
+    --gr-border: #2C3238;
+    --gr-border-strong: #3D444C;
+    --gr-hover: #22272D;
+    --gr-danger: #FF8A80;
+    --gr-danger-soft: #33191A;
+    --gr-warning: #F5B041;
+    --gr-warning-soft: #2F2412;
+    --gr-surface: #15181C;
+    --gr-surface-hover: #22272D;
+    --gr-on-accent: #0F1419;
+    --gr-icon: #B4BBC3;
+    --gr-border-hover: #6B747D;
+    --gr-handle: #4A525B;
+    --gr-overlay-hover: rgba(255, 255, 255, 0.1);
+    --gr-current-stop: #3A1D22;
+    --gr-target: #2B2716;
+    --gr-marker: #FF4D5E;
+    --gr-poi: #9DB4FF;
+}
+
+.dark .hextra-footer {
+    background: var(--gr-hover);
 }
 
 a {
@@ -220,6 +266,14 @@ nav > a, li > a {
   }
 }
 
+/* On phones the theme is switched in the mobile menu (partials/sidebar.html). 768px is where Hextra replaces
+   the burger with the header links */
+@media (max-width: 767.98px) {
+  .hextra-nav-container nav > div:has(> .hextra-theme-toggle) {
+    display: none;
+  }
+}
+
 /* Main page map: the whole screen below the header, the panel (sidebar.css) lies over it */
 #map {
     position: fixed;
@@ -258,7 +312,7 @@ body .maplibregl-map {
     padding: 2px 7px;
     border: 1.5px solid var(--gr-text);
     border-radius: 4px;
-    background: #FFFFFF;
+    background: var(--gr-surface);
     color: var(--gr-text);
     font-size: 16px;
     font-weight: 700;
@@ -424,7 +478,7 @@ body .maplibregl-map {
     cursor: pointer;
 }
 .disruption-notice-dismiss:hover {
-    background: rgba(0, 0, 0, 0.06);
+    background: var(--gr-overlay-hover);
 }
 
 /* Stops of a train: route page and the panel */
@@ -452,7 +506,7 @@ body .maplibregl-map {
 }
 
 .route-stop.is-current {
-    background: #FDECEE;
+    background: var(--gr-current-stop);
 }
 
 .route-stop-time {
@@ -502,7 +556,7 @@ body .maplibregl-map {
     margin-top: -6px;
     border: 2.5px solid var(--gr-line);
     border-radius: 50%;
-    background: #FFFFFF;
+    background: var(--gr-surface);
 }
 
 .route-stop.is-terminal .route-stop-line::after,
@@ -642,7 +696,7 @@ body .maplibregl-map {
 /* Removes Hextra's zebra stripes */
 .route-schedule-table tr,
 .route-schedule-table td {
-    background: #fff !important;
+    background: var(--gr-surface) !important;
 }
 
 /* Mobile, same breakpoint as the main page panel (sidebar.css) */
@@ -671,7 +725,7 @@ body .maplibregl-map {
     padding: 0.5rem 1rem;
     border-radius: 8px;
     background: var(--gr-accent);
-    color: #FFFFFF;
+    color: var(--gr-on-accent);
     font-weight: 600;
     text-decoration: none;
 }
@@ -748,7 +802,7 @@ body .maplibregl-map {
 }
 
 .whats-new-entry:target {
-    background: #fffbe6;
+    background: var(--gr-target);
 }
 
 .whats-new-rss {
@@ -1027,7 +1081,7 @@ body, html {
   overflow-x: hidden;
 }
 
-/* The marker red is repeated for the selected route line: ROUTE_LINE_COLOR in static/js/constants.js */
+/* The marker red is repeated for the selected route line: MAP_LINE_COLORS in static/js/services/theme.js */
 .station-marker {
     display: flex;
     align-items: center;
@@ -1036,8 +1090,8 @@ body, html {
     width: 18px;
     height: 18px;
     border-radius: 50%;
-    border: 2px solid #C8102E;
-    background: #fff;
+    border: 2px solid var(--gr-marker);
+    background: var(--gr-surface);
     box-sizing: border-box;
 }
 
@@ -1051,7 +1105,7 @@ body, html {
 }
 
 .station-marker.active {
-    background: #C8102E;
+    background: var(--gr-marker);
     border: 2px solid #fff;
 }
 
@@ -1083,8 +1137,8 @@ body, html {
 .station-icon {
     width: 14px;
     height: 14px;
-    color: #C8102E;
-    fill: #C8102E;
+    color: var(--gr-marker);
+    fill: var(--gr-marker);
 }
 
 .station-marker.active .station-icon {
@@ -1104,6 +1158,43 @@ body, html {
     padding-left: 20px !important;
     padding-right: 20px !important;
     border-radius: 12px !important;
+}
+
+/* MapLibre has no dark theme. Its icons are black background images, hence the filter */
+.dark .maplibregl-ctrl-group,
+.dark .maplibregl-popup-content,
+.dark .maplibregl-ctrl-attrib.maplibregl-compact {
+    background: var(--gr-surface);
+    color: var(--gr-text);
+}
+.dark .maplibregl-ctrl-group:not(:empty) {
+    box-shadow: 0 0 0 1px var(--gr-border-strong);
+}
+.dark .maplibregl-ctrl-group button + button {
+    border-top-color: var(--gr-border-strong);
+}
+.dark .maplibregl-ctrl-icon,
+.dark .maplibregl-ctrl-attrib-button {
+    filter: invert(1);
+}
+.dark .maplibregl-ctrl.maplibregl-ctrl-attrib:not(.maplibregl-compact) {
+    background: rgba(21, 24, 28, 0.6);
+    color: var(--gr-text-2);
+}
+.dark .maplibregl-ctrl-attrib a {
+    color: var(--gr-text-2);
+}
+.dark [class*="maplibregl-popup-anchor-top"] .maplibregl-popup-tip {
+    border-bottom-color: var(--gr-surface);
+}
+.dark [class*="maplibregl-popup-anchor-bottom"] .maplibregl-popup-tip {
+    border-top-color: var(--gr-surface);
+}
+.dark .maplibregl-popup-anchor-left .maplibregl-popup-tip {
+    border-right-color: var(--gr-surface);
+}
+.dark .maplibregl-popup-anchor-right .maplibregl-popup-tip {
+    border-left-color: var(--gr-surface);
 }
 
 /* For screen readers and search engines only */
@@ -1137,18 +1228,18 @@ body, html {
   justify-content: center;
   width: 20px;
   height: 20px;
-  background-color: #fff;
-  border: 2px solid #020887;
-  color: #020887;
+  background-color: var(--gr-surface);
+  border: 2px solid var(--gr-poi);
+  color: var(--gr-poi);
   border-radius: 50%;
   font-size: 12px;
   font-weight: bold;
 }
 
 .poi-marker.active .poi-icon {
-  background-color: #020887;
-  border-color: #fff;
-  color: #fff;
+  background-color: var(--gr-poi);
+  border-color: var(--gr-on-accent);
+  color: var(--gr-on-accent);
 }
 
 /* Inline map on station and route pages */
@@ -1180,7 +1271,7 @@ body, html {
     display: flex;
     align-items: center;
     gap: 6px;
-    background: rgba(255, 255, 255, 0.95);
+    background: var(--gr-surface);
     border: 1px solid var(--gr-border-strong);
     border-radius: 8px;
     padding: 8px 12px;
@@ -1194,8 +1285,8 @@ body, html {
 }
 
 .map-expand-button:hover {
-    border-color: #8A9199;
-    background: #F7F8FA;
+    border-color: var(--gr-border-hover);
+    background: var(--gr-surface-hover);
 }
 
 .map-expand-button svg {
@@ -1209,7 +1300,7 @@ body, html {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: white;
+    background: var(--gr-surface);
     z-index: 9999;
     display: flex;
     flex-direction: column;
@@ -1260,7 +1351,8 @@ html.fullscreen-open {
     overflow: hidden !important;
 }
 
-.hextra-language-switcher svg {
+.hextra-language-switcher svg,
+.hextra-theme-toggle svg {
     width: 1rem;
     height: 1rem;
   }

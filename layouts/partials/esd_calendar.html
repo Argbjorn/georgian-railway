@@ -57,6 +57,43 @@
     display: block;
     margin-top: 8px;
 }
+
+.dark .flatpickr-calendar {
+    background: var(--gr-surface);
+    box-shadow: 0 0 0 1px var(--gr-border-strong);
+}
+
+.dark .flatpickr-months .flatpickr-month,
+.dark .flatpickr-months .flatpickr-prev-month,
+.dark .flatpickr-months .flatpickr-next-month {
+    color: var(--gr-text);
+    fill: var(--gr-text);
+}
+
+.dark .flatpickr-current-month .numInputWrapper span.arrowUp:after {
+    border-bottom-color: var(--gr-text);
+}
+
+.dark .flatpickr-current-month .numInputWrapper span.arrowDown:after {
+    border-top-color: var(--gr-text);
+}
+
+.dark span.flatpickr-weekday {
+    color: var(--gr-muted);
+}
+
+.dark .flatpickr-day.flatpickr-disabled {
+    color: #3D444C;
+}
+
+.dark .flatpickr-day.train-day {
+    background: #1D3A20 !important;
+    color: #A6DDA8 !important;
+}
+
+.dark .flatpickr-day:not(.train-day):not(.flatpickr-disabled):not(.prevMonthDay):not(.nextMonthDay) {
+    color: #6B747D !important;
+}
 </style>
 
 <script>

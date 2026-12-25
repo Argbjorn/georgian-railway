@@ -70,6 +70,11 @@ menu:
         type: language-switch
         label: true
         icon: "translate"
+    # Desktop only (custom.css); on phones the toggle is in the mobile menu
+    - name: Theme
+      weight: 8
+      params:
+        type: theme-toggle
 
 params:
   # og:site_name (Hextra reads params.title, not the top-level title)
@@ -91,8 +96,8 @@ params:
   page:
     width: normal
   theme:
-    displayToggle: false
-    default: light
+    displayToggle: true
+    default: system
   editURL:
     enable: false
 

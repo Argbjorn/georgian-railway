@@ -1,17 +1,12 @@
 import { railwayNetworkData } from "./railway-network-data.js"
 import stateManager from "../../state/mapStateManager.js"
-
-const NETWORK_COLOR = '#32373B';
-const KUKUSHKA_COLOR = '#1F5FBF';
-const SHADOW_COLOR = '#808080';
+import { getMapLineColors, onThemeChange } from "../../services/theme.js"
 
 export class RailwayNetwork {
     constructor(map) {
         this.map = map;
-        // The Kukushka line is a separate feature with kind=kukushka (see make_railway_network_file.py);
-        // in the shadow state it is greyed out together with the rest of the network
-        this.brightColor = ['case', ['==', ['get', 'kind'], 'kukushka'], KUKUSHKA_COLOR, NETWORK_COLOR];
         this.isShadow = false;
+        onThemeChange(() => this.updateColor());
 
         stateManager.subscribe((data) => {
             if (data.selectedRoute) {
@@ -32,7 +27,7 @@ export class RailwayNetwork {
                   type: 'line',
                   source: 'railwayNetwork',
                   paint: {
-                      'line-color': this.isShadow ? SHADOW_COLOR : this.brightColor,
+                      'line-color': this.getLineColor(),
                       'line-width': 3
                   }
               });
@@ -51,8 +46,19 @@ export class RailwayNetwork {
             return
         }
         this.isShadow = isShadow;
+        this.updateColor();
+    }
+
+    updateColor() {
         if (this.map.getLayer('railwayNetwork')) {
-            this.map.setPaintProperty('railwayNetwork', 'line-color', isShadow ? SHADOW_COLOR : this.brightColor);
+            this.map.setPaintProperty('railwayNetwork', 'line-color', this.getLineColor());
         }
+    }
+
+    // The Kukushka line is a separate feature with kind=kukushka (see make_railway_network_file.py);
+    // in the shadow state it is greyed out together with the rest of the network
+    getLineColor() {
+        const { network, kukushka, shadow } = getMapLineColors();
+        return this.isShadow ? shadow : ['case', ['==', ['get', 'kind'], 'kukushka'], kukushka, network];
     }
 }

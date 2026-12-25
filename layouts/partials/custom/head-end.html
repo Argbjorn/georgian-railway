@@ -1,4 +1,13 @@
 {{ partial "breadcrumb-jsonld.html" . }}
+{{- /* Before the dark theme existed, Hextra's theme.js stored "light" for every visitor, so it is not their
+     choice: forget it once and follow the system. Runs after Hextra's head script, which defines setTheme. */}}
+<script>
+if (!localStorage.getItem("darkThemeAvailable")) {
+  localStorage.setItem("darkThemeAvailable", "1");
+  localStorage.removeItem("color-theme");
+  setTheme("system");
+}
+</script>
 <link rel="preload" href="{{ "fonts/onest-800-latin-letters.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
 {{- /* Reserves the scrollbar space so the header does not shift between short and long pages.
      Not on the home page: there is nothing to scroll, and the full-screen map would get an empty strip. */}}

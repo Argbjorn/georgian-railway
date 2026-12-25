@@ -72,3 +72,7 @@ haltNote: "ეს გაჩერების პუნქტია. მატ�
 stationBackToMap: "მარშრუტთა რუკაზე დაბრუნება"
 panelTitle: "საქართველოს მატარებლები"
 disruptionDismiss: "დამალვა"
+changeTheme: "თემის შეცვლა"
+light: "ღია"
+dark: "მუქი"
+system: "სისტემური"

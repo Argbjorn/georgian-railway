@@ -9,7 +9,7 @@
     z-index: 11;
     display: flex;
     flex-direction: column;
-    background: #FFFFFF;
+    background: var(--gr-surface);
     color: var(--gr-text);
 }
 
@@ -22,7 +22,7 @@
     align-items: center;
     gap: 8px;
     flex-shrink: 0;
-    background: #FFFFFF;
+    background: var(--gr-surface);
     border-bottom: 1px solid var(--gr-border);
 }
 
@@ -94,7 +94,7 @@
     justify-content: center;
     border: 0;
     background: none;
-    color: #4A525B;
+    color: var(--gr-icon);
     cursor: pointer;
 }
 
@@ -226,7 +226,7 @@ html[lang="ka"] .route-line-directions {
 }
 
 .route-line-origin {
-    color: #4A525B;
+    color: var(--gr-icon);
 }
 
 .route-line-times {
@@ -244,7 +244,7 @@ html[lang="ka"] .route-line-directions {
     padding: 0 12px;
     border: 1px solid var(--gr-border-strong);
     border-radius: 18px;
-    background: #FFFFFF;
+    background: var(--gr-surface);
     font: inherit;
     font-size: 14px;
     color: var(--gr-text);
@@ -365,8 +365,8 @@ html[lang="ka"] .route-line-directions {
     }
 
     .station-chip:hover {
-        border-color: #8A9199;
-        background: #F7F8FA;
+        border-color: var(--gr-border-hover);
+        background: var(--gr-surface-hover);
     }
 
     .sidebar-back:hover,
@@ -447,7 +447,7 @@ html[lang="ka"] .route-line-directions {
         width: 40px;
         height: 5px;
         border-radius: 3px;
-        background: #C9CED4;
+        background: var(--gr-handle);
     }
 
     .sidebar-handle-area,
