@@ -6,7 +6,17 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
   gtag("js", new Date());
-  gtag("config", "{{ site.Config.Services.GoogleAnalytics.ID }}");
+
+  // The same page in all languages gets one page_key, so that GA can report on it regardless of language.
+  // page_key has to be registered in GA as an event-scoped custom dimension.
+  var key = location.pathname.replace(/^\/(ka|ru)(?=\/|$)/, "") || "/";
+  var parts = key.split("/").filter(Boolean);
+  var group =
+    !parts.length ? "home" :
+    ["routes", "stations", "trains"].indexOf(parts[0]) > -1
+      ? parts[0] + (parts[1] ? "_page" : "_list")
+      : "other";
+  gtag("config", "{{ site.Config.Services.GoogleAnalytics.ID }}", { content_group: group, page_key: key });
 
   var DELAY = 8000;
   var events = ["pointerdown", "keydown", "scroll", "wheel"];

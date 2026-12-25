@@ -1,6 +1,7 @@
 import stateManager from "../../state/mapStateManager.js";
 import { getBoundsPadding } from "../../utils/utils.js";
 import { ANIMATION_DURATION } from "../../constants.js";
+import { trackSelection } from "../../services/analytics.js";
 
 // Points from data/poi.yaml. Hugo renders them into #poi on the home page (layouts/partials/poi-json.html)
 // with the title and text in the page language.
@@ -31,6 +32,9 @@ export class Poi {
 
     markerEl.addEventListener("click", (e) => {
       e.stopPropagation();
+      if (stateManager.selectedPoi !== this) {
+        trackSelection("poi", this.id, "map");
+      }
       stateManager.selectPoi(this);
       this.map.easeTo({
         center: [this.coords[1], this.coords[0]],

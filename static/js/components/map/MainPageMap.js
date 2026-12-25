@@ -5,6 +5,7 @@ import { Sidebar } from "../sidebar/sidebar.js"
 import { PoiGroup } from "../poi/poiGroup.js"
 import { RouteLineLayer } from "../route/RouteLineLayer.js"
 import stateManager from "../../state/mapStateManager.js"
+import { trackMapMoves } from "../../services/analytics.js"
 import {
     MAIN_PAGE_MAP_BOUNDS,
     MOBILE_SIDEBAR_HEIGHT_WINDOW_HEIGHT_RATIO,
@@ -23,6 +24,7 @@ export class MainPageMap extends BaseMap {
         this.sidebar = new Sidebar(this.map, container, this.stationsGroup)
 
         this.collapseAttributionOnInteraction()
+        trackMapMoves(this.map)
         this.map.setMaxBounds(MAIN_PAGE_MAP_BOUNDS)
         // Keep the initial center in the part of the map not covered by the panel
         const isMobile = stateManager.deviceType === 'mobile'

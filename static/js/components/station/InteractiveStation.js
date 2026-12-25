@@ -1,5 +1,6 @@
 import { BaseStation } from "./BaseStation.js"
 import stateManager from "../../state/mapStateManager.js";
+import { trackSelection } from "../../services/analytics.js";
 
 export class InteractiveStation extends BaseStation {
     constructor(map, stationData) {
@@ -35,6 +36,9 @@ export class InteractiveStation extends BaseStation {
         const markerEl = this.marker.getElement();
         markerEl.addEventListener('click', (e) => {
             e.stopPropagation();
+            if (stateManager.selectedStation !== this) {
+                trackSelection('station', this.code, 'map');
+            }
             stateManager.selectStation(this);
         });
       }

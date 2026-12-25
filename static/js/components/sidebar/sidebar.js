@@ -5,6 +5,7 @@ import { BottomSheet } from "./BottomSheet.js";
 import { routes } from "../route/routes-list.js";
 import { findLine } from "../route/routeLines.js";
 import { dismissDisruption } from "../../services/disruptions.js";
+import { trackDetailsClick, trackSelection } from "../../services/analytics.js";
 
 class Sidebar {
     constructor(map, container, stationsGroup) {
@@ -110,6 +111,15 @@ class Sidebar {
             if (e.target.closest('[data-action="back-to-train-list"]')) {
                 stateManager.clearSelectedRoute();
             }
+            if (e.target.closest('.sidebar-subtitle-link')) {
+                // The same order as in updateContent: a train opened from a station keeps the station selected
+                const { selectedRoute, selectedStation } = stateManager;
+                if (selectedRoute) {
+                    trackDetailsClick('route', selectedRoute.ref);
+                } else if (selectedStation) {
+                    trackDetailsClick('station', selectedStation.code);
+                }
+            }
         });
 
         // Route click handler
@@ -127,6 +137,7 @@ class Sidebar {
             if (lineCard) {
                 const line = findLine(routes, lineCard.dataset.lineKey);
                 if (line) {
+                    trackSelection('line', line.key, 'panel');
                     stateManager.selectLine(line);
                 }
                 return;
@@ -136,6 +147,7 @@ class Sidebar {
             if (stationChip) {
                 const station = this.stationsGroup.stations.find(s => s.code === stationChip.dataset.stationCode);
                 if (station) {
+                    trackSelection('station', station.code, 'panel');
                     stateManager.selectStation(station);
                 }
                 return;
@@ -146,6 +158,7 @@ class Sidebar {
             if (routeLink) {
                 const routeRef = routeLink.getAttribute('data-route-ref');
                 if (routeRef) {
+                    trackSelection('route', routeRef, 'panel');
                     if (stateManager.createdRoutes.find(route => route.ref === parseInt(routeRef))) {
                         stateManager.selectRoute(stateManager.createdRoutes.find(route => route.ref === parseInt(routeRef)));
                         return;
