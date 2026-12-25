@@ -26,12 +26,32 @@ borjomi:
   ru: |
     Эта станция находится далеко от центра города.
     Туристы обычно едут до станции [Боржоми-Парк](/ru/stations/borjomiparki/), которая находится в центре города рядом с парком.
+
+    На этой станции можно пересесть на [«Кукушку»](/ru/trains/kukushka/) до Бакуриани.
+    Формально она ходит со станции [Боржоми-Товарная](/ru/stations/borjomifreight/), которая совмещена с этой.
   en: |
     This station is located far from the center of the city.
     Tourists usually need to go to the station [Borjomi-Parki](/stations/borjomiparki/), which is located in the center of the city near the park.
+
+    At this station you can change to the [Kukushka](/trains/kukushka/) train to Bakuriani.
+    Formally it departs from [Borjomi-Freight](/stations/borjomifreight/) station, which shares the same site.
   ka: |
     ეს სადგური ქალაქის ცენტრიდან შორს მდებარეობს.
     ტურისტები ჩვეულებრივ მიემგზავრებიან სადგურ [ბორჯომი-პარკი](/ka/stations/borjomiparki/)-ში, რომელიც ქალაქის ცენტრში, პარკის მახლობლად მდებარეობს.
+
+    ამ სადგურზე შეგიძლიათ გადაჯდეთ [„კუკუშკაზე“](/ka/trains/kukushka/), რომელიც ბაკურიანში მიდის.
+    ფორმალურად ის სადგურ [„ბორჯომი სატვირთოდან“](/ka/stations/borjomifreight/) გადის, რომელიც ამ სადგურთან არის შეთავსებული.
+
+borjomifreight:
+  ru: |
+    Это станция узкоколейной железной дороги, совмещённая со станцией [Боржоми](/ru/stations/borjomi/).
+    Несмотря на «грузовое» название, здесь начинается маршрут знаменитой [«Кукушки»](/ru/trains/kukushka/).
+  en: |
+    This is a narrow-gauge railway station that shares its site with [Borjomi](/stations/borjomi/) station.
+    Despite the “freight” in its name, this is where the famous [Kukushka](/trains/kukushka/) train starts its route.
+  ka: |
+    ეს არის ვიწროლიანდაგიანი რკინიგზის სადგური, რომელიც შეთავსებულია სადგურ [ბორჯომთან](/ka/stations/borjomi/).
+    „სატვირთო“ სახელწოდების მიუხედავად, სწორედ აქ იწყება ცნობილი [„კუკუშკას“](/ka/trains/kukushka/) მარშრუტი.
 
 borjomiparki:
   ru: |
