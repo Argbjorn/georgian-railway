@@ -2367,11 +2367,15 @@ export const routes = [
       ],
       "travel_time": "04:00",
       "analogue": [
-         803
+         803,
+         807,
+         811
       ],
       "reverse": [
          802,
-         804
+         804,
+         808,
+         812
       ]
    },
    {
@@ -2427,11 +2431,15 @@ export const routes = [
       ],
       "travel_time": "04:01",
       "analogue": [
-         804
+         804,
+         808,
+         812
       ],
       "reverse": [
          801,
-         803
+         803,
+         807,
+         811
       ]
    },
    {
@@ -2487,11 +2495,15 @@ export const routes = [
       ],
       "travel_time": "04:00",
       "analogue": [
-         801
+         801,
+         807,
+         811
       ],
       "reverse": [
          802,
-         804
+         804,
+         808,
+         812
       ]
    },
    {
@@ -2547,11 +2559,271 @@ export const routes = [
       ],
       "travel_time": "04:01",
       "analogue": [
-         802
+         802,
+         808,
+         812
       ],
       "reverse": [
          801,
-         803
+         803,
+         807,
+         811
+      ]
+   },
+   {
+      "id": 14669016,
+      "ref": 807,
+      "name:ka": "ბათუმი → თბილისი",
+      "name:en": "Batumi → Tbilisi",
+      "name:ru": "Батуми → Тбилиси",
+      "active": true,
+      "frequency": "daily",
+      "start_date": 1798243200000,
+      "end_date": 1798675200000,
+      "complete": true,
+      "train_type": "stadler-kiss",
+      "operator": "GR",
+      "has_arrival_time": false,
+      "stations": [
+         {
+            "code": "batumicentral",
+            "role": "start",
+            "departure_time": "17:00",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kobuleti",
+            "role": "middle",
+            "departure_time": "17:16",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "ureki",
+            "role": "middle",
+            "departure_time": "17:36",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kutaisiinternationalairport",
+            "role": "middle",
+            "departure_time": "18:24",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tbilisicentralstation",
+            "role": "end",
+            "departure_time": "21:00",
+            "arrival_time": null,
+            "stop_time": null
+         }
+      ],
+      "travel_time": "04:00",
+      "analogue": [
+         801,
+         803,
+         811
+      ],
+      "reverse": [
+         802,
+         804,
+         808,
+         812
+      ]
+   },
+   {
+      "id": 14669013,
+      "ref": 808,
+      "name:ka": "თბილისი → ბათუმი",
+      "name:en": "Tbilisi → Batumi",
+      "name:ru": "Тбилиси → Батуми",
+      "active": true,
+      "frequency": "daily",
+      "start_date": 1798243200000,
+      "end_date": 1798675200000,
+      "complete": true,
+      "train_type": "stadler-kiss",
+      "operator": "GR",
+      "has_arrival_time": false,
+      "stations": [
+         {
+            "code": "tbilisicentralstation",
+            "role": "start",
+            "departure_time": "10:50",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kutaisiinternationalairport",
+            "role": "middle",
+            "departure_time": "13:23",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "ureki",
+            "role": "middle",
+            "departure_time": "14:12",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kobuleti",
+            "role": "middle",
+            "departure_time": "14:32",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "batumicentral",
+            "role": "end",
+            "departure_time": "14:51",
+            "arrival_time": null,
+            "stop_time": null
+         }
+      ],
+      "travel_time": "04:01",
+      "analogue": [
+         802,
+         804,
+         812
+      ],
+      "reverse": [
+         801,
+         803,
+         807,
+         811
+      ]
+   },
+   {
+      "id": 17890098,
+      "ref": 811,
+      "name:ka": "ბათუმი → თბილისი",
+      "name:en": "Batumi → Tbilisi",
+      "name:ru": "Батуми → Тбилиси",
+      "active": true,
+      "frequency": "daily",
+      "start_date": 1798243200000,
+      "end_date": 1798675200000,
+      "complete": true,
+      "train_type": "stadler-kiss",
+      "operator": "GR",
+      "has_arrival_time": false,
+      "stations": [
+         {
+            "code": "batumicentral",
+            "role": "start",
+            "departure_time": "00:35",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kobuleti",
+            "role": "middle",
+            "departure_time": "00:52",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "ureki",
+            "role": "middle",
+            "departure_time": "01:12",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kutaisiinternationalairport",
+            "role": "middle",
+            "departure_time": "02:05",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "tbilisicentralstation",
+            "role": "end",
+            "departure_time": "04:41",
+            "arrival_time": null,
+            "stop_time": null
+         }
+      ],
+      "travel_time": "04:06",
+      "analogue": [
+         801,
+         803,
+         807
+      ],
+      "reverse": [
+         802,
+         804,
+         808,
+         812
+      ]
+   },
+   {
+      "id": 17890096,
+      "ref": 812,
+      "name:ka": "თბილისი → ბათუმი",
+      "name:en": "Tbilisi → Batumi",
+      "name:ru": "Тбилиси → Батуми",
+      "active": true,
+      "frequency": "daily",
+      "start_date": 1798243200000,
+      "end_date": 1798675200000,
+      "complete": true,
+      "train_type": "stadler-kiss",
+      "operator": "GR",
+      "has_arrival_time": false,
+      "stations": [
+         {
+            "code": "tbilisicentralstation",
+            "role": "start",
+            "departure_time": "00:30",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kutaisiinternationalairport",
+            "role": "middle",
+            "departure_time": "03:03",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "ureki",
+            "role": "middle",
+            "departure_time": "03:58",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "kobuleti",
+            "role": "middle",
+            "departure_time": "04:18",
+            "arrival_time": null,
+            "stop_time": null
+         },
+         {
+            "code": "batumicentral",
+            "role": "end",
+            "departure_time": "04:37",
+            "arrival_time": null,
+            "stop_time": null
+         }
+      ],
+      "travel_time": "04:07",
+      "analogue": [
+         802,
+         804,
+         808
+      ],
+      "reverse": [
+         801,
+         803,
+         807,
+         811
       ]
    },
    {

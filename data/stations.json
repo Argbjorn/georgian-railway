@@ -1116,6 +1116,30 @@
                "arrival_time": "-",
                "departure_time": "08:00",
                "stop_time": null
+            },
+            {
+               "ref": 807,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "17:00",
+               "stop_time": null
+            },
+            {
+               "ref": 811,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "00:35",
+               "stop_time": null
             }
          ],
          "arrival": [
@@ -1165,6 +1189,30 @@
                "end_date": null,
                "arrival_time": "21:11",
                "departure_time": "-",
+               "stop_time": null
+            },
+            {
+               "ref": 808,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "14:51",
+               "stop_time": null
+            },
+            {
+               "ref": 812,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "04:37",
                "stop_time": null
             }
          ],
@@ -3839,6 +3887,54 @@
                "arrival_time": "20:53",
                "departure_time": "20:55",
                "stop_time": 2
+            },
+            {
+               "ref": 807,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "17:16",
+               "stop_time": null
+            },
+            {
+               "ref": 808,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "14:32",
+               "stop_time": null
+            },
+            {
+               "ref": 811,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "00:52",
+               "stop_time": null
+            },
+            {
+               "ref": 812,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "04:18",
+               "stop_time": null
             }
          ]
       }
@@ -4097,6 +4193,54 @@
                "arrival_time": "19:45",
                "departure_time": "19:47",
                "stop_time": 2
+            },
+            {
+               "ref": 807,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "18:24",
+               "stop_time": null
+            },
+            {
+               "ref": 808,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "13:23",
+               "stop_time": null
+            },
+            {
+               "ref": 811,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "02:05",
+               "stop_time": null
+            },
+            {
+               "ref": 812,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "03:03",
+               "stop_time": null
             },
             {
                "ref": 853,
@@ -6861,6 +7005,30 @@
                "stop_time": null
             },
             {
+               "ref": 808,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "10:50",
+               "stop_time": null
+            },
+            {
+               "ref": 812,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "00:30",
+               "stop_time": null
+            },
+            {
                "ref": 854,
                "name_en": "Tbilisi → Ozurgeti",
                "name_ru": "Тбилиси → Озургети",
@@ -7004,6 +7172,30 @@
                "end_date": null,
                "arrival_time": "12:00",
                "departure_time": "-",
+               "stop_time": null
+            },
+            {
+               "ref": 807,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "21:00",
+               "stop_time": null
+            },
+            {
+               "ref": 811,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "04:41",
                "stop_time": null
             },
             {
@@ -7413,6 +7605,54 @@
                "arrival_time": "20:33",
                "departure_time": "20:35",
                "stop_time": 2
+            },
+            {
+               "ref": 807,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "17:36",
+               "stop_time": null
+            },
+            {
+               "ref": 808,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "14:12",
+               "stop_time": null
+            },
+            {
+               "ref": 811,
+               "name_en": "Batumi → Tbilisi",
+               "name_ru": "Батуми → Тбилиси",
+               "name_ka": "ბათუმი → თბილისი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "01:12",
+               "stop_time": null
+            },
+            {
+               "ref": 812,
+               "name_en": "Tbilisi → Batumi",
+               "name_ru": "Тбилиси → Батуми",
+               "name_ka": "თბილისი → ბათუმი",
+               "frequency": "daily",
+               "start_date": 1798243200000,
+               "end_date": 1798675200000,
+               "arrival_time": null,
+               "departure_time": "03:58",
+               "stop_time": null
             },
             {
                "ref": 853,
