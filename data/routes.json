@@ -1830,36 +1830,36 @@
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "18:14",
+            "departure_time": "18:17",
             "arrival_time": "18:11",
-            "stop_time": 3
+            "stop_time": 6
          },
          {
             "code": "sajavakho",
             "role": "middle",
-            "departure_time": "18:25",
-            "arrival_time": "18:24",
+            "departure_time": "18:28",
+            "arrival_time": "18:27",
             "stop_time": 1
          },
          {
             "code": "nigoiti",
             "role": "middle",
-            "departure_time": "18:45",
-            "arrival_time": "18:44",
+            "departure_time": "18:49",
+            "arrival_time": "18:48",
             "stop_time": 1
          },
          {
             "code": "lanchkhuti",
             "role": "middle",
-            "departure_time": "18:58",
-            "arrival_time": "18:55",
+            "departure_time": "19:02",
+            "arrival_time": "18:59",
             "stop_time": 3
          },
          {
             "code": "jumati",
             "role": "middle",
-            "departure_time": "19:20",
-            "arrival_time": "19:14",
+            "departure_time": "19:23",
+            "arrival_time": "19:17",
             "stop_time": 6
          },
          {
@@ -2353,8 +2353,8 @@
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "19:57",
-            "arrival_time": "19:55",
+            "departure_time": "19:56",
+            "arrival_time": "19:54",
             "stop_time": 2
          },
          {
@@ -2403,22 +2403,22 @@
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "10:42",
-            "arrival_time": "10:40",
+            "departure_time": "10:40",
+            "arrival_time": "10:38",
             "stop_time": 2
          },
          {
             "code": "ureki",
             "role": "middle",
-            "departure_time": "11:30",
-            "arrival_time": "11:28",
+            "departure_time": "11:29",
+            "arrival_time": "11:27",
             "stop_time": 2
          },
          {
             "code": "kobuleti",
             "role": "middle",
-            "departure_time": "11:50",
-            "arrival_time": "11:48",
+            "departure_time": "11:49",
+            "arrival_time": "11:47",
             "stop_time": 2
          },
          {
@@ -2481,8 +2481,8 @@
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "09:27",
-            "arrival_time": "09:25",
+            "departure_time": "09:26",
+            "arrival_time": "09:24",
             "stop_time": 2
          },
          {
@@ -2531,22 +2531,22 @@
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "19:47",
-            "arrival_time": "19:45",
+            "departure_time": "19:45",
+            "arrival_time": "19:43",
             "stop_time": 2
          },
          {
             "code": "ureki",
             "role": "middle",
-            "departure_time": "20:35",
-            "arrival_time": "20:33",
+            "departure_time": "20:34",
+            "arrival_time": "20:32",
             "stop_time": 2
          },
          {
             "code": "kobuleti",
             "role": "middle",
-            "departure_time": "20:55",
-            "arrival_time": "20:53",
+            "departure_time": "20:54",
+            "arrival_time": "20:52",
             "stop_time": 2
          },
          {
@@ -2893,9 +2893,9 @@
          {
             "code": "lanchkhuti",
             "role": "middle",
-            "departure_time": "11:31",
+            "departure_time": "11:32",
             "arrival_time": "11:27",
-            "stop_time": 4
+            "stop_time": 5
          },
          {
             "code": "shukhuti",
@@ -2914,16 +2914,16 @@
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "12:06",
+            "departure_time": "12:05",
             "arrival_time": "12:00",
-            "stop_time": 6
+            "stop_time": 5
          },
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "12:18",
+            "departure_time": "12:21",
             "arrival_time": "12:16",
-            "stop_time": 2
+            "stop_time": 5
          },
          {
             "code": "rioni",
@@ -2942,9 +2942,9 @@
          {
             "code": "zestafoni",
             "role": "middle",
-            "departure_time": "13:11",
+            "departure_time": "13:15",
             "arrival_time": "13:08",
-            "stop_time": 3
+            "stop_time": 7
          },
          {
             "code": "dzirula",
@@ -2977,9 +2977,9 @@
          {
             "code": "khashuri",
             "role": "middle",
-            "departure_time": "14:23",
+            "departure_time": "14:27",
             "arrival_time": "14:20",
-            "stop_time": 3
+            "stop_time": 7
          },
          {
             "code": "kareli",
@@ -3083,9 +3083,9 @@
          {
             "code": "khashuri",
             "role": "middle",
-            "departure_time": "09:55",
+            "departure_time": "09:59",
             "arrival_time": "09:52",
-            "stop_time": 3
+            "stop_time": 7
          },
          {
             "code": "moliti",
@@ -3118,9 +3118,9 @@
          {
             "code": "zestafoni",
             "role": "middle",
-            "departure_time": "11:07",
+            "departure_time": "11:12",
             "arrival_time": "11:04",
-            "stop_time": 3
+            "stop_time": 8
          },
          {
             "code": "sviri",
@@ -3132,23 +3132,23 @@
          {
             "code": "rioni",
             "role": "middle",
-            "departure_time": "11:43",
+            "departure_time": "11:47",
             "arrival_time": "11:37",
-            "stop_time": 6
+            "stop_time": 10
          },
          {
             "code": "kutaisiinternationalairport",
             "role": "middle",
-            "departure_time": "12:01",
+            "departure_time": "12:03",
             "arrival_time": "11:59",
-            "stop_time": 2
+            "stop_time": 4
          },
          {
             "code": "samtredia1",
             "role": "middle",
-            "departure_time": "12:17",
+            "departure_time": "12:19",
             "arrival_time": "12:14",
-            "stop_time": 3
+            "stop_time": 5
          },
          {
             "code": "nigoiti",
@@ -3167,9 +3167,9 @@
          {
             "code": "lanchkhuti",
             "role": "middle",
-            "departure_time": "12:51",
+            "departure_time": "12:52",
             "arrival_time": "12:47",
-            "stop_time": 4
+            "stop_time": 5
          },
          {
             "code": "jumati",
@@ -3188,9 +3188,9 @@
          {
             "code": "ureki",
             "role": "middle",
-            "departure_time": "13:21",
+            "departure_time": "13:24",
             "arrival_time": "13:17",
-            "stop_time": 4
+            "stop_time": 7
          },
          {
             "code": "natanebi",
@@ -3484,9 +3484,9 @@
          {
             "code": "khobi",
             "role": "middle",
-            "departure_time": "12:36",
+            "departure_time": "12:34",
             "arrival_time": "12:32",
-            "stop_time": 4
+            "stop_time": 2
          },
          {
             "code": "kheta",
