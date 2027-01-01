@@ -6,10 +6,12 @@ routes:
     - /directions/tbilisi-batumi/
     - /routes/806/
     - /routes/808/
+    - /routes/812/
   "803":
     - /directions/batumi-tbilisi/
     - /routes/805/
     - /routes/807/
+    - /routes/811/
 stations:
   aghstafa:
     - /stations/ağstafastansiyası/
