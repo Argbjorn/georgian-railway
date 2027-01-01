@@ -1,7 +1,19 @@
-cover: exterior-2.jpg
+# exterior-3.jpg cropped to 16:9: the automatic crop of the portrait photo leaves the train out
+cover: cover.jpg
 
 galleries:
   main:
+    - src: exterior-3.jpg
+      alt:
+        ru: «Кукушка» с электровозом ЧС11-04 у платформы зимой
+        en: Kukushka with the ChS11-04 electric locomotive at a platform in winter
+        ka: „კუკუშკა“ ელმავლით ЧС11-04 ბაქანთან ზამთარში
+      # Anchor: the other "Transport and Travel" photos below reuse this credit as *transtravel.
+      copyright: &transtravel
+        ru: Телеграм-канал «Транспорт и путешествия»
+        en: Transport and Travel Telegram channel
+        ka: Telegram-არხი „ტრანსპორტი და მოგზაურობა“
+      copyright_link: https://t.me/transtravel
     - src: exterior-2.jpg
       alt:
         ru: «Кукушка» на заснеженных путях
@@ -30,3 +42,17 @@ galleries:
         ka: რესტავრირებული ვაგონის სალონი მწვანე რბილი სკამებით, ერთმანეთის პირისპირ
       copyright: Studio995
       copyright_link: https://www.instagram.com/studio995/
+    - src: interior-2.jpg
+      alt:
+        ru: Места в салоне «Кукушки» у окон с зелёными занавесками
+        en: Seats by the windows with green curtains inside Kukushka
+        ka: ადგილები „კუკუშკას“ სალონში, მწვანე ფარდებიან ფანჯრებთან
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
+    - src: toilet-1.jpg
+      alt:
+        ru: Туалет в вагоне «Кукушки»
+        en: Toilet in a Kukushka coach
+        ka: ტუალეტი „კუკუშკას“ ვაგონში
+      copyright: *transtravel
+      copyright_link: https://t.me/transtravel
